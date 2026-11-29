@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T04:12:34.775Z",
+  "generated_at": "2026-11-29T01:54:33.220Z",
   "counts": {
-    "geopolitics": 417,
+    "geopolitics": 419,
     "polarization": 326,
     "fed_policy": 82,
     "productivity_ai": 58,
@@ -11,6 +11,61 @@
     "market_signals": 282
   },
   "notes": [
+    {
+      "id": "20261129_geopolitics_02",
+      "date": "2026-11-28",
+      "axis": "geopolitics",
+      "headline": "미국, 알바니아 독립기념일 성명서 발표 — 방위·사이버 보안 협력 강조",
+      "facts": [
+        "2026년 11월 28일, 마르코 루비오 미국 국무부장관이 알바니아 독립기념일 축하 성명 발표 (출처: U.S. Department of State Press Release)",
+        "성명서에서 미·알바니아 간 집단 안보, 경제 번영, 국민 간 교류에 기반한 '강한 관계' 언급",
+        "주요 협력 분야: 방위·외교정책, 초국경 범죄 집단·마약 밀수 조직 대응, 사이버 보안 역량 강화"
+      ],
+      "keywords": [
+        "미-알바니아 전략적 동맹",
+        "NATO 주변부 관계",
+        "초국경 범죄 협력",
+        "사이버 보안",
+        "지정학적 안정화"
+      ],
+      "linked_axes": [
+        "us_investment"
+      ],
+      "watchlist": [
+        "알바니아의 사이버 보안 역량 강화 진행 속도와 NATO 표준 준수 수준",
+        "마약 밀수 조직 대응 협력의 실제 성과 지표 부재"
+      ],
+      "vault_pointer": "state_dept/2026/11/albania_independence_day_20261128.txt",
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/albania-independence-day-2/"
+    },
+    {
+      "id": "20261129_geopolitics_01",
+      "date": "2026-11-28",
+      "axis": "geopolitics",
+      "headline": "미국, 모리타니 독립 66주년 계기 사헬 지역 안보협력 강화 의지 표명",
+      "facts": [
+        "모리타니 독립 66주년 (2026년 11월 28일 기준, 1960년 독립)",
+        "미국 국무장관 Marco Rubio가 모리타니 국민을 대상으로 축하 성명 발표 (2026-11-28)",
+        "미국은 모리타니와의 '긴밀한 안보협력' 지속 의사 표명",
+        "미국은 모리타니 정부·민간 부문과 경제 협력 확대 추진 의사 표명"
+      ],
+      "keywords": [
+        "모리타니",
+        "사헬 지역 안보",
+        "미국 외교",
+        "경제 파트너십",
+        "지역 안정"
+      ],
+      "linked_axes": [
+        "us_investment"
+      ],
+      "watchlist": [
+        "사헬 지역 테러 조직 및 비국가 세력의 활동 확대 가능성",
+        "모리타니 에너지·광물 자원 개발을 둘러싼 중국·러시아 영향력 경쟁",
+        "북아프리카 지정학적 갈등(알제리-모로코)이 모리타니에 미치는 간접 영향"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/mauritania-national-day-2/"
+    },
     {
       "id": "20261128_market_signals_04",
       "date": "2026-11-28",
