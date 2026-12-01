@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T03:43:31.502Z",
+  "generated_at": "2026-12-01T09:46:10.225Z",
   "counts": {
-    "geopolitics": 419,
+    "geopolitics": 424,
     "polarization": 326,
     "fed_policy": 82,
     "productivity_ai": 58,
@@ -11,6 +11,158 @@
     "market_signals": 293
   },
   "notes": [
+    {
+      "id": "20261201_geopolitics_02",
+      "date": "2026-12-01",
+      "axis": "geopolitics",
+      "headline": "미국, 루마니아 국경일 성명서 발표 - NATO 동부 전선 안정화 역할 강조 및 30년 전략 동맹 기념",
+      "facts": [
+        "2026년 12월 1일 마르코 루비오 국무장관이 루마니아 국경일 축하 성명 발표 (출처: U.S. Department of State)",
+        "미국-루마니아 전략 동맹은 2027년 30주년 진입 (1996/1997년 수립 추정)",
+        "루마니아는 NATO 동부 전선 및 흑해 지역 억지력·안정성 강화에서 '불가결한 리더십' 역할 수행 중 (출처: 국무부 성명)",
+        "미국은 루마니아와 에너지 안보 및 중요 인프라 전략 투자 협력 추진 (구체적 규모/프로젝트명 미기재)"
+      ],
+      "keywords": [
+        "NATO 동부 전선",
+        "루마니아 전략 동맹",
+        "에너지 안보",
+        "흑해 지역",
+        "미국-동유럽 관계"
+      ],
+      "watchlist": [
+        "흑해 지역 지정학적 긴장 심화 시 루마니아의 NATO 역할 강도 변화 추이",
+        "미-루마니아 에너지 협력의 구체적 투자 규모 및 타이밍 (2027 발표 시점 주목)",
+        "루마니아의 EU 내 중동부 국가 조율 역할 확대 여부"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "commodities_energy"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/romania-national-day-2/",
+      "vault_pointer": "state_dept_press/2026/12/romania_national_day"
+    },
+    {
+      "id": "20261201_geopolitics_01",
+      "date": "2026-12-01",
+      "axis": "geopolitics",
+      "headline": "미국, 중앙아프리카공화국 68주년 건국기념일 축하 및 지역 안보·경제협력 강조",
+      "facts": [
+        "중앙아프리카공화국 건국 68주년 기념일: 2026년 12월 1일 (Secretary of State Marco Rubio 공식 성명)",
+        "미국 국무부 발표: 미국-중앙아프리카공화국 간 양국 시장 개방 및 지역 안보 개선을 위한 협력 추진 계획"
+      ],
+      "keywords": [
+        "중앙아프리카공화국",
+        "지역안보",
+        "미국 외교",
+        "양자협력",
+        "시장개방"
+      ],
+      "watchlist": [
+        "중앙아프리카공역의 정치 안정성 변화 모니터링 필요",
+        "미국-CAR 간 구체적 협력 프로젝트 추진 현황 추적"
+      ],
+      "linked_axes": [
+        "us_investment"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/central-african-republic-national-day-2/"
+    },
+    {
+      "id": "20261201_geopolitics_05",
+      "date": "2026-11-30",
+      "axis": "geopolitics",
+      "headline": "루비오 국무장관, NATO 외교장관회의 참석 위해 12월 2일 브뤼셀 방문",
+      "facts": [
+        "Marco Rubio 국무장관이 2026년 12월 2일 브뤼셀 방문 예정 (출처: U.S. Department of State, 2026-11-30)",
+        "NATO 외교장관회의 참석 목표는 부담 공유(burden-sharing)와 NATO 동맹국 간 통합 대서양 방위산업기지 확대 (출처: 동일)",
+        "NATO 사무총장 Mark Rutte와 양자 회담 예정 (출처: 동일)"
+      ],
+      "keywords": [
+        "NATO",
+        "부담 공유",
+        "대서양 방위산업",
+        "미-NATO 외교",
+        "동맹 결집",
+        "유럽 안보"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "market_signals"
+      ],
+      "watchlist": [
+        "NATO 방위비 지출 목표 달성 진전도",
+        "러시아 우크라이나 전쟁 영향에 따른 유럽 군사력 강화 추이",
+        "미국과 유럽 간 방위산업 통합 협력 구체화 가능성"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/secretary-rubios-travel-to-belgium/"
+    },
+    {
+      "id": "20261201_geopolitics_04",
+      "date": "2026-11-30",
+      "axis": "geopolitics",
+      "headline": "미국, 바베이도스 독립 60주년 계기 양자 협력 강화 의지 표명",
+      "facts": [
+        "바베이도스 독립 60주년 (2026년 기준, 1966년 독립)",
+        "미국-바베이도스 외교관계 60년 (1966년 수립)",
+        "미국 독립 250주년 (2026년)",
+        "미국 국무장관 Marco Rubio의 공식 성명 (2026년 11월 30일)",
+        "양자 협력 주제: 국경보안, 무역투자 확대, 경제 기회"
+      ],
+      "keywords": [
+        "바베이도스",
+        "카리브해 외교",
+        "양자 협력",
+        "지역 안정성"
+      ],
+      "linked_axes": [
+        "us_investment"
+      ],
+      "watchlist": [
+        "카리브해 역내 중국 경제 영향력 확대 가능성",
+        "베네수엘라 지역 불안정성이 바베이도스 보안 협력에 미치는 영향"
+      ],
+      "vault_pointer": "state.gov/releases/2026-11-30/barbados-national-day",
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/barbados-national-day-2/"
+    },
+    {
+      "id": "20261201_geopolitics_03",
+      "date": "2026-11-30",
+      "axis": "geopolitics",
+      "headline": "미국, 중국 사업 운영 미국 기업에 대한 법적·규제적 리스크 경고 (State Council 6개 칙령)",
+      "facts": [
+        "2026년 11월 30일, 미 국무부·국토안보부·USTR이 공동 China Business Advisory 발표",
+        "중국 국무원 6개 칙령(835, 834, 837, 839, 841, 842)이 미국 기업의 법적·규제적·운영 리스크 확대",
+        "칙령 835: 미국 법 준수(제재, 수출통제) 기업에 자산 압수·소송·법적 조치 가능",
+        "칙령 834: 공급망 다원화 추진 기업에 광범위한 공급망 보안 명목 페널티 가능",
+        "칙령 837: 대외투자·기술·데이터·자본 이전 제한",
+        "칙령 839: 핵심 광물 공급망 다원화 추진 기업 경제 강압",
+        "칙령 841: 비자 제한·입국 거부·여행 제약 및 중국인 출국금지 권한 확대",
+        "칙령 842: 반도체 설계 지적재산권 보호 약화·강제 라이선싱 가능성",
+        "2026년 5월·8월, 중국 당국이 칙령 835 발동하여 EU 조사 협력 금지 선례",
+        "중국, 희토류 공급망 지배를 경제 영향력 도구로 활용 사례 확인"
+      ],
+      "keywords": [
+        "미중 경제 갈등",
+        "공급망 다원화",
+        "규제 리스크",
+        "지적재산권",
+        "희토류·핵심광물",
+        "대중 투자 위험"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "commodities_energy",
+        "market_signals"
+      ],
+      "vault_pointer": "source/state_dept/2026/11/china_business_advisory_20261130.txt",
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/united-states-warns-of-heightened-risks-for-american-businesses-operating-in-china/",
+      "watchlist": [
+        "중국 국무원 추가 보복 칙령 발동 가능성",
+        "미국 기업 중국 철수·공급망 재편 연쇄 현상",
+        "희토류·반도체 등 핵심 광물 공급 단절 시나리오",
+        "미국-EU 간 중국 대응 정책 협조 수준",
+        "중국 내 미국 인력 비자 제한 확대 추이"
+      ]
+    },
     {
       "id": "20261130_market_signals_07",
       "date": "2026-11-30",
