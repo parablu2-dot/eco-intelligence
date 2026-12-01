@@ -1,0 +1,28 @@
+[
+  {
+    "id": "20261201_commodities_energy_01",
+    "date": "2026-11-30",
+    "axis": "commodities_energy",
+    "headline": "캘리포니아, PADD 5 서부 해안 운송연료 시장의 핵심 허브로서 구조적 변화 진행 중",
+    "facts": [
+      "캘리포니아는 미국 서부 해안 석유관리방위지구(PADD 5)의 운송연료 시장 중심축 (EIA, 2026년 11월)",
+      "EIA가 'West Coast Transportation Fuel Markets' 연구를 최근 발표, PADD 5의 시장 변화 분석 (EIA Today in Energy, 2026-11-30)"
+    ],
+    "keywords": [
+      "캘리포니아",
+      "운송연료",
+      "PADD 5",
+      "서부해안",
+      "시장변화",
+      "EIA"
+    ],
+    "linked_axes": [],
+    "watchlist": [
+      "PADD 5 내 연료 수급 불균형 가능성",
+      "캘리포니아 에너지 정책 변화가 서부 광역 시장에 미치는 파급 효과",
+      "운송연료 시장의 세부 구조 변화 양상 추이"
+    ],
+    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
+    "vault_pointer": "commodities_energy/2026-11/california-padd5-fuel-market.md"
+  }
+]
