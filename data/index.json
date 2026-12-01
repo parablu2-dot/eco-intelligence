@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01T10:07:30.760Z",
+  "generated_at": "2026-12-01T10:09:15.847Z",
   "counts": {
     "geopolitics": 424,
-    "polarization": 326,
+    "polarization": 330,
     "fed_policy": 82,
     "productivity_ai": 58,
     "us_investment": 72,
@@ -65,6 +65,111 @@
         "us_investment"
       ],
       "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/central-african-republic-national-day-2/"
+    },
+    {
+      "id": "20261201_polarization_04",
+      "date": "2026-11-30",
+      "axis": "polarization",
+      "headline": "S. 4870 Earth MRI 재인가법, 2026년 11월 12일 에너지·자연자원위 상정",
+      "facts": [
+        "S. 4870 Earth MRI Reauthorization Act of 2026이 Senate Committee on Energy and Natural Resources에서 2026년 11월 12일 보고됨 (CBO 발간, 2026-11-30)"
+      ],
+      "keywords": [
+        "지질조사",
+        "에너지정책",
+        "입법재인가"
+      ],
+      "linked_axes": [
+        "fed_policy",
+        "us_investment"
+      ],
+      "watchlist": [
+        "대지역별 에너지·광물자원 접근성 양극화 가능성",
+        "연방 지구물리 조사 예산 배분의 지역 불균형 문제"
+      ],
+      "vault_pointer": "cbo/2026/s4870_earth_mri_reauth.txt",
+      "source_url": "https://www.cbo.gov/publication/62932"
+    },
+    {
+      "id": "20261201_polarization_03",
+      "date": "2026-11-30",
+      "axis": "polarization",
+      "headline": "H.R. 8735: 몬터레이 역사군사유적지 연구법안, 하원자연자원위원회 보고 (2026.11.18)",
+      "facts": [
+        "H.R. 8735는 2026년 11월 18일 하원자연자원위원회(House Committee on Natural Resources)에서 보고되었음 (CBO 공식 발간)",
+        "미 의회예산국(Congressional Budget Office)이 2026년 11월 30일 공식 발간물로 등록"
+      ],
+      "keywords": [
+        "지역주의",
+        "역사유적지",
+        "입법부 양극화",
+        "몬터레이",
+        "군사유산",
+        "자연자원위원회"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "fed_policy"
+      ],
+      "watchlist": [
+        "지역 이해관계자 간 예산배분 갈등 심화 가능성",
+        "역사유적지 보존 vs 개발 우선순위 양극화 추이"
+      ],
+      "vault_pointer": "cbo/2026-11/H.R.8735_monterey_military_site_study.pdf",
+      "source_url": "https://www.cbo.gov/publication/62936"
+    },
+    {
+      "id": "20261201_polarization_02",
+      "date": "2026-11-30",
+      "axis": "polarization",
+      "headline": "H.R. 8276 Quindaro Townsite National Historic Landmark Act, House Committee on Natural Resources 보고 (2026-11-18)",
+      "facts": [
+        "H.R. 8276 Quindaro Townsite National Historic Landmark Act가 2026년 11월 18일 하원 Natural Resources Committee에서 보고됨 (CBO 발간 기준: 2026-11-30)"
+      ],
+      "keywords": [
+        "역사문화유산",
+        "지역개발",
+        "정치양극화",
+        "자연자원위원회",
+        "입법"
+      ],
+      "linked_axes": [],
+      "watchlist": [
+        "문화유산 지정의 지역 경제 영향 평가 미흡",
+        "보수/진보 진영의 역사해석 차이 심화 가능성",
+        "연방정부 토지 관리 권한과 지방 자치권 충돌 여지"
+      ],
+      "vault_pointer": "cbo/2026-11/H.R.8276_quindaro_nhld",
+      "source_url": "https://www.cbo.gov/publication/62937"
+    },
+    {
+      "id": "20261201_polarization_01",
+      "date": "2026-11-30",
+      "axis": "polarization",
+      "headline": "H.R. 10158 자동차 국가·경제안보법: 산업 보호주의 양극화 신호",
+      "facts": [
+        "H.R. 10158(자동차 국가·경제안보법)은 2026년 9월 16일 하원 에너지·상무위원회에서 보고 의결됨 (CBO 발간 기준: 2026년 11월 30일)",
+        "CBO는 2026년 11월 30일 해당 법안에 대한 공식 발간물 발표 (publication #62938)"
+      ],
+      "watchlist": [
+        "자동차 산업 국내 보호 정책이 신흥국 EV 공급망 의존도 약화 추진 가능성",
+        "광물 수입 제한·현지화 요구사항이 비용 인상 → 소비자 가격 양극화 심화",
+        "무역 보호주의 조치로 인한 국제 분쟁 및 보복 관세 리스크"
+      ],
+      "keywords": [
+        "자동차산업 보호주의",
+        "공급망 현지화",
+        "경제안보법",
+        "EV 정책",
+        "관세·무역",
+        "소비계층 양극화"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "fed_policy",
+        "commodities_energy"
+      ],
+      "source_url": "https://www.cbo.gov/publication/62938"
     },
     {
       "id": "20261201_geopolitics_05",

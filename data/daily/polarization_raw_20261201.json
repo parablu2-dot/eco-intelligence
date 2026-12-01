@@ -1,0 +1,38 @@
+[
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "H.R. 10158, Automotive National and Economic Security Act of 2026",
+    "summary_raw": "As ordered reported by the House Committee on Energy and Commerce on September 16, 2026",
+    "published": "Mon, 30 Nov 2026 15:12:00 -0500",
+    "url": "https://www.cbo.gov/publication/62938"
+  },
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "H.R. 8276, Quindaro Townsite National Historic Landmark Act",
+    "summary_raw": "As ordered reported by the House Committee on Natural Resources on November 18, 2026",
+    "published": "Mon, 30 Nov 2026 14:54:00 -0500",
+    "url": "https://www.cbo.gov/publication/62937"
+  },
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "H.R. 8735, American Sovereignty and Monterey Historic Military Site  Study Act",
+    "summary_raw": "As ordered reported by the House Committee on Natural Resources on November 18, 2026",
+    "published": "Mon, 30 Nov 2026 14:51:00 -0500",
+    "url": "https://www.cbo.gov/publication/62936"
+  },
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "S. 4870, Earth MRI Reauthorization Act of 2026",
+    "summary_raw": "As reported by the Senate Committee on Energy and Natural Resources on November 12, 2026",
+    "published": "Mon, 30 Nov 2026 14:49:00 -0500",
+    "url": "https://www.cbo.gov/publication/62932"
+  }
+]

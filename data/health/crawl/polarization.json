@@ -1,16 +1,16 @@
 {
   "axis": "polarization",
-  "last_run_at": "2026-11-30T02:55:16.429Z",
+  "last_run_at": "2026-12-01T10:08:58.192Z",
   "sources": [
     {
       "name": "Congressional Budget Office - All Publications",
       "ok": true,
       "items": 30,
-      "fresh": 0,
+      "fresh": 4,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-11-30T02:55:16.429Z",
-      "last_fresh_at": "2026-11-26T03:44:33.582Z"
+      "last_ok_at": "2026-12-01T10:08:58.192Z",
+      "last_fresh_at": "2026-12-01T10:08:58.192Z"
     }
   ]
 }
