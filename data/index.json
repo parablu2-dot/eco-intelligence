@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T16:37:28.660Z",
+  "generated_at": "2026-12-02T16:58:43.350Z",
   "counts": {
     "geopolitics": 430,
     "polarization": 330,
-    "fed_policy": 82,
+    "fed_policy": 83,
     "productivity_ai": 58,
     "us_investment": 72,
     "rates_fx": 55,
@@ -177,6 +177,32 @@
         "북유럽 국가들의 나토 및 유럽 안보 협력 입장"
       ],
       "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-norway-foreign-minister-eide/"
+    },
+    {
+      "id": "20261203_fed_policy_01",
+      "date": "2026-12-01",
+      "axis": "fed_policy",
+      "headline": "연준, FedNow 서비스를 통한 중개기관 활용 규칙 최종 확정",
+      "facts": [
+        "미국 연방준비제도 이사회가 FedNow® Service를 통한 자금이체 시 중개기관(intermediaries) 활용을 허가하는 규칙을 최종 확정했음 (2026년 12월 1일 발표)",
+        "FedNow® Service는 연준의 즉시결제 인프라(instant payments infrastructure)"
+      ],
+      "watchlist": [
+        "중개기관 도입에 따른 거래 구조 복잡화 및 감시 체계 운영 효율성",
+        "FedNow 채택률 가속화가 기존 결제 시스템(ACH, wire)에 미치는 영향"
+      ],
+      "keywords": [
+        "FedNow",
+        "즉시결제",
+        "중개기관",
+        "결제인프라",
+        "통화정책"
+      ],
+      "linked_axes": [
+        "market_signals"
+      ],
+      "vault_pointer": "fed_policy/2026/12/fednow_intermediaries_rule_20261201",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
     },
     {
       "id": "20261201_market_signals_01",
