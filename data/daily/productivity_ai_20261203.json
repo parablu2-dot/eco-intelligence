@@ -1,0 +1,30 @@
+[
+  {
+    "id": "20261203_productivity_ai_01",
+    "date": "2026-12-02",
+    "axis": "productivity_ai",
+    "headline": "NIST-육군 연구팀, 나노미터 규모 소재 시뮬레이션 개발으로 항공우주·방탄복·스마트폰용 고강도 소재 개발 가속화",
+    "facts": [
+      "NIST와 미국 육군 연구팀이 나노미터 규모 소재 시뮬레이션 개발 (2026년 12월 2일 발표)",
+      "개발된 시뮬레이션은 실제 테스트 결과와 일치하는 정확도 달성",
+      "시뮬레이션 결과가 유사 소재 광범위에 적용 가능한 것으로 평가"
+    ],
+    "keywords": [
+      "나노스케일 시뮬레이션",
+      "고강도 소재",
+      "제조업 생산성",
+      "항공우주",
+      "AI 기반 재료공학"
+    ],
+    "linked_axes": [
+      "us_investment"
+    ],
+    "watchlist": [
+      "상용화 시간표 및 기술 이전 조건",
+      "민간 제조업체 채택 속도",
+      "관련 소재 산업의 구조적 변화"
+    ],
+    "vault_pointer": "nist_news/2026/12_nanoscale_simulations_aerospace",
+    "source_url": "https://www.nist.gov/news-events/news/2026/12/nists-nanoscale-simulations-could-help-manufacturers-develop-stronger"
+  }
+]
