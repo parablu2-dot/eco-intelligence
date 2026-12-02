@@ -1,0 +1,195 @@
+[
+  {
+    "id": "20261203_polarization_01",
+    "date": "2026-12-02",
+    "axis": "polarization",
+    "headline": "CBP 항공기 운영: 2025년 110대 헬기·75대 고정익·8대 드론으로 연 96,000시간 비행",
+    "facts": [
+      "2025년 CBP 헬기 110대, 고정익 항공기 75대, MQ-9 드론 8대 운영 (CBO, 2026년 12월 2일)",
+      "CBP 항공기 전체 연간 비행시간 약 96,000시간, 항공기당 평균 500시간 (CBO)",
+      "MQ-9 드론의 비행시간이 최근 연도별 증가 추세 (CBO, 구체 수치 미명시)"
+    ],
+    "keywords": [
+      "국경관리기술",
+      "드론운영",
+      "정부수자원배분",
+      "국토안보인프라",
+      "무인항공기",
+      "예산효율성"
+    ],
+    "linked_axes": [
+      "fed_policy",
+      "us_investment"
+    ],
+    "watchlist": [
+      "MQ-9 운영 비용 추이와 헬기/고정익 항공기 감축 연관성 미확인",
+      "항공기당 500시간 평균 운영률의 국제표준 대비 효율성 평가 필요",
+      "드론 도입 확대에 따른 경계 감시 커버율 변화 데이터 부재"
+    ],
+    "source_url": "https://www.cbo.gov/publication/62888",
+    "vault_pointer": null
+  },
+  {
+    "id": "20261203_polarization_02",
+    "date": "2026-12-01",
+    "axis": "polarization",
+    "headline": "H.R. 10152 오픈소스 AI 리더십법, 下院 에너지상무위 보고 (2026.9.16)",
+    "facts": [
+      "H.R. 10152(오픈소스 AI 리더십법)이 2026년 9월 16일 하원 에너지상무위원회에서 보고됨 (CBO 발간)",
+      "CBO 공식 발간물 번호 62943, 발행일 2026년 12월 1일"
+    ],
+    "keywords": [
+      "오픈소스 AI",
+      "입법",
+      "기술 정책",
+      "美 의회",
+      "산업 양극화",
+      "AI 리더십"
+    ],
+    "linked_axes": [
+      "productivity_ai",
+      "us_investment",
+      "fed_policy"
+    ],
+    "vault_pointer": "cbo/publications/62943_hr10152_open_source_ai",
+    "source_url": "https://www.cbo.gov/publication/62943",
+    "watchlist": [
+      "오픈소스 AI 정책이 대형/소형 기업간 기술격차에 미치는 영향 미측정",
+      "국내 AI 산업 진흥과 국제 경쟁력 간 trade-off 분석 미흡",
+      "예산 영향 평가(CBO scoring) 세부 내용 미공개"
+    ]
+  },
+  {
+    "id": "20261203_polarization_03",
+    "date": "2026-12-01",
+    "axis": "polarization",
+    "headline": "뉴멕시코 토지 교부금-머세데스 역사적·전통적 이용 협력 조정법안 하원자연자원위원회 통과",
+    "facts": [
+      "H.R. 2785는 2026년 11월 18일 하원자연자원위원회에서 보고됨 (Congressional Budget Office 확인)",
+      "법안명: New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act",
+      "CBO 공식 발간물 번호: 62941"
+    ],
+    "keywords": [
+      "뉴멕시코 토지권",
+      "역사적 이용권",
+      "원주민·지역공동체 갈등",
+      "연방-주 협력"
+    ],
+    "linked_axes": [
+      "us_investment"
+    ],
+    "vault_pointer": "cbo/h.r.2785_nmgm_2026-12-01",
+    "source_url": "https://www.cbo.gov/publication/62941"
+  },
+  {
+    "id": "20261203_polarization_04",
+    "date": "2026-12-01",
+    "axis": "polarization",
+    "headline": "H.R. 9779, Hands Off Our Boca Chica Beach Act of 2026 - 하원 자연자원위원회 보고 (2026년 11월 18일)",
+    "facts": [
+      "H.R. 9779 법안이 2026년 11월 18일 하원 자연자원위원회에서 보고됨 (CBO 공식 발간)",
+      "법안명: Hands Off Our Boca Chica Beach Act of 2026"
+    ],
+    "keywords": [
+      "보카칠카 해변",
+      "환경규제",
+      "지역개발 갈등",
+      "우주산업",
+      "자연자원위원회"
+    ],
+    "linked_axes": [
+      "us_investment",
+      "fed_policy"
+    ],
+    "watchlist": [
+      "우주산업 인프라와 해안 환경보호 정책 간 갈등 심화 가능성",
+      "지역(텍사스) vs 연방 차원의 규제 권한 다툼 전개",
+      "상업우주항공 성장 과정에서 환경 양극화 심화"
+    ],
+    "vault_pointer": "cbo/2026-12/H.R.9779_boca-chica-beach-act",
+    "source_url": "https://www.cbo.gov/publication/62939"
+  },
+  {
+    "id": "20261203_polarization_05",
+    "date": "2026-12-01",
+    "axis": "polarization",
+    "headline": "지진재해감축법 재인가(H.R. 3168): 지역 인프라 투자의 양극화 심화 우려",
+    "facts": [
+      "H.R. 3168(National Earthquake Hazards Reduction Program Reauthorization Act of 2026)이 2026년 7월 21일 하원 과학·우주·기술 위원회에서 보고됨 (CBO 발간, 2026-12-01)",
+      "CBO 공식 발간물 번호 62935로 등록됨"
+    ],
+    "keywords": [
+      "지진위험저감",
+      "인프라 양극화",
+      "지역별 재정격차",
+      "NEHRP 재인가",
+      "연방-지자체 투자불균형"
+    ],
+    "watchlist": [
+      "서부 지진다발 지역(캘리포니아, 태평양 연안) vs 중부/동부 저위험 지역 간 연방 재정배분 불균형 심화 가능성",
+      "민간 지진보험 시장의 지역 편중으로 인한 소규모 커뮤니티의 보호 공백",
+      "NEHRP 재인가 범위에 따른 주(state)별 연구개발 예산 편중"
+    ],
+    "linked_axes": [
+      "fed_policy",
+      "us_investment"
+    ],
+    "source_url": "https://www.cbo.gov/publication/62935"
+  },
+  {
+    "id": "20261203_polarization_06",
+    "date": "2026-12-01",
+    "axis": "polarization",
+    "headline": "CBO, 미국 지열에너지 생산 현황·정부 지원·성장 요인 분석",
+    "facts": [
+      "CBO는 2026년 12월 1일 지열에너지를 전력 생산 원천으로 다루는 보고서 발간 (출처: CBO Publication #62616)",
+      "보고서 범위: 미국 지열에너지 현재·향후 생산량, 정부 지원 정책, 성장 영향요인"
+    ],
+    "keywords": [
+      "지열에너지",
+      "미국 전력생산",
+      "정부 지원정책",
+      "재정 지원",
+      "에너지 성장요인"
+    ],
+    "linked_axes": [
+      "fed_policy",
+      "commodities_energy",
+      "us_investment"
+    ],
+    "watchlist": [
+      "지열 에너지 산업의 양극화 심화 가능성 (대규모 프로젝트 중심 vs. 소규모 사업자)",
+      "정부 지원 정책의 지역별·계층별 불균형 효과",
+      "재생에너지 투자 경쟁에서 지열의 상대적 위치 변동"
+    ],
+    "source_url": "https://www.cbo.gov/publication/62616",
+    "vault_pointer": "cbo/2026-12/geothermal-energy-electric-power"
+  },
+  {
+    "id": "20261203_polarization_07",
+    "date": "2026-12-01",
+    "axis": "polarization",
+    "headline": "CBO, 12월 10일과 18일 연속 발간으로 재정·경제 전망 공개",
+    "facts": [
+      "미 의회예산국(CBO)은 2026년 12월 10일 연방 적자 감축 옵션 보고서 발간 예정 (source: CBO 공식 발표)",
+      "CBO는 2026년 12월 18일 경제 전망 업데이트 보고서 발간 예정 (source: CBO 공식 발표)"
+    ],
+    "keywords": [
+      "재정 적자",
+      "경제 전망",
+      "의회예산국",
+      "재정 정책",
+      "거시경제"
+    ],
+    "linked_axes": [
+      "fed_policy",
+      "rates_fx"
+    ],
+    "watchlist": [
+      "재정 적자 감축 옵션의 정치적 실현 가능성 불확실성",
+      "12월 18일 경제 전망이 금리·환율 시장에 미치는 영향 규모"
+    ],
+    "vault_pointer": "cbo/2026/publication_62922",
+    "source_url": "https://www.cbo.gov/publication/62922"
+  }
+]

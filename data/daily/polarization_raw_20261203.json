@@ -1,0 +1,65 @@
+[
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "Use of Aircraft by U.S. Customs and Border Protection",
+    "summary_raw": "Customs and Border Protection had 110 helicopters, 75 fixed-wing aircraft, and 8 MQ-9 drones in 2025. Altogether, the fleet flew about 96,000 hours, averaging about 500 hours per aircraft. MQ-9s' flying hours have increased in recent years.",
+    "published": "Wed, 02 Dec 2026 11:00:00 -0500",
+    "url": "https://www.cbo.gov/publication/62888"
+  },
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "H.R. 10152, Open-Source AI Leadership Act",
+    "summary_raw": "As ordered reported by the House Committee on Energy and Commerce on September 16, 2026",
+    "published": "Tue, 01 Dec 2026 15:54:00 -0500",
+    "url": "https://www.cbo.gov/publication/62943"
+  },
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "H.R. 2785, New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act",
+    "summary_raw": "As ordered reported by the House Committee on Natural Resources on November 18, 2026",
+    "published": "Tue, 01 Dec 2026 15:23:00 -0500",
+    "url": "https://www.cbo.gov/publication/62941"
+  },
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "H.R. 9779, Hands Off Our Boca Chica Beach Act of 2026",
+    "summary_raw": "As ordered reported by the House Committee on Natural Resources on November 18, 2026",
+    "published": "Tue, 01 Dec 2026 15:23:00 -0500",
+    "url": "https://www.cbo.gov/publication/62939"
+  },
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "H.R. 3168, National Earthquake Hazards Reduction Program Reauthorization Act of 2026",
+    "summary_raw": "As ordered reported by the House Committee on Science, Space, and Technology on July 21, 2026",
+    "published": "Tue, 01 Dec 2026 15:22:00 -0500",
+    "url": "https://www.cbo.gov/publication/62935"
+  },
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "Geothermal Energy as a Source of Electric Power",
+    "summary_raw": "CBO provides information about current and future production of geothermal energy in the United States, government support for such production, and the factors that are expected to affect its growth.",
+    "published": "Tue, 01 Dec 2026 14:00:00 -0500",
+    "url": "https://www.cbo.gov/publication/62616"
+  },
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "Release Dates for Two Upcoming CBO Reports",
+    "summary_raw": "CBO will publish a report laying out options for reducing federal deficits on December 10 and a report updating the agency's view of the economy on December 18.",
+    "published": "Tue, 01 Dec 2026 11:43:00 -0500",
+    "url": "https://www.cbo.gov/publication/62922"
+  }
+]
