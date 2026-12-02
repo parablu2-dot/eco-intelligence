@@ -1,0 +1,61 @@
+[
+  {
+    "id": "20261203_commodities_energy_01",
+    "date": "2026-12-02",
+    "axis": "commodities_energy",
+    "headline": "Nevada의 수송연료 공급, 캘리포니아·유타 인접 주에 의존",
+    "facts": [
+      "Nevada는 휘발유와 유류(주로 디젤)의 수송연료를 인접 주(캘리포니아, 유타)에서 파이프라인으로 공급받음 (EIA, 2026-12-02)",
+      "Nevada 주 내 정제소는 1개이며 규모가 상대적으로 작음 (EIA, 2026-12-02)",
+      "Nevada의 주요 대도시 지역은 캘리포니아와 유타로부터의 파이프라인 연료 수송에 의존 (EIA, 2026-12-02)"
+    ],
+    "watchlist": [
+      "인접 주의 정제 능력 감소 시 Nevada 연료 공급 취약성",
+      "파이프라인 운영 중단 또는 유지보수 시 단기 공급 차질 위험",
+      "서부 지역 정제소 통합·폐지 추세에 따른 장기 의존도 심화"
+    ],
+    "keywords": [
+      "Nevada",
+      "수송연료",
+      "파이프라인",
+      "정제소",
+      "에너지 의존성",
+      "에너지 인프라"
+    ],
+    "linked_axes": [
+      "us_investment",
+      "market_signals"
+    ],
+    "vault_pointer": "commodities_energy/20261202_nevada_fuel_supply.md",
+    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68546"
+  },
+  {
+    "id": "20261203_commodities_energy_02",
+    "date": "2026-12-01",
+    "axis": "commodities_energy",
+    "headline": "Hawaii의 단일 정유소, 해상 수입에 의존하여 연료 공급 충당",
+    "facts": [
+      "Hawaii는 주내 정유 시설이 제한적임 (EIA, 2026-12-01)",
+      "Hawaii는 지리적으로 고립되어 있어 해상 운송에 의존함 (EIA, 2026-12-01)",
+      "Hawaii는 원유 및 운송용 연료(특히 제트유)를 해상으로 수입함 (EIA, 2026-12-01)",
+      "해상 운송은 주 간 운송용 연료 공급에도 사용됨 (EIA, 2026-12-01)"
+    ],
+    "watchlist": [
+      "해상 운송 경로 차질 시 Hawaii 연료 공급망 취약성",
+      "유가 변동에 따른 Hawaii 에너지 가격 변동성 증대 가능성",
+      "정유 시설 단일화에 따른 공급 집중도 위험"
+    ],
+    "keywords": [
+      "Hawaii 정유",
+      "해상 연료 수입",
+      "에너지 공급망",
+      "지역 에너지 의존성",
+      "운송용 연료",
+      "제트유"
+    ],
+    "linked_axes": [
+      "market_signals"
+    ],
+    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68545"
+  }
+]
