@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T11:09:36.331Z",
+  "generated_at": "2026-12-02T16:37:28.660Z",
   "counts": {
-    "geopolitics": 424,
+    "geopolitics": 430,
     "polarization": 330,
     "fed_policy": 82,
     "productivity_ai": 58,
@@ -11,6 +11,173 @@
     "market_signals": 294
   },
   "notes": [
+    {
+      "id": "20261203_geopolitics_02",
+      "date": "2026-12-02",
+      "axis": "geopolitics",
+      "headline": "미국, UAE 55주년 건국기념일 축하 — 지역 안정과 양국 협력 강조",
+      "facts": [
+        "2026년 12월 2일 마르코 루비오 미국 국무장관이 UAE 55주년 건국기념일 축하 성명 발표",
+        "UAE 건국 55주년 기념 (1971년 건국 기준)",
+        "미국은 UAE와 50년 이상의 우호 관계 강조",
+        "양국 간 상호 존중, 공동 이익, 지역 안정과 안보에 대한 공동 약속 언급"
+      ],
+      "keywords": [
+        "UAE-미국 양국 관계",
+        "지역 안정",
+        "외교 협력",
+        "중동 외교",
+        "건국기념일"
+      ],
+      "linked_axes": [],
+      "watchlist": [],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-arab-emirates-national-day-2/",
+      "vault_pointer": null
+    },
+    {
+      "id": "20261203_geopolitics_01",
+      "date": "2026-12-02",
+      "axis": "geopolitics",
+      "headline": "미 국무부·NATO, 우크라이나 전쟁 확산 위험과 유럽 방위력 강화 논의",
+      "facts": [
+        "2026년 12월 2일 마르코 루비오 미국무부장관과 마크 루테 NATO 사무총장이 브뤼셀 NATO 본부에서 회담 (State Department Press Release)",
+        "NATO는 헤이그·앙카라 정상회담에서 유럽·캐나다의 방위비 증액 및 방위산업 강화 합의 (Secretary General Rutte 발언)",
+        "트럼프 대통령이 지난 목요일(2026년 11월 28일경) NATO 영토에 대한 러시아의 공격 행위 종식을 명확히 요구 (Secretary General Rutte 언급)",
+        "미국이 우크라이나 전쟁 종식을 위한 협상 과정 지원 의지 표명, 단 '지속 가능하고 수용 가능한' 방식 조건 (Secretary Rubio 발언)",
+        "NATO 동맹국들이 미국 기업과의 공동생산뿐 아니라 자국 방위산업 기지 활용 증대 추진 중 (Secretary Rubio 발언)"
+      ],
+      "keywords": [
+        "NATO 방위비",
+        "우크라이나 전쟁 확산",
+        "미러 대립",
+        "유럽 방위산업",
+        "러시아 불규칙전"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "polarization"
+      ],
+      "watchlist": [
+        "미사일·드론 공격의 NATO 회원국 영토 침범 에스컬레이션 위험",
+        "러시아의 破壊공작·암살 시도 등 비정규전 확대 추세",
+        "우크라이나 전쟁 교착 상태의 제3국 확산(metastasizing) 가능성",
+        "NATO 방위비 목표 달성 지연 또는 미국 공약 이행 여부"
+      ],
+      "vault_pointer": "state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-and-nato-secretary-general-mark-rutte-after-their-meeting-2",
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-and-nato-secretary-general-mark-rutte-after-their-meeting-2/"
+    },
+    {
+      "id": "20261203_geopolitics_06",
+      "date": "2026-12-01",
+      "axis": "geopolitics",
+      "headline": "Rubio: Ukraine interceptor shortage critical, Russia-Ukraine war must end; NATO allies face cascading spillover risks",
+      "facts": [
+        "Secretary of State Marco Rubio remarks made December 1, 2026 at Joint Base Andrews",
+        "Rubio stated interceptors are in global shortage: 'almost every conversation we have now with a country the one thing they're asking for are inceptors'",
+        "Rubio confirmed high-end chip diversion investigation ongoing; company (referenced as Jensen Huang/NVIDIA) committed to full cooperation",
+        "Estonia forced to shut down border with Russia due to alleged Russian attacks on Estonian sites",
+        "Ukraine conducted attacks on Russian warships in Libya, raising international concerns about conflict spread beyond Russia-Ukraine territory",
+        "Rubio stated 'protracted conflicts that become stalemates' risk escalation to other countries via 'irregular activity or unattributed actions'",
+        "President had first conversation with Israeli military figure General Eisenkot (described as introductory, not long)",
+        "Rubio indicated force posture review (including permanent U.S. bases in Poland) pending, awaiting final Allied input at Department of War"
+      ],
+      "keywords": [
+        "우크라이나 요격미사일 부족",
+        "러시아-우크라이나 교착상태",
+        "NATO 동맹 분산 위험",
+        "반도체 수출 통제",
+        "폴란드 미군 기지",
+        "지역 갈등 확산"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "fed_policy"
+      ],
+      "watchlist": [
+        "Interceptor production capacity constraints may limit U.S. ability to simultaneously support Ukraine, Middle Eastern allies, and domestic needs",
+        "Spillover of Ukraine-Russia conflict to NATO members (Estonia sabotage precedent) could trigger Article 5 invocation",
+        "High-end chip diversion investigation outcome and enforcement may signal shift in NVIDIA/China export policy",
+        "West Bank sectarian tensions and Israeli force posture transition (Eisenkot) amid reduced U.S. sanctions leverage",
+        "NATO force posture review timing and scope vis-à-vis Russia escalation pattern"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-24/"
+    },
+    {
+      "id": "20261203_geopolitics_05",
+      "date": "2026-12-01",
+      "axis": "geopolitics",
+      "headline": "미국, 라오스 국경일 축하하며 양국 협력 강화 의지 표현",
+      "facts": [
+        "2026년 12월 1일 마르코 루비오 국무장관이 라오스 국경일 축하 성명 발표",
+        "미국이 라오스와의 협력 분야로 투자 촉진, 미폭발탄약(unexploded ordnance) 제거, 초국경 범죄 퇴치 명시"
+      ],
+      "keywords": [
+        "미국-라오스 양국관계",
+        "지역 안정",
+        "초국경 범죄 협력",
+        "미폭발탄약 제거"
+      ],
+      "linked_axes": [],
+      "watchlist": [
+        "라오스 내 중국 영향력 확대에 대한 미국의 견제 동향",
+        "초국경 범죄 협력 강화의 실질적 진전 여부",
+        "미폭발탄약 제거 프로젝트의 예산 및 일정"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/laos-national-day-2/",
+      "vault_pointer": "state_dept/2026/12/laos_national_day_rubio"
+    },
+    {
+      "id": "20261203_geopolitics_04",
+      "date": "2026-12-01",
+      "axis": "geopolitics",
+      "headline": "미국, 레바논의 다르 알바이다르 폭발물 사건 사법부 회부 결정 환영",
+      "facts": [
+        "레바논 정부가 다르 알바이다르(Dahr al-Baydar) 폭발물 사건을 국가 최고법원인 사법이사회(Judicial Council)에 회부하기로 결정함 (2026년 12월 1일)",
+        "미 국무부는 이를 '레바논의 독립성 주장과 영토 내 모든 무장 활동에 대한 국가 배타적 권한' 행사의 이정표로 평가함",
+        "헤즈볼라가 해당 사건에 대한 책임을 공개적으로 인정함",
+        "미 국무부는 '독립적이고 투명한 사법 절차'와 '간섭으로부터의 자유'를 조건으로 지지를 표명함"
+      ],
+      "keywords": [
+        "레바논 안정성",
+        "헤즈볼라",
+        "국가 주권",
+        "사법 독립",
+        "미-레바논 관계",
+        "중동 정세"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "market_signals"
+      ],
+      "watchlist": [
+        "사법 절차 과정에서 정치 세력의 압력 또는 간섭 시도",
+        "헤즈볼라의 보복성 활동 위험",
+        "레바논 내 정파 간 갈등 심화 가능성"
+      ],
+      "vault_pointer": "state.gov/releases/office-of-the-spokesman/2026/12/an-important-step-toward-accountability-in-lebanon/",
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/an-important-step-toward-accountability-in-lebanon/"
+    },
+    {
+      "id": "20261203_geopolitics_03",
+      "date": "2026-12-01",
+      "axis": "geopolitics",
+      "headline": "미국 국무장관 루비오, 노르웨이 외교장관과 OSCE 루가노 회의 준비 협의",
+      "facts": [
+        "2026년 12월 1일 마르코 루비오 미국 국무장관과 에스펜 바르스 아이데 노르웨이 외교장관 통화",
+        "OSCE 각료이사회 회의가 스위스 루가노에서 예정 중"
+      ],
+      "keywords": [
+        "OSCE",
+        "미국-노르웨이",
+        "루가노 회의"
+      ],
+      "linked_axes": [],
+      "watchlist": [
+        "OSCE 루가노 회의 일정 및 의제 세부사항",
+        "북유럽 국가들의 나토 및 유럽 안보 협력 입장"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-norway-foreign-minister-eide/"
+    },
     {
       "id": "20261201_market_signals_01",
       "date": "2026-12-01",
