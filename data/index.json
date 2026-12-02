@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T17:02:38.394Z",
+  "generated_at": "2026-12-02T17:12:48.101Z",
   "counts": {
     "geopolitics": 430,
     "polarization": 337,
     "fed_policy": 83,
     "productivity_ai": 59,
-    "us_investment": 72,
+    "us_investment": 73,
     "rates_fx": 55,
     "commodities_energy": 63,
     "market_signals": 294
@@ -123,6 +123,33 @@
       ],
       "vault_pointer": "state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-and-nato-secretary-general-mark-rutte-after-their-meeting-2",
       "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-and-nato-secretary-general-mark-rutte-after-their-meeting-2/"
+    },
+    {
+      "id": "20261203_us_investment_01",
+      "date": "2026-12-01",
+      "axis": "us_investment",
+      "headline": "SEC, 모건스탠리 계열사 3곳의 보안기반스왑 보고 위반으로 징계",
+      "facts": [
+        "SEC가 2026년 12월 1일 Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC, Morgan Stanley Europe SE 등 등록 SBS(보안기반스왑) 딜러 3개 계열사에 대해 보고 위반 혐의로 합의 징계 발표 (source: SEC press release)",
+        "피고소 대상은 모두 모건스탠리 그룹 계열의 등록 SBS 딜러 (source: SEC press release)"
+      ],
+      "keywords": [
+        "모건스탠리",
+        "보안기반스왑",
+        "SEC 징계",
+        "보고 위반",
+        "파생상품 규제"
+      ],
+      "linked_axes": [
+        "fed_policy",
+        "market_signals"
+      ],
+      "watchlist": [
+        "모건스탠리의 SBS 보고 위반 규모 및 과징금 규모 미공개 (원문 미포함 필요)",
+        "다른 주요 SBS 딜러들의 유사 위반 가능성",
+        "SBS 보고 의무 강화에 따른 업계 준수 비용 증가 추이"
+      ],
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations"
     },
     {
       "id": "20261203_polarization_07",
