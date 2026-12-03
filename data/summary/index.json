@@ -1,6 +1,153 @@
 {
-  "generated_at": "2026-12-02T17:50:25.292Z",
+  "generated_at": "2026-12-03T21:47:25.853Z",
   "daily": [
+    {
+      "type": "daily",
+      "date": "2026-12-04",
+      "generated_at": "2026-12-03T21:47:24.678Z",
+      "axis_counts": {
+        "geopolitics": 2,
+        "polarization": 1,
+        "fed_policy": 0,
+        "productivity_ai": 0,
+        "us_investment": 1,
+        "rates_fx": 0,
+        "commodities_energy": 1,
+        "market_signals": 0
+      },
+      "key_indicators": [
+        {
+          "axis": "market_signals",
+          "label": "잔존율 (KOSPI÷USD/KRW, 달러기준 피크 대비)",
+          "unit": "%",
+          "source": "computed",
+          "series_id": "RETENTION_RATE",
+          "source_url": null,
+          "value": 70.35477737245479,
+          "value_date": "2026-12-03",
+          "basis_date": "2026-12-03",
+          "derived_from": [
+            "kospi",
+            "usdkrw"
+          ],
+          "input_dates": {
+            "kospi": "2026-12-03",
+            "usdkrw": "2026-12-03"
+          },
+          "frequency": "D",
+          "indicator_id": "retention_rate",
+          "formula": "kospi_div_usdkrw",
+          "peak_date": "2026-06-22",
+          "fetched_at": "2026-12-03T21:39:15.536Z",
+          "week_change_pct": 19.369637849879695,
+          "week_change_basis_date": "2026-11-26",
+          "date": "2026-12-03",
+          "lag_days": 0,
+          "lag_calendar": "FX+KRX",
+          "lag_calendar_days": 1
+        },
+        {
+          "axis": "market_signals",
+          "label": "원/달러 환율",
+          "unit": "KRW",
+          "source": "Yahoo Finance",
+          "series_id": "KRW=X",
+          "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
+          "value": 1317.78,
+          "value_date": "2026-12-03",
+          "fetched_at": "2026-12-03T21:39:15.536Z",
+          "frequency": "D",
+          "indicator_id": "usdkrw",
+          "week_change_pct": -1.875691285184625,
+          "week_change_basis_date": "2026-11-26",
+          "date": "2026-12-03",
+          "lag_days": 0,
+          "lag_calendar": "FX",
+          "lag_calendar_days": 1
+        },
+        {
+          "axis": "market_signals",
+          "label": "코스피",
+          "unit": "index",
+          "source": "Yahoo Finance",
+          "series_id": "^KS11",
+          "source_url": "https://finance.yahoo.com/quote/%5EKS11",
+          "value": 5518.27,
+          "value_date": "2026-12-03",
+          "fetched_at": "2026-12-03T21:39:15.536Z",
+          "frequency": "D",
+          "indicator_id": "kospi",
+          "week_change_pct": 17.130631955573058,
+          "week_change_basis_date": "2026-11-26",
+          "date": "2026-12-03",
+          "lag_days": 0,
+          "lag_calendar": "KRX",
+          "lag_calendar_days": 1
+        },
+        {
+          "axis": "market_signals",
+          "group": "bond",
+          "label": "미국 30년물 국채금리",
+          "unit": "%",
+          "source": "FRED",
+          "series_id": "DGS30",
+          "source_url": "https://fred.stlouisfed.org/series/DGS30",
+          "value": 5.42,
+          "value_date": "2026-12-02",
+          "fetched_at": "2026-12-03T21:39:15.536Z",
+          "frequency": "D",
+          "indicator_id": "us30y",
+          "week_change_pct": 3.4351145038167887,
+          "week_change_basis_date": "2026-11-25",
+          "date": "2026-12-02",
+          "lag_days": 1,
+          "lag_calendar": "US_GOV",
+          "lag_calendar_days": 2
+        },
+        {
+          "axis": "market_signals",
+          "label": "엔/달러 환율",
+          "unit": "JPY",
+          "source": "Yahoo Finance",
+          "series_id": "JPY=X",
+          "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
+          "value": 160.864,
+          "value_date": "2026-12-03",
+          "fetched_at": "2026-12-03T21:39:15.536Z",
+          "frequency": "D",
+          "indicator_id": "usdjpy",
+          "week_change_pct": 1.0357087586208378,
+          "week_change_basis_date": "2026-11-26",
+          "date": "2026-12-03",
+          "lag_days": 0,
+          "lag_calendar": "FX",
+          "lag_calendar_days": 1
+        }
+      ],
+      "points": [
+        {
+          "title": "루비오, 우크라이나 협상 추진과 반도체 수출통제 조사를 동시 압박",
+          "body": "루비오 국무장관은 러시아군의 주당 수천 명 인명손실과 전력망 피해를 거론하며 전장이 아닌 협상을 통한 종전을 촉구했고, 양측 간 입장 차이가 여전함을 인정했다. 동시에 반도체 수출 제한 위반 의혹에 대한 조사 필요성을 강조했으며 Nvidia 등 관련 기업이 조사에 전면 협력하기로 했다고 밝혀, 지정학적 긴장과 기술 수출통제 리스크가 맞물리고 있음을 시사한다.",
+          "axes": [
+            "geopolitics"
+          ]
+        },
+        {
+          "title": "NATO 동맹국 국방비 증액과 미국의 글로벌 공약 재확인",
+          "body": "미국은 이미 국방비를 증액한 6~7개 NATO 회원국과 추가 협의를 진행할 예정이며, 유럽 전력배치 재검토는 지연되고 있다. 한편 이란에는 군사개입 대신 경제적 압박 전략을 유지 중이며, 이란 대통령이 재정난과 보조금 삭감 필요성을 공개 언급한 점은 압박 전략의 실효성을 보여주는 신호로 해석된다.",
+          "axes": [
+            "geopolitics"
+          ]
+        },
+        {
+          "title": "미국 전력망, 여름철 역대 최고 발전량 기록—천연가스·재생에너지 동반 성장",
+          "body": "2026년 6~9월 기록적 폭염으로 냉방 수요가 급증하며 미국 전력부문 발전량이 사상 최고치를 경신했다. 천연가스 발전량도 여름 기준 최고 기록을 세웠고 재생에너지 역시 시장점유율을 확대해, 에너지 믹스 전환과 수요 증가가 동시에 진행되는 구조적 변화를 보여준다.",
+          "axes": [
+            "commodities_energy"
+          ]
+        }
+      ]
+    },
     {
       "type": "daily",
       "date": "2026-12-03",
