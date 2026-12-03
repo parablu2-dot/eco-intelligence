@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:30:20.377Z",
+  "generated_at": "2026-12-03T21:33:48.700Z",
   "counts": {
     "geopolitics": 432,
     "polarization": 338,
@@ -7,7 +7,7 @@
     "productivity_ai": 59,
     "us_investment": 74,
     "rates_fx": 55,
-    "commodities_energy": 65,
+    "commodities_energy": 66,
     "market_signals": 300
   },
   "notes": [
@@ -36,6 +36,36 @@
         "CBO 분석 역량의 AI 의존도 증가에 따른 기관 중립성 보호 방안"
       ],
       "source_url": "https://www.cbo.gov/publication/62883",
+      "vault_pointer": null
+    },
+    {
+      "id": "20261204_commodities_energy_01",
+      "date": "2026-12-03",
+      "axis": "commodities_energy",
+      "headline": "미국 전력부문 여름 발전량 사상 최고 기록, 천연가스와 재생에너지가 수요 충당",
+      "facts": [
+        "2026년 6월~9월 미국 전력부문 발전량이 사상 최고치 도달 (EIA 공식 발표)",
+        "기록적 고온으로 냉방 수요 증가가 발전량 증가를 견인 (June–September 2026)",
+        "천연가스 발전 기록 갱신 (여름 기간)",
+        "재생에너지 발전이 시장점유율 증가 (동일 기간)"
+      ],
+      "keywords": [
+        "천연가스 발전",
+        "재생에너지",
+        "전력 수요",
+        "폭염",
+        "에너지 믹스",
+        "미국 전력망"
+      ],
+      "linked_axes": [
+        "market_signals"
+      ],
+      "watchlist": [
+        "폭염 상황의 지속성이 전력 인프라 스트레스로 전환될 가능성",
+        "천연가스 공급망 추적 필요 (여름 고수요 충족 비용 구조)",
+        "재생에너지 간헐성이 피크 수요 대응에서 차지하는 역할 평가 필요"
+      ],
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
       "vault_pointer": null
     },
     {
