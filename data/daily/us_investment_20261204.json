@@ -1,0 +1,28 @@
+[
+  {
+    "id": "20261204_us_investment_01",
+    "date": "2026-12-02",
+    "axis": "us_investment",
+    "headline": "SEC, 1940년 투자자문업법 하에서 투자자문가의 의결권 행사 책임에 관한 보충 지침 발표",
+    "facts": [
+      "2026년 12월 2일 SEC가 투자자문가의 의결권 행사 책임에 관한 보충 지침 발표 (SEC Press Release 2026-120)"
+    ],
+    "watchlist": [
+      "의결권 행사 기준의 구체적 개정 내용 확인 필요",
+      "투자자문가의 준수 의무 강화 수준과 시장 영향도",
+      "소규모 자문가의 비용 부담 및 준수 시간"
+    ],
+    "keywords": [
+      "투자자문가",
+      "의결권 행사",
+      "1940년법",
+      "투자자 보호",
+      "재정지배",
+      "규제"
+    ],
+    "linked_axes": [
+      "fed_policy"
+    ],
+    "source_url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers"
+  }
+]
