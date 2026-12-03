@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T21:07:29.465Z",
+  "generated_at": "2026-12-03T21:08:44.269Z",
   "counts": {
     "geopolitics": 432,
-    "polarization": 337,
+    "polarization": 338,
     "fed_policy": 83,
     "productivity_ai": 59,
     "us_investment": 73,
@@ -11,6 +11,33 @@
     "market_signals": 300
   },
   "notes": [
+    {
+      "id": "20261204_polarization_01",
+      "date": "2026-12-03",
+      "axis": "polarization",
+      "headline": "CBO, 의회 데이터 태스크포스에 AI 기반 경제분석 협력 현황 제시",
+      "facts": [
+        "2026년 12월 3일 Congressional Budget Office가 Aaron Krupkin, George McArdle, Eric Schulman의 AI 활용 EEAA(Economic and Demographic Analysis) 보고서 작업을 의회 데이터 태스크포스에 발표 (출처: CBO Publication #62883)"
+      ],
+      "keywords": [
+        "AI 활용",
+        "의회예산국",
+        "경제분석 자동화",
+        "데이터 거버넌스",
+        "정책 연구 기술화"
+      ],
+      "linked_axes": [
+        "fed_policy",
+        "productivity_ai"
+      ],
+      "watchlist": [
+        "AI 기반 거시경제 분석의 편향성 및 신뢰도 검증 필요",
+        "의회 정책결정에 AI 산출물이 미치는 영향력 및 투명성",
+        "CBO 분석 역량의 AI 의존도 증가에 따른 기관 중립성 보호 방안"
+      ],
+      "source_url": "https://www.cbo.gov/publication/62883",
+      "vault_pointer": null
+    },
     {
       "id": "20261203_market_signals_06",
       "date": "2026-12-03",
