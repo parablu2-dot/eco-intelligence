@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T21:49:01.606Z",
+  "generated_at": "2026-12-04T10:33:16.898Z",
   "counts": {
-    "geopolitics": 432,
+    "geopolitics": 431,
     "polarization": 338,
     "fed_policy": 83,
     "productivity_ai": 59,
@@ -237,6 +237,35 @@
       "vault_pointer": null
     },
     {
+      "id": "20261204_geopolitics_01",
+      "date": "2026-12-03",
+      "axis": "geopolitics",
+      "headline": "미국-EU, 제8차 대중국 대화 개최…경제안보·외교정책 협력 강화",
+      "facts": [
+        "2026년 12월 3일 미국 국무부 정치담당 차관(Allison Hooker)과 EU 외교청(EEAS) 정치담당 차석(Olof Skoog)이 브뤼셀에서 미-EU 대중국 대화 제8차 회의 공동 주재",
+        "양측이 중국에 대한 전략적 평가를 공유하고 경제안보·외교정책 관련 상호 관심사안 논의",
+        "미국과 유럽에 대한 함의(implications) 논의"
+      ],
+      "keywords": [
+        "미-EU 협력",
+        "중국 전략",
+        "경제안보",
+        "지정학적 대응",
+        "다자주의"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "market_signals"
+      ],
+      "watchlist": [
+        "미-EU 대중국 경제제재 조율 범위",
+        "반도체·핵심광물 공급망 보호 협의 내용",
+        "대만·남중국해 관련 외교 입장 차이"
+      ],
+      "vault_pointer": "us-state-dept/2026/12/8th-us-eu-dialogue-china.md",
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/8th-meeting-of-u-s-eu-dialogue-on-china/"
+    },
+    {
       "id": "20261204_commodities_energy_01",
       "date": "2026-12-03",
       "axis": "commodities_energy",
@@ -448,82 +477,6 @@
         "fed_policy"
       ],
       "source_url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers"
-    },
-    {
-      "id": "20261204_geopolitics_02",
-      "date": "2026-12-02",
-      "axis": "geopolitics",
-      "headline": "Rubio affirms NATO modernization through allied defense spending increases; U.S. maintains global commitments amid Ukraine negotiation push and Iran economic pressure campaign",
-      "facts": [
-        "Secretary of State Marco Rubio met at NATO Headquarters in Brussels on December 2, 2026",
-        "Rubio stated U.S. will meet with 6-7 NATO countries that have already increased defense spending",
-        "European posture review was originally scheduled for early December 2026 but remains incomplete",
-        "Rubio confirmed U.S. is not involved in major combat operations against Iran; focus is on economic campaign",
-        "Iran's president publicly stated on television that the country has no money, requiring subsidy cuts",
-        "Yale Conflict Observatory reports 38,000 children have been forcibly removed from Ukraine to Russia or occupied Crimea since 2022",
-        "G20 summit planned for Miami in approximately 5-6 days from December 2, with 34 countries and 12-14 observer countries attending",
-        "Russia was invited to G20; no confirmation of Putin's attendance as of the briefing",
-        "Starlink commercial service operating as intended for Ukraine defense; Starshield defense contracts not yet operational/finalized",
-        "U.S. is seeking minimum 60-90 day humanitarian ceasefire in Sudan conflict",
-        "UAE announced removal from Sudan Quad mediation group with immediate effect",
-        "Rubio stated Nvidia has committed to full cooperation on investigation regarding semiconductor export diversion"
-      ],
-      "keywords": [
-        "NATO 현대화",
-        "우크라이나 협상",
-        "이란 경제 압박",
-        "G20 정상회담",
-        "반도체 수출통제"
-      ],
-      "linked_axes": [
-        "us_investment",
-        "rates_fx",
-        "polarization"
-      ],
-      "watchlist": [
-        "European posture review delayed — potential shift in U.S. troop commitments unclear; market reaction risk if details reveal significant reductions",
-        "Ukraine negotiation timeline and terms undefined — Russian willingness to engage remains unconfirmed; spillover risk into NATO territory acknowledged",
-        "Iran regime stability under economic pressure — potential for miscalculation or asymmetric response given lack of major combat operations buffer",
-        "Hybrid warfare escalation in Eastern Europe — sabotage, strikes on infrastructure spreading beyond Ukraine battlefield; attribution and NATO coordination gaps",
-        "Sudan humanitarian crisis funding gaps — U.S. leverage over regional mediators (UAE, Saudi, Egypt) weakening as actors withdraw from coordination",
-        "Semiconductor supply chain security — ongoing investigation into Nvidia chips; regulatory tightening on China trade may reshape semiconductor investment flows"
-      ],
-      "vault_pointer": "state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-25/",
-      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-25/"
-    },
-    {
-      "id": "20261204_geopolitics_01",
-      "date": "2026-12-02",
-      "axis": "geopolitics",
-      "headline": "루비오 국무장관, 반도체 수출 통제 위반 조사 필요성 강조 및 우크라이나 전쟁 협상 추진 의지 표명",
-      "facts": [
-        "2026년 12월 2일 NATO 본부(브뤼셀)에서 마르코 루비오 국무장관 겸 국가안보보좌관이 NBC 뉴스 앤드레아 미첼 기자와 인터뷰 진행",
-        "루비오 국무장관: '특정 반도체·칩이 수출 제한 대상국으로 반출된 사실이 증명되면 조사 필요'",
-        "루비오 국무장관: 'Nvidia를 포함한 해당 기업이 조사에 완전히 협력하기로 동의함'",
-        "루비오 국무장관: '러시아군이 주당 수천 명의 인명손실을 입고 있으며, 우크라이나 전력망 피해가 작년 피해 위에 추가로 발생 중'",
-        "루비오 국무장관: '전 세계적으로 방공 미사일 부족 상태이며, 유럽 동맹국들의 비축분을 PURL 프로그램을 통해 우크라이나에 제공 중'",
-        "루비오 국무장관: '우크라이나 전쟁은 전장이 아닌 협상 합의로 종료되어야 하며, 현재 양측 간 갭이 존재함'"
-      ],
-      "keywords": [
-        "반도체 수출 통제",
-        "우크라이나 협상",
-        "NATO 방위산업",
-        "미중 경제 안보",
-        "AI·초지능 패권",
-        "러시아 인명손실"
-      ],
-      "linked_axes": [
-        "us_investment",
-        "market_signals",
-        "fed_policy"
-      ],
-      "watchlist": [
-        "Nvidia 반도체 불법 중국 반출 규모 및 타사 연루 가능성",
-        "NATO 연간 방공 미사일 생산 확대 일정 및 산업기지 재건 타임라인",
-        "미국-러시아 간 우크라이나 협상 중개 채널의 실질적 진전 여부",
-        "미국 AI·반도체 산업 패권 유지와 동맹국 경제이익 균형 갈등 심화"
-      ],
-      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-with-andrea-mitchell-of-nbc-news/"
     },
     {
       "id": "20261203_productivity_ai_01",
