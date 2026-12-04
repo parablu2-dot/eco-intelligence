@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:03:46.954Z",
+  "generated_at": "2026-12-04T11:16:10.427Z",
   "counts": {
     "geopolitics": 431,
     "polarization": 338,
@@ -8,204 +8,178 @@
     "us_investment": 74,
     "rates_fx": 55,
     "commodities_energy": 66,
-    "market_signals": 307
+    "market_signals": 306
   },
   "notes": [
-    {
-      "id": "20261204_market_signals_07",
-      "date": "2026-12-04",
-      "axis": "market_signals",
-      "headline": "Marvell(MRVL) 주가, 전주 대비 23.3% 급등 — 12/1 실적 발표 후 변동성 확대, 12/3 161.45달러",
-      "facts": [
-        "2026년 12월 1일 장 마감 후 Marvell은 2027회계연도 3분기(10월 31일 마감) 실적을 발표, 매출 31.55~31.6억 달러(전년比 +52%), 비GAAP EPS 1.11달러를 기록했으며 데이터센터 매출은 전년比 75% 증가했다 (Yahoo Finance, Fool.com, 2026-12-02).",
-        "Marvell은 2028회계연도 매출 전망을 기존 대비 상향해 220억 달러 이상(전년比 +80% 이상 성장)으로 제시했다 (Fool.com, 2026-12-02).",
-        "실적 발표 직후인 12월 2일, 순이익 호조에도 불구하고 Lumentum Holdings 인수(1150억 달러 규모 전액 주식교환, Lumentum 주주에 Marvell 1주당 4.5주 배정)에 따른 희석 우려로 주가는 장전 거래에서 한때 7~8% 하락했다 (Stocktwits, TradingView, 2026-12-02/03).",
-        "실적 발표를 전후해 Jefferies는 목표주가를 450달러에서 250달러로, Piper Sandler는 245달러로 하향했으며, Wells Fargo는 220달러로 하향한 반면 Morgan Stanley는 196달러에서 210달러로, Raymond James는 280달러로 상향 조정했다 (Yahoo Finance 2026-12-02, Defense World 2026-12-03).",
-        "12월 3일 Marvell 주가는 전일 대비 약 6% 상승한 162.97달러를 기록했으며, 이는 엔비디아 CEO 젠슨 황의 미국 상원 청문회를 전후한 반도체 업종 전반의 동반 반등(Arm +5%, Applied Materials +5%)과 함께 나타난 현상이다 (Yahoo Finance/24/7 Wall St, 2026-12-03).",
-        "Marvell 주가는 10월 중순 고점(월간 고점 약 192.31달러) 대비 11월 한 달간 약 26~41% 급락했었고, 이번 12월 반등은 그 낙폭의 일부를 되돌리는 과정에서 나타났다 (FX Leaders, 247wallst.com, 2026-12-01/03).",
-        "이번 변동은 단일 요인이 아니라 (1) 분기 실적 호조·가이던스 상향이라는 펀더멘털 요인과 (2) Lumentum 인수 관련 희석 우려 및 엔비디아 CEO 상원 청문회를 계기로 한 반도체 섹터 전반의 투기적·심리적 동반 변동이라는 외부 충격 요인이 중첩된 것으로 확인된다 (Yahoo Finance, Schwab, 2026-12-02/03)."
-      ],
-      "keywords": [
-        "마벨",
-        "AI반도체",
-        "루멘텀인수",
-        "젠슨황청문회",
-        "실적가이던스",
-        "변동성"
-      ],
-      "linked_axes": [
-        "productivity_ai",
-        "us_investment"
-      ],
-      "watchlist": [
-        "Lumentum 인수 관련 주주 승인 및 희석 리스크 지속 여부",
-        "AI 데이터센터 투자 지속성에 대한 투자자 신뢰 회복 여부",
-        "반도체 섹터 전반의 정치적 이벤트(상원 청문회 등) 민감도"
-      ],
-      "source_url": "https://finance.yahoo.com/quote/MRVL"
-    },
     {
       "id": "20261204_market_signals_06",
       "date": "2026-12-04",
       "axis": "market_signals",
-      "headline": "Broadcom(AVGO) 주가, 전주 대비 14.4% 급등하며 12/3 종가 $344.08 기록 — 실적 발표(12/9) 전 반도체 섹터 랠리와 애널리스트 호평이 주도",
+      "headline": "Marvell(MRVL) 주가가 전주 대비 23.3% 급등, 12/3 종가 161.45달러로 5거래일 연속 상승",
       "facts": [
-        "Yahoo Finance 기준 AVGO는 2026-12-03 현재 344.08달러로, 전주 대비 14.4% 상승함.",
-        "이 변동은 실적 발표(Fundamental)가 아니라 외부 촉매(애널리스트 의견·반도체 섹터 전반 랠리)에 의한 것으로, Broadcom의 4분기 실적 발표는 아직 나오지 않은 상태(2026년 12월 9일 장 마감 후 예정)임.",
-        "12월 1일 화요일 AVGO는 전일 종가 324.30달러에서 341.86달러로 5.41% 상승, 시가총액이 850억 달러 이상 늘어났다.",
-        "같은 날 트레피스(Trefis) 분석에 따르면 Broadcom itself put out no earnings report or SEC filing, and 31 of the 34 other semiconductor companies worth $2 billion or more rose too.",
-        "직전 3거래일 연속 상승세였으며, Tuesday was Broadcom's third gain in a row, after gains of 3.8% on Friday, November 27, and 3.8% on Monday.",
-        "상승 촉발 요인 중 하나는 모건스탠리 애널리스트 Joseph Moore가 Broadcom을 반도체 업종 '톱픽'으로 지정한 것으로, Morgan Stanley analyst Joseph Moore had identified Broadcom as the firm's \"Top Pick\" in semiconductors, a title previously held by Nvidia.",
-        "또 다른 촉매는 GF Securities 애널리스트 Jeff Pu가 제기한 구글과의 커스텀 TPU 계약 연장 전망으로, The rally is fueled by a reported extension of its custom TPU deal with Google through 2031 and strong early tests of its Jalapeño AI chip.",
-        "동반 상승한 반도체 피어그룹의 중앙값 상승폭은 5.2%였으며, Among the companies on Trefis's peer list for Broadcom, Advanced Micro Devices gained 8.4% while Nvidia rose 2.7%.",
-        "다가오는 2026 회계연도 4분기 실적 가이던스는 매출 약 348억 달러(+93% YoY), AI 반도체 매출 약 217억 달러(+236% YoY)이며, Broadcom's guidance points to fourth-quarter revenue of about $34.8 billion, up 93%, and AI semiconductor revenue of about $21.7 billion, up 236%. That follows third-quarter revenue of $29.6 billion and AI chip sales of $16.7 billion.",
-        "다만 이번 랠리에도 불구하고 its stock is down about 35% from its all-time high set in June 상태로, 연중 고점 대비 여전히 큰 폭의 낙폭을 보이고 있다."
+        "Yahoo Finance 기준 MRVL은 2026-12-03 161.45달러로 마감했으며, 전주 대비 23.3% 상승(5거래일 연속 랠리)했다.",
+        "On December 03, 2026, Marvell Technology Inc MRVL shares rose 4.9% to $161.45, extending a sharp one-week rally of 23.3%.",
+        "Fundamental 요인: Marvell's data center revenue jumped 75% year over year to $2.65 billion, lifting total Q3 sales by 52% to a record $3.16 billion. (2026-12-01 실적 발표)",
+        "Quarterly revenue rose 52.1% to $3.16 billion, while net income fell to $693.1 million from $1.90 billion a year earlier.",
+        "실적 발표 직후에는 순이익 감소와 밸류에이션 우려로 주가가 하락했다가, Morgan Stanley의 목표주가 상향 등 애널리스트 재평가로 반등했다: Marvell shares rose 4.9% after Morgan Stanley raised its price target to $210 from $196, while maintaining an equal-weight rating.",
+        "외부/섹터 충격 요인: Chip stocks outside NVIDIA are recovering from Wednesday's selloff, and one AI networking specialist is leading the rebound. Marvell Technology (NASDAQ:MRVL) stock is at $162.97, up 6% in morning trading. The company raised its outlook on December 1, before the prior session's pullback. 이는 Jensen Huang의 상원 청문회를 둘러싼 반도체 섹터 전반의 반등과 겹쳤다.",
+        "같은 기간 반도체 섹터 지수도 강세였다: So far this year, MRVL shares have rallied nearly 72%. In comparison, the iShares Semiconductor ETF (SOXX) and the VanEck Semiconductor ETF (SMH), which hold Marvell shares, have risen over 38% and 25%, respectively, over the same period.",
+        "리테일 투심도 단기 변동에 기여: On Stocktwits, retail investors' sentiment around MRVL stock jumped from 'neutral' to 'extremely bullish' over 24 hours as message volume surged to 'extremely high' in the same period, 이는 투기적 쏠림 요소로 해석 가능.",
+        "Lumentum 인수와 관련해 Marvell said it is increasingly optimistic about closing its all-stock Lumentum acquisition by the end of 2027, earlier than its previous target of the first half of 2028.",
+        "급등에도 불구하고 The stock is still down 6.1% over one month and sits roughly 51% below its 52-week high of $329.88, while trading about 128% above its 52-week low of $70.69. Year to date, shares are up 90.3%.",
+        "결론: 이번 23.3% 급등은 ①12/1 실적 발표(데이터센터 매출 급증, Fundamental)와 ②반도체 섹터 전반의 외부 충격성 반등(Huang 청문회, 애널리스트 목표가 상향, 리테일 투기 심리)이 복합적으로 작용한 사례로, 단일 요인으로 환원되지 않는다."
       ],
       "keywords": [
-        "브로드컴",
-        "반도체랠리",
-        "모건스탠리탑픽",
-        "AI커스텀칩",
-        "구글TPU계약",
-        "4분기실적발표전"
+        "Marvell",
+        "AI반도체",
+        "데이터센터매출",
+        "애널리스트목표가상향",
+        "반도체섹터반등",
+        "Lumentum인수"
       ],
-      "source_url": "https://finance.yahoo.com/quote/AVGO"
+      "linked_axes": [
+        "productivity_ai"
+      ],
+      "source_url": "https://finance.yahoo.com/quote/MRVL"
     },
     {
       "id": "20261204_market_signals_05",
       "date": "2026-12-04",
       "axis": "market_signals",
-      "headline": "CXMT(688825.SS)가 11월 하순 저점 대비 반등하며 전주 대비 16.1% 상승, 2026-12-03 종가 39.1위안 기록",
+      "headline": "Broadcom(AVGO) 주가, 전주 대비 14.4% 급등(2026-12-03 종가 344.08달러) — 12월 9일 실적 발표를 앞두고 반도체 섹터 랠리와 애널리스트 상향이 주도",
       "facts": [
-        "Yahoo Finance 기준 2026-12-03 CXMT(688825.SS) 종가는 39.10위안(전일 대비 -0.89%, 시가총액 CNY 2.654T)이다.",
-        "688825 all-time low was 36.13 CNY, reached on Nov 17, 2026, while the all-time high of 61.80 CNY came on Aug 17, 2026.",
-        "CXMT는 2026년 11월 4일 상하이거래소 공시를 통해 자사주 매입 한도를 최대 50억 위안으로 두 배 늘렸으며, 이는 STAR Market 사상 최대 규모 자사주 매입이고, 해당 발표 당일 주가는 13.63% 급등해 44.09위안에 마감했다.",
-        "11월 19일 이사회는 자사주 매입 한도를 25억~50억 위안으로 재조정하고 매입 상한가를 주당 63.78위안으로 낮췄으며, 11월 6일 종가 40.41위안 기준 20거래일 연속 20% 하락했다는 요건을 근거로 들었다.",
-        "회사는 3분기 매출이 전년 대비 613.18% 급증했고 순이익이 흑자 전환했으며 매출총이익률이 89.53%에 달했다고 밝혔다.",
-        "CXMT는 상장 3개월 만인 10월 28일 상하이종합지수에 4.67%의 비중으로 편입되어 지수 내 최대 비중 종목이 되었다.",
-        "패시브 트래커들은 이 지수 편입에 따라 12월 중 본토 추종자금이, 이듬해 2~3월 중 글로벌 추종자금이 CXMT 주식을 매수할 예정이며 이는 유동주식의 약 16%에 해당하는 수급 효과로 추정된다.",
-        "11월 12일에는 미국 공화당 상원의원이 CXMT의 미국 시장 접근을 금지할 것을 촉구하는 등 지정학적 리스크 뉴스가 겹쳐 있었다.",
-        "원인 성격 구분: 이번 11월 말~12월 초 반등은 1) 자사주 매입 확대·3분기 실적 호조 등 펀더멘털 요인과 2) 상하이종합지수 편입에 따른 기계적 패시브 매수(수급/기술적 요인)가 결합된 결과로, 순수한 외부 지정학적 충격만으로는 설명되지 않는다."
+        "Yahoo Finance 기준 AVGO는 2026-12-03 344.08달러를 기록했으며, 전주 대비 14.4% 상승함(source: Yahoo Finance, series_id AVGO).",
+        "이번 급등은 실적 발표(펀더멘털) 확정 이전에 발생한 것으로, 외부 촉매(애널리스트 의견 변화·섹터 전반 랠리)에 의한 투기적 성격이 강함: 2026-12-01 Trefis 분석에 따르면 \"Broadcom itself put out no earnings report or SEC filing, and 31 of the 34 other semiconductor companies worth $2 billion or more rose too\"로 확인됨.",
+        "2026-11-30 Morgan Stanley 애널리스트 Joseph Moore가 Broadcom을 반도체 업종 'Top Pick'으로 지정하며 기존 1위였던 Nvidia를 대체했고, 이 소식이 12월 1일 주가를 끌어올린 핵심 재료였다(Motley Fool, 2026-12-01).",
+        "같은 날 GF Securities 애널리스트 Jeff Pu는 매수 의견과 목표가 467달러를 유지했으며, Google과의 TPU(커스텀 칩) 파트너십이 2031년까지 연장될 가능성을 제시해 투자심리를 자극했다(Journalarta, 2026-12-01).",
+        "12월 1일 하루 AVGO는 5.41~6.26%(종목별 집계 상이) 급등해 종가 341.86~345.57달러를 기록했고, 이는 시가총액 약 850억 달러 증가에 해당한다(JKN, 2026-12-02).",
+        "펀더멘털 측면에서는 Broadcom이 2026-12-09 FY2026 4분기 실적 발표를 예정하고 있으며, 회사의 기존 가이던스는 매출 약 348억 달러(전년比 +93%), AI 반도체 매출 217억 달러(전년比 +236%)로, 애널리스트들은 이 가이던스를 상회하는 어닝 서프라이즈를 기대하고 있다(SEC 8-K, Gurufocus 2026-12-02).",
+        "즉 이번 14.4% 변동은 아직 공식 실적 발표 전 단계에서 나온 것으로, 실제 펀더멘털 확정 이벤트라기보다는 애널리스트 등급 상향과 반도체 섹터 전반의 투기적 순환매(rotation)에 의한 외부 충격성 랠리로 해석된다."
       ],
       "keywords": [
-        "자사주매입",
-        "DRAM슈퍼사이클",
-        "상하이종합지수편입",
-        "패시브자금유입",
-        "3분기실적호조",
-        "미중반도체갈등"
+        "브로드컴",
+        "반도체랠리",
+        "AI칩",
+        "모건스탠리탑픽",
+        "구글TPU",
+        "실적발표"
       ],
-      "linked_axes": [
-        "commodities_energy",
-        "geopolitics"
-      ],
-      "source_url": "https://finance.yahoo.com/quote/688825.SS"
+      "source_url": "https://finance.yahoo.com/quote/AVGO"
     },
     {
       "id": "20261204_market_signals_04",
       "date": "2026-12-04",
       "axis": "market_signals",
-      "headline": "Kioxia(285A) 주가, 11/25 급락 후 11/26~12/3 사이 7,762엔→10,370엔으로 33.6% 급등, 최근 1주 +25.7%",
+      "headline": "CXMT(688825.SS)가 11월 중순 52주 신저가(32.17~36.13위안)까지 급락한 뒤, 12월 4일 기준 전주 대비 16.7% 반등해 39.3위안을 기록",
       "facts": [
-        "Yahoo Finance 기준 2026-12-03 Kioxia(285A) 종가는 10,370엔으로 전일 대비 +726엔(+7.53%) 상승했다.",
-        "직근 값동 포인트: 11/26〜12/3에 주가는 7,762엔에서 10,370엔으로 33.6% 상승했으며, 11/25의 -14.18% 급락 후 반등이 연일 지속되는 국면이다.",
-        "블랙록 재팬 등이 12월 3일 제출한 대량보유보고서에서 Kioxia(285A) 주식을 9222만주 이상, 5.62% 보유한 것으로 확인되었으며, 해당일 주가는 551엔 상승한 1만195엔으로 마감, 5일간 상승률은 28.24%에 달했다.",
-        "2026년 12월 3일 도쿄 증시에서 Kioxia(285A)는 726엔 상승한 1만370엔(+7.53%)으로 마감했으며, 종가 기준 1만엔대 회복은 11월 4일 이후 처음이다.",
-        "12월 2일 상승은 미국 반도체 지수(필라델피아 반도체지수, SOX)가 4.7% 상승하며 일본 기술·반도체 관련주 수요를 되살린 점과 엔화가 달러당 160.75엔으로 4개월 만의 최저 수준을 기록하며 수출기업 심리를 지지한 두 가지 외부 요인이 뒷받침했다.",
-        "전일 미국 증시에서 반도체 관련주 매수세가 두드러지며 필라델피아 반도체지수(SOX)가 4.7% 급등했고, 엔비디아 젠슨 황의 미 하원 비공개 청문회 증언이 무난히 통과되면서 시장 심리가 개선되어 Kioxia 주가가 25일 이동평균선을 돌파했다.",
-        "Morningstar 보고서에 따르면 Kioxia는 9월 분기 매출 2.5조엔, 영업이익률 80%로 전분기 대비 각각 40%, 856bp 상승했으나, 경영진은 12월 분기 매출이 전분기 대비 1% 증가에 그칠 것이라는 둔화된 가이던스를 제시했다.",
-        "판단: 이번 1주일간의 25.7%(검색된 거래일 기준으로는 최대 33.6%) 급등은 10월 말~11월 초 발표된 실적(9월분기 호실적-12월분기 둔화 가이던스 혼재)이라는 펀더멘털 요인보다는, 11/25 급락 이후의 기술적 반등, 미국 반도체지수(SOX) 급등, 엔저, 엔비디아 관련 정치 리스크 완화, 블랙록 등 기관 보유 공시 같은 외부 시장심리·수급(투기적 자금 유출입) 요인이 주된 동인으로 분석된다."
+        "TradingView 데이터 기준 688825는 2026년 11월 17일 52주 신저가 36.13위안을 기록했으며, CNBC 데이터는 52주 저가 32.17위안의 기록일을 2026년 11월 26일로 표시함.",
+        "BNP Paribas는 2026년 11월 24일(현지시간 수요일) CXMT의 목표주가를 48.80위안에서 35위안으로 하향 조정하며 중립(Neutral) 의견을 유지함.",
+        "2026년 11월 4일, CXMT 회장 Zhu Yiming이 자사주 매입 한도를 기존 20억 위안에서 500억 위안으로 25배 확대하는 제안을 제출했으며, 발표 직후 주가는 전일 7% 하락 후 2.3% 반등해 39.68위안을 기록함.",
+        "글로벌타임스 보도에 따르면 중국 인민은행이 증시 안정을 위해 자사주 매입 재대출(relending) 금리를 0.25%p 인하(1%로)한 날, CXMT는 13.63% 급등했고 거래대금은 200억 위안을 넘어섬.",
+        "stockanalysis.com 기준 CXMT는 2026년 12월 1일 39.27위안(-1.38%)에 마감했고, Investing.com 기준 12월 3일 종가는 39.10위안이었음.",
+        "CXMT는 2026년 10월 30일 3분기 실적을 발표했으며, 10월 19일에는 9개월 매출이 전년 대비 8~9배 증가할 것이라는 예상치에도 불구하고 주가가 7.6%~8.9% 하락하는 등 실적 호조와 주가 방향이 반대로 움직인 바 있음.",
+        "분류: 이번 주간 16.7% 반등은 신규 실적 발표(펀더멘털)에 의한 것이라기보다, 자사주 매입 한도 대폭 확대(기업 자체 조치)와 중국 인민은행의 증시 부양 정책(재대출 금리 인하) 등 정책·유동성 성격의 외부 요인이 복합적으로 작용한 것으로 파악됨 — 순수 영업실적 발표 모멘텀은 아님."
       ],
       "keywords": [
-        "키오크시아",
-        "반도체주 급등락",
-        "엔저",
-        "기관투자자 매집",
-        "AI 메모리 수요",
-        "변동성 장세"
+        "자사주매입",
+        "중국증시부양책",
+        "52주신저가",
+        "메모리반도체",
+        "인민은행정책",
+        "AI메모리수요"
       ],
-      "source_url": "https://finance.yahoo.com/quote/285A.T"
+      "linked_axes": [
+        "commodities_energy"
+      ],
+      "source_url": "https://finance.yahoo.com/quote/688825.SS"
     },
     {
       "id": "20261204_market_signals_03",
       "date": "2026-12-04",
       "axis": "market_signals",
-      "headline": "Micron(MU) 주가, 전주 대비 26.6% 급등해 12/3 종가 761.10달러 기록 — 골드만삭스 투자의견 상향이 주요 촉매",
+      "headline": "Kioxia(285A.T) 주가, 최근 1주일간 18.1% 급등 후 12/4 하루 만에 -6.05%로 반락하며 9,743엔 마감 — 자사주매입·미국 상장 추진과 반도체 섹터 롤러코스터가 겹친 복합 변동",
       "facts": [
-        "MU(Micron Technology) 주가는 2026년 12월 3일 종가 기준 $761.10로 전일 대비 +5.78%($41.59) 상승했다.",
-        "2026년 12월 3일 장 개장 전 골드만삭스 애널리스트 James Schneider가 Micron 투자의견을 Neutral에서 Buy로 상향 조정했다.",
-        "골드만삭스는 2026년 12월 3일 Micron 투자의견을 상향하면서도 목표주가는 기존 $1,250에서 $1,100로 하향 조정했다.",
-        "골드만삭스는 2028년 AI 데이터센터 건설 규모가 약 57기가와트로 2027년 약 35기가와트에서 증가할 것으로 전망해 메모리 붐이 정점에 달했다는 우려를 반박했다.",
-        "Micron 주가는 10월에 약 17%, 11월에 약 22% 하락해 두 달간 누적 약 35% 하락했으며, 사상 최고가 대비 약 41% 낮은 수준까지 떨어졌었다.",
-        "앞서 Micron은 사상 최고 수준의 AI 기반 실적을 기록했음에도 불구하고, 둔화된 D램 가격 전망과 관세 위협이 겹치며 한 달 사이 주가가 3분의 1 가까이 하락한 바 있다.",
-        "12월 1일 UBS 글로벌 테크놀로지·AI 컨퍼런스에서 Micron CEO Sanjay Mehrotra는 2027~2028년 메모리 수급이 2026년보다 더 타이트해질 것이라고 발언했다.",
-        "Micron은 2027년 HBM(고대역폭메모리) 비트 공급 물량의 대부분에 대해 전년 대비 큰 폭의 가격 인상을 포함한 계약을 확보했다고 밝혔다.",
-        "TradingView 데이터 기준 MU의 1주일 변동률은 +34.09%로 집계되어, 입력된 전주 대비 26.6% 상승 수치와 궤를 같이 한다.",
-        "이번 급등은 실적 발표(12월 17일 예정) 이전에 애널리스트 투자의견 변경과 AI 수요 펀더멘털 전망 변화에 의한 것으로, 지정학적 쇼크나 투기적 요인이 아닌 Fundamental(애널리스트 상향+AI 데이터센터 수요 전망) 성격의 변동으로 판단된다."
+        "Yahoo Finance 기준 285A.T는 2026-12-04 종가 9,743엔, 전일 대비 -6.05%를 기록했다 (출처: finance.yahoo.com/quote/285A.T).",
+        "Yahoo Finance Japan에 따르면 11/26~12/3 사이 주가는 7,762엔에서 10,370엔으로 33.6% 상승했으며, 이는 11/25 -14.18% 급락 이후 연속 반등 국면이었다.",
+        "2026-12-04 하루 동안 고가 11,370엔, 저가 10,565엔을 기록하며 장중 변동폭이 1,900엔을 넘었고, 결국 -6.05% 하락한 9,743엔으로 마감했다 (CRYPTO TIMES).",
+        "Kioxia는 2026-12-04 장 마감 후 발행주식총수의 25.0%에 해당하는 최대 4억주, 총액 2조2,000억엔 규모의 자사주 취득 한도를 설정한다고 발표했으며, 이 소식에 PTS(私設取引システム)에서 주가가 동 종가 대비 14.1% 높은 수준까지 급등했다 (株探/みんかぶ, 2026-12-04).",
+        "Investing.com은 Kioxia가 136억 달러(약 2.2조엔) 규모 자사주 매입과 동시에 미국 상장(U.S. listing)을 신청했다고 보도했으며, Kioxia는 AI 프로세서와 데이터센터의 핵심 부품인 NAND 플래시 메모리와 SSD를 생산한다 — 이는 Fundamental(기업 정책 발표) 요인에 해당한다.",
+        "같은 Investing.com 보도에 따르면 12/4 직전 목요일 OpenAI의 4분기 매출 목표 미달 보도가 AI 지출 관련 우려를 키웠고, 미국 상무부가 중국의 첨단 반도체 접근을 제한하는 규정을 강화하면서 추가적인 수요 둔화 우려가 제기됐다 — 이는 종목 실적과 직접 무관한 외부 뉴스/지정학적 충격 요인이다.",
+        "12/4 상승의 배경으로 포인트投資くん 분석은 전일(12/3) 미국 필라델피아 반도체지수(SOX)가 3.90% 급등한 점과, 신용배율(공매도 비율)이 2일 기준 10배대로 낮아지며 숏커버링(공매도 청산) 기대가 형성된 점을 지목했다 — 이는 실적과 무관한 수급·투기적 외부 요인이다.",
+        "X(트위터) 트렌드 보도에 따르면 블랙록 재팬 등이 12월 3일 제출한 대량보유보고서에서 Kioxia 지분 9,222만주 이상(5.62%)을 보유 중인 것으로 확인됐다.",
+        "일본증시 관련 뉴스레터(Japanese Market Intelligence)에 따르면 SK하이닉스 측 거래가 12월 4일 완료되면서 SK가 간접적으로 약 14.1%의 지분을 보유하게 될 예정이다.",
+        "같은 소스는 니혼게이자이신문이 2026년 12월 1일 Kioxia의 수요 둔화 우려가 커지고 있다고 보도했으며, 중국 업체들의 공급 확대로 NAND 가격 하락 기대가 강화되고 있고 골드만삭스는 2027년 4~6월부터 가격이 점진적으로 완화될 것으로 전망했다고 전했다 — 이는 펀더멘털(업황) 측 리스크 요인이다.",
+        "Morningstar에 따르면 Kioxia의 9월 분기(2026 회계연도) 매출과 영업이익률은 전분기 대비 각각 40%, 856bp 상승한 2.5조엔, 80%를 기록해 시장 예상을 상회했으나, 12월 분기 매출 가이던스는 전분기 대비 1% 증가에 그쳐 시장 기대치를 하회하는 '실적 호조·가이던스 부진' 혼재 양상이 변동성을 키웠다."
       ],
       "keywords": [
-        "Micron",
-        "골드만삭스 상향",
-        "AI 메모리 수요",
-        "HBM 공급",
-        "반도체 랠리",
-        "D램 가격"
+        "자사주매입",
+        "SK하이닉스",
+        "AI메모리수요",
+        "공매도청산",
+        "미국상장추진",
+        "반도체지수변동"
       ],
-      "source_url": "https://finance.yahoo.com/quote/MU"
+      "source_url": "https://finance.yahoo.com/quote/285A.T"
     },
     {
       "id": "20261204_market_signals_02",
       "date": "2026-12-04",
       "axis": "market_signals",
-      "headline": "삼성전자 주가, 11월 26일부터 6거래일 연속 상승하며 12월 3일 종가 20만1000원(+2.81%) 기록, 11월 25일 대비 17.75% 급등",
+      "headline": "Micron(MU) 주가, 전주 대비 26.6% 급등해 12/3 761.10달러 마감 — 골드만삭스 업그레이드와 HBM 공급 부족 기대가 주원인",
       "facts": [
-        "한국거래소 기준 삼성전자는 2026년 12월 3일 전 거래일보다 5500원(2.81%) 오른 20만1000원에 마감했으며, 이는 11월 26일부터 이어진 6거래일 연속 상승의 결과로 11월 25일 종가 대비 17.75% 상승한 수치다 (한국경제, 2026-12-03).",
-        "같은 기간 KOSPI는 3.17% 오른 5,518.27로 6거래일 연속 상승했다 (GuruFocus, 2026-12-03).",
-        "원인은 기업 펀더멘털과 외부 투자심리가 혼합된 복합 요인으로, (1) 한국의 11월 반도체 수출이 역대 최대치를 기록(전체 수출 +264.9%, 메모리 수출 +297%, 총 629.8억 달러)하며 HBM·DRAM 공급 부족에 따른 실적 개선 기대가 반영된 '펀더멘털' 요인과, (2) 12월 1일 밤 뉴욕증시에서 필라델피아반도체지수(SOX)가 4.71% 급등하고 나스닥이 1.31% 상승한 영향이 다음날 국내 반도체주로 확산된 '외부 충격/투기적 저가매수' 요인이 동시에 작용했다 (fnnews, 2026-12-02; invezz, 2026-12-03; urgent.news, 2026-12-01).",
-        "외국인 투자자는 11월 27일~12월 2일 사이 삼성전자 주식을 약 2.27조원 순매수했다 (invezz, 2026-12-03, 매일경제 인용).",
-        "국민연금 등 연기금은 12월 1일까지 6거래일간 삼성전자 주식을 2999억원 순매수했는데, 이는 역대 최대 단일 순매수 규모였다 (GuruFocus, 2026-12-01).",
-        "KB증권은 12월 1일 보고서에서 미국 중간선거 이후에도 주요 고객사의 AI 데이터센터 투자·메모리 수요 조정 징후가 전혀 포착되지 않았다고 진단했다 (위키트리, 2026-12-01).",
-        "GuruFocus 데이터 기준 삼성전자는 12월 3일 종가 20만1000원이 GF Value(20만1,909원)에 근접한 '적정가치' 수준으로 평가되며, 추가 상승은 HBM 점유율 확대 증명 여부에 달려 있다고 분석됐다 (GuruFocus, 2026-12-03)."
+        "Micron(MU)은 2026년 12월 3일 761.10달러로 마감했으며 전일 대비 +5.78%(+41.59달러) 상승했다 (Yahoo Finance/heygotrade, 2026-12-03).",
+        "Micron 주가는 최근 5거래일(추수감사절 휴장 포함) 동안 26.59%(또는 26.6%) 급등했다 — 같은 기간 S&P500 상승률 3.11%를 크게 상회했다 (journalarta.com, 2026-12-04).",
+        "급등의 핵심 촉매는 Fundamental 요인으로, 골드만삭스 애널리스트 James Schneider가 12월 3일 장 시작 전 Micron을 'Neutral'에서 'Buy'로 상향 조정하며 2027년까지 DRAM 공급 부족이 지속될 것이라 전망한 점이다 (benzinga.com / marketbeat.com, 2026-12-03).",
+        "골드만삭스는 2028년 AI 데이터센터 구축 규모를 약 57기가와트(2027년 약 35기가와트 대비 증가)로 전망하며 메모리 붐이 정점에 가깝다는 우려에 반박했다 (fool.com, 2026-12-03).",
+        "다만 골드만삭스는 12개월 목표주가를 기존 1,250달러에서 1,100달러로 하향 조정했으며, 2028년 메모리 수요에 대한 불확실성도 함께 지적했다 (aroundprague.cz, 2026-12-03 / pomegra.io, 2026-12-03).",
+        "Micron CEO Sanjay Mehrotra는 12월 1일 UBS 컨퍼런스에서 2027년 HBM(고대역폭 메모리) 생산능력의 75%가 고정가격 계약으로 이미 판매되었다고 밝혔고, 메모리 공급이 2028년까지 타이트하게 유지될 것으로 전망했다 (kalkine.com, 2026-12-03 / fxleaders.com, 2026-12-04).",
+        "Micron은 2026년 12월 17일 2027회계연도 1분기 실적 발표를 앞두고 있으며, 매출 가이던스는 615억 달러, 비GAAP 주당순이익 38.15달러다 (kalkine.com, 2026-12-03).",
+        "회사는 2026회계연도 매출이 전년 대비 256% 증가한 1,332억 달러를 기록했고 4분기 총마진은 최고 87%에 달했다고 밝혔다 (kalkine.com, 2026-12-03).",
+        "이번 랠리는 NAND 가격이 23개월 만에 처음 하락했다는 보도(12월 2일) 직후 발생했다는 점에서, 펀더멘털 호재(골드만 업그레이드·CEO 발언)와 함께 투기적/모멘텀성 숏커버링 및 반도체 섹터 전반의 급등(엔비디아·SK하이닉스 동반 상승)이라는 외부적·심리적 요인도 동시에 작용한 것으로 보인다 (pomegra.io, 2026-12-03 / benzinga.com, 2026-12-01)."
       ],
       "keywords": [
-        "삼성전자",
-        "반도체 수출",
+        "마이크론",
+        "골드만삭스 업그레이드",
         "HBM",
-        "외국인 순매수",
-        "미국 반도체지수",
-        "연기금 매수"
+        "DRAM 공급부족",
+        "AI 메모리 수요",
+        "반도체 랠리"
       ],
       "linked_axes": [
-        "fed_policy",
-        "commodities_energy"
+        "productivity_ai",
+        "us_investment"
       ],
-      "source_url": "https://finance.yahoo.com/quote/005930.KS"
+      "source_url": "https://finance.yahoo.com/quote/MU"
     },
     {
       "id": "20261204_market_signals_01",
       "date": "2026-12-04",
       "axis": "market_signals",
-      "headline": "SK하이닉스, 11월 급락 이후 반등해 주간 기준 약 21% 급등하며 12/3 종가 1,337,000원 기록",
+      "headline": "SK하이닉스 주가가 2026년 11월 26일~12월 4일 7거래일 연속 상승하며 약 33.9%(105만3000원→141만원) 급등, 최근 1주일 기준 전주 대비 13.8% 상승",
       "facts": [
-        "SK하이닉스 주가는 2026년 12월 3일 코스피 정규장에서 전 거래일 대비 3.56%(4만6000원) 오른 1,337,000원에 마감했으며, 이는 11월 25일 종가 대비 약 29.81% 상승한 수치다 (출처: en.bloomingbit.io, 2026-12-03 / gurufocus.com, 2026-12-03).",
-        "직전 11월 한 달간 SK하이닉스 주가는 10월 30일 종가 대비 11월 30일 종가 기준 15% 하락했으며, 이후 코스피는 11월 25일 저점(4,697.51) 대비 6거래일 연속 상승해 12월 3일 5,500선을 회복했다 (출처: 247wallst.com, 2026-12-02 / disruptionbanking.com, 2026-12-03).",
-        "이번 반등은 미국 뉴욕증시 반도체 지수(필라델피아 반도체지수)가 12월 1일 4.71% 급등하며 1998년 이후 최고의 12월 출발을 기록한 데 연동된 것으로, 마이크론(+6.0%), AMD(+8.4%) 등 미국 메모리·반도체주 전반의 동반 반등이 동반됐다 (출처: financefeeds.com, 2026-12-01 / wisevoter.com, 2026-12-02).",
-        "12월 3일 하루 동안 외국인 투자자가 한국 증시에서 순매수 약 1조1500억원, 기관이 약 7650억원을 순매수한 반면 개인은 순매도했고, 11월 말부터 누적 외국인 순매수 규모는 SK하이닉스에서만 약 2조6878억원에 달했다 (출처: disruptionbanking.com, 2026-12-03 / tickerspark.ai, 2026-12-03).",
-        "SK하이닉스는 자사주 매입 속도를 두 배로 늘렸으며, 해당 자사주 매입 프로그램은 2027년 1월 28일까지 진행될 예정이다 (출처: disruptionbanking.com, 2026-12-03 / financefeeds.com, 2026-12-01).",
-        "펀더멘털 측면에서는 SK하이닉스의 2026년 3분기 매출이 약 104.6조원, 영업이익 약 83.3조원을 기록했고, 10월 한국 반도체 수출이 전월 대비 12% 증가한 629.8억달러로 역대 최대치를 경신하는 등 HBM 수요와 메모리 가격 강세가 실적을 뒷받침했다 (출처: wisevoter.com, 2026-12-02 / markets.hankyung.com).",
-        "이번 급등은 단일 정책 발표나 실적 서프라이즈보다는, HBM 수요·역대급 반도체 수출이라는 펀더멘털 요인과 미국 반도체주 급반등·외국인 순매수·자사주 매입 가속이라는 외부 시장 심리 요인이 결합된 복합적 반등(oversold rebound)의 성격이 강하다 (출처: disruptionbanking.com, 2026-12-03 / financefeeds.com, 2026-12-01)."
+        "한국거래소 기준 SK하이닉스는 2026년 12월 4일 오전 전 거래일 대비 5.46%(7만3000원) 오른 141만원에 거래되며 한 달 만에 140만원대를 회복했다.",
+        "삼성전자와 SK하이닉스는 2026년 12월 4일까지 7거래일 연속 상승했으며, SK하이닉스는 지난달 26일 종가 105만3000원 대비 약 33.9% 상승했다.",
+        "2026년 12월 4일 프리마켓에서 SK하이닉스는 골드만삭스의 마이크론 '매수' 등급 상향 소식에 전일 대비 4.71%(6만3000원) 오른 140만원을 기록했으며, 필라델피아 반도체지수는 3.9% 상승했다.",
+        "뉴욕 증시에서 SK하이닉스 ADR은 12월 3일 장중 6.88% 상승한 140.42달러로 마감했고, 시간외 거래에서 추가로 2.76% 상승한 144.30달러를 기록했다.",
+        "12월 1일 뉴욕 증시에서 SK하이닉스 ADR은 필라델피아 반도체지수(SOX) 4.71% 급등에 힘입어 5.12% 상승한 133.98달러로 마감, SOX는 1998년 이후 최고의 12월 출발을 기록했다.",
+        "2026년 11월 한국 반도체 수출은 전년 대비 264.9% 증가한 629.8억 달러를 기록, 반도체 비중이 전체 수출의 51.8%로 사상 처음 절반을 넘었다(관세청 데이터 인용 보도).",
+        "SK하이닉스는 주가 방어를 위해 일일 자사주 매수 주문 수량을 기존 약 35만주에서 70만주로 두 배 확대했으며, 2026년 12월 1일자 MSCI 신흥국 지수 비중 상향에 따른 패시브 자금 유입도 긍정적 영향을 미쳤다.",
+        "SK하이닉스는 2026년 3분기 매출 104.6조원, 영업이익 83.3조원을 기록했다고 보도되었으며, 이는 상승세의 펀더멘털 배경으로 제시되었다.",
+        "이번 급등은 Fundamental 요인(HBM 수출 호조·3분기 실적·자사주 매입 확대·MSCI 비중 상향)과 외부 충격성 요인(미국 반도체주 전반의 급등, 골드만삭스의 마이크론 투자등급 상향, 엔비디아 관련 뉴스 등 해외발 모멘텀)이 복합적으로 작용했으며, 단기(12/1~12/4) 급등의 직접적 트리거는 미국발 반도체 섹터 전반의 급등이라는 외부 요인에 더 가깝다.",
+        "2026년 11월 30일 종가는 123만7000원이었고, 현재(12/4) 141만원 수준으로 한 달 전 고점 대비 여전히 저평가 구간이라는 평가가 증권가에서 제시되었다(목표주가 240만~350만원 제시)."
       ],
       "keywords": [
         "SK하이닉스",
         "HBM",
-        "반도체랠리",
-        "외국인순매수",
+        "반도체수출",
+        "미국반도체지수",
         "자사주매입",
-        "코스피반등"
+        "MSCI리밸런싱"
       ],
-      "linked_axes": [
-        "commodities_energy",
-        "us_investment"
+      "watchlist": [
+        "2026년 12월 17일 마이크론 실적 발표 결과에 따른 메모리 가격 사이클 재평가 가능성",
+        "SK하이닉스 자사주 매입 프로그램 종료 시점(2027년 1월 28일)과 4분기 실적 발표 시기 중첩 리스크",
+        "엔비디아 관련 미 의회 청문회(젠슨 황) 및 대중 수출 규제 이슈가 AI 반도체 수요 심리에 미치는 영향"
       ],
       "source_url": "https://finance.yahoo.com/quote/000660.KS"
     },
