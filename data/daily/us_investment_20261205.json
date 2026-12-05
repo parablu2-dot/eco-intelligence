@@ -1,0 +1,60 @@
+[
+  {
+    "id": "20261205_us_investment_01",
+    "date": "2026-12-04",
+    "axis": "us_investment",
+    "headline": "SEC, 마이크로캡 IPO 심사 규정 위반으로 나스닥에 800만 달러 벌금 부과",
+    "facts": [
+      "미국 증권거래위원회(SEC)는 2026년 12월 4일 나스닥 스탁 마켓 LLC에 대해 마이크로캡 IPO 애플리케이션 심사 시 나스닥 상장 규정 미준수 혐의로 800만 달러 민사 벌금 부과 발표",
+      "나스닥은 상장 규정 위반 혐의에 합의하여 벌금 결제"
+    ],
+    "keywords": [
+      "나스닥 규정위반",
+      "마이크로캡 IPO",
+      "SEC 집행",
+      "상장 심사",
+      "자본시장 감독",
+      "민사벌금"
+    ],
+    "linked_axes": [
+      "fed_policy",
+      "market_signals"
+    ],
+    "watchlist": [
+      "나스닥 상장 규정 개선 조치 완료 여부 및 시일",
+      "유사 위반 사례 적발에 따른 추가 제재 가능성",
+      "마이크로캡 IPO 시장의 감시 강화에 따른 발행 감소 추이"
+    ],
+    "source_url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+    "vault_pointer": "sec/2026-12-04/nasdaq_microcap_ipo_enforcement"
+  },
+  {
+    "id": "20261205_us_investment_02",
+    "date": "2026-12-04",
+    "axis": "us_investment",
+    "headline": "SEC, 미국 상장사 Freedom Holding Corp와 CEO Timur Turlov를 해외 중개업 사업 및 재무상태 허위표시 혐의로 기소",
+    "facts": [
+      "SEC가 2026년 12월 4일 Freedom Holding Corp.(미국 상장사)과 CEO Timur Turlov를 사기 혐의로 기소 발표",
+      "혐의 내용: 해외 중개업(overseas brokerage business) 관련 투자자 기만 및 재무상태 허위표시"
+    ],
+    "keywords": [
+      "SEC 기소",
+      "투자자 사기",
+      "상장사 규제",
+      "재무 허위표시",
+      "미국 증권시장"
+    ],
+    "linked_axes": [
+      "market_signals",
+      "polarization"
+    ],
+    "watchlist": [
+      "Freedom Holding Corp의 주가 및 투자자 소송 동향",
+      "CEO 개인 책임 판결 및 형량 범위",
+      "해외 중개업체에 대한 SEC 감시 강화 가능성",
+      "미국 상장 외국 기업 실사(due diligence) 기준 변화"
+    ],
+    "source_url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+    "vault_pointer": null
+  }
+]
