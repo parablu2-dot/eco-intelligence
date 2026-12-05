@@ -1,0 +1,150 @@
+{
+  "type": "daily",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T03:49:16.956Z",
+  "axis_counts": {
+    "geopolitics": 5,
+    "polarization": 2,
+    "fed_policy": 1,
+    "productivity_ai": 0,
+    "us_investment": 2,
+    "rates_fx": 0,
+    "commodities_energy": 0,
+    "market_signals": 3
+  },
+  "key_indicators": [
+    {
+      "axis": "market_signals",
+      "label": "잔존율 (KOSPI÷USD/KRW, 달러기준 피크 대비)",
+      "unit": "%",
+      "source": "computed",
+      "series_id": "RETENTION_RATE",
+      "source_url": null,
+      "value": 66.89731892691975,
+      "value_date": "2026-12-04",
+      "basis_date": "2026-12-04",
+      "derived_from": [
+        "kospi",
+        "usdkrw"
+      ],
+      "input_dates": {
+        "kospi": "2026-12-04",
+        "usdkrw": "2026-12-05"
+      },
+      "frequency": "D",
+      "indicator_id": "retention_rate",
+      "formula": "kospi_div_usdkrw",
+      "peak_date": "2026-06-22",
+      "fetched_at": "2026-12-05T03:42:50.993Z",
+      "week_change_pct": 8.82756509548958,
+      "week_change_basis_date": "2026-11-27",
+      "date": "2026-12-04",
+      "lag_days": 0,
+      "lag_calendar": "FX+KRX",
+      "lag_calendar_days": 1
+    },
+    {
+      "axis": "market_signals",
+      "label": "원/달러 환율",
+      "unit": "KRW",
+      "source": "Yahoo Finance",
+      "series_id": "KRW=X",
+      "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
+      "value": 1322.7,
+      "value_date": "2026-12-05",
+      "fetched_at": "2026-12-05T03:42:50.993Z",
+      "frequency": "D",
+      "indicator_id": "usdkrw",
+      "week_change_pct": -1.5503955135097482,
+      "week_change_basis_date": "2026-11-27",
+      "date": "2026-12-05",
+      "lag_days": 0,
+      "lag_calendar": "FX",
+      "lag_calendar_days": 0
+    },
+    {
+      "axis": "market_signals",
+      "label": "코스피",
+      "unit": "index",
+      "source": "Yahoo Finance",
+      "series_id": "^KS11",
+      "source_url": "https://finance.yahoo.com/quote/%5EKS11",
+      "value": 5241.55,
+      "value_date": "2026-12-04",
+      "fetched_at": "2026-12-05T03:42:50.993Z",
+      "frequency": "D",
+      "indicator_id": "kospi",
+      "week_change_pct": 6.629190927112333,
+      "week_change_basis_date": "2026-11-27",
+      "date": "2026-12-04",
+      "lag_days": 0,
+      "lag_calendar": "KRX",
+      "lag_calendar_days": 1
+    },
+    {
+      "axis": "market_signals",
+      "group": "bond",
+      "label": "미국 30년물 국채금리",
+      "unit": "%",
+      "source": "FRED",
+      "series_id": "DGS30",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "value": 5.42,
+      "value_date": "2026-12-03",
+      "fetched_at": "2026-12-05T03:42:50.993Z",
+      "frequency": "D",
+      "indicator_id": "us30y",
+      "week_change_pct": 3.4351145038167887,
+      "week_change_basis_date": "2026-11-25",
+      "date": "2026-12-03",
+      "lag_days": 1,
+      "lag_calendar": "US_GOV",
+      "lag_calendar_days": 2
+    },
+    {
+      "axis": "market_signals",
+      "label": "엔/달러 환율",
+      "unit": "JPY",
+      "source": "Yahoo Finance",
+      "series_id": "JPY=X",
+      "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
+      "value": 160.706,
+      "value_date": "2026-12-04",
+      "fetched_at": "2026-12-05T03:42:50.993Z",
+      "frequency": "D",
+      "indicator_id": "usdjpy",
+      "week_change_pct": 0.8946416008215559,
+      "week_change_basis_date": "2026-11-27",
+      "date": "2026-12-04",
+      "lag_days": 0,
+      "lag_calendar": "FX",
+      "lag_calendar_days": 1
+    }
+  ],
+  "points": [
+    {
+      "title": "AI 메모리 랠리, 반도체 3사 동시 급등…HBM·DRAM 수요 사이클이 주가 견인",
+      "body": "SK하이닉스(+12.9%), Micron(+12.4%), Kioxia(+15.3%)가 모두 전주 대비 두 자릿수 급등하며 AI發 메모리 슈퍼사이클이 재점화됐다. HBM4 출하 확대와 ASP 122% 상승 전망, Goldman의 Micron 투자의견 상향, Kioxia의 자사주매입·美 상장 추진 등 펀더멘털 호재가 공통 배경이나, Kioxia는 OpenAI 매출 우려와 美 대중 반도체 수출규제 강화라는 외부 충격도 동시에 받아 변동성이 혼재됐다.",
+      "axes": [
+        "market_signals",
+        "us_investment"
+      ]
+    },
+    {
+      "title": "美 정부, 다자 플랫폼서 '자국 주권·규제 질서' 공세적 수호 기조 지속",
+      "body": "Trump 행정부는 IMO 회의에서 국제 해운 탄소세 도입을 저지하며 '글로벌 탄소세 불허·미국 주권 존중'을 천명했고, SEC는 나스닥(800만 달러 벌금)과 Freedom Holding Corp(사기 혐의 기소)에 대한 규제 집행을 강화했다. 동시에 Quad 대테러 협력회의와 태국·가이아나와의 동맹 재확인을 통해 인도-태평양·중남미 외교 네트워크를 다지며, 규제·외교 양면에서 미국 중심 질서 수호 움직임이 뚜렷했다.",
+      "axes": [
+        "geopolitics",
+        "us_investment"
+      ]
+    },
+    {
+      "title": "연준·의회 재정 라인, 조용한 행정 처리 속 정책 모니터링 지속",
+      "body": "연준은 First Bancorp 신청을 승인하며 통상적 감독 업무를 이어갔고, CBO는 Stop Scaring Seniors Act 예산영향 추정치를 발표하는 한편 주정부 회의에서 연방 재정정책 현황을 공유했다. 시장을 뒤흔들 만한 이벤트는 없었으나, 재정·통화 양 축 모두 정례적 제도 운영 기조를 유지하고 있다는 점이 눈에 띈다.",
+      "axes": [
+        "fed_policy",
+        "polarization"
+      ]
+    }
+  ]
+}
