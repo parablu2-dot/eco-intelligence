@@ -1,11 +1,12 @@
 // weekly-summary.mjs
-// 지난 7일(오늘 포함)간 distill된 7축 노트 전체를 모아 Claude API로 핵심 5꼭지로 종합하고,
-// data/summary/weekly_{YYYYMMDD}.json(+ weekly_latest.json)에 저장한 뒤 메일로 발송.
-// 매주 월요일 07:50 KST 실행되도록 예약됨 (직전 7일 = 지난주 전체).
+// 직전에 끝난 토~금 7일(KST 날짜)간 distill된 7축 노트 전체를 모아 Claude API로 핵심 5꼭지로 종합하고,
+// data/summary/weekly_{주 끝 금요일 YYYYMMDD}.json(+ weekly_latest.json)에 저장한 뒤 메일로 발송.
+// 매주 금 22:00 UTC(토 07:00 KST) 실행 + 토 01:30 UTC 재시도 (weekly-summary.yml).
 
 import fs from "fs/promises";
 import path from "path";
-import { todayCompact, lastNDatesCompact, loadNotesForDates, countByAxis } from "../lib/notes.mjs";
+import { todayCompact, loadNotesForDates, countByAxis } from "../lib/notes.mjs";
+import { lastSatFriWeekCompact } from "../lib/dates.mjs";
 import { sendMail } from "../lib/send-mail.mjs";
 import { renderSummaryMailHtml } from "../lib/mail-template.mjs";
 import { loadCoreIndicators, loadIndicators } from "../indicators/core-snapshot.mjs";
@@ -66,8 +67,8 @@ function toIsoDate(compact) {
 }
 
 async function main() {
-  const datesCompact = lastNDatesCompact(7); // [오늘, ..., 6일전] 내림차순
-  const weekEndCompact = todayCompact();
+  const datesCompact = lastSatFriWeekCompact(); // [금, ..., 토] 내림차순
+  const weekEndCompact = datesCompact[0];
   const weekStart = toIsoDate(datesCompact[datesCompact.length - 1]);
   const weekEnd = toIsoDate(datesCompact[0]);
 
@@ -81,7 +82,7 @@ async function main() {
 
   const notes = await loadNotesForDates(datesCompact);
   if (notes.length === 0) {
-    console.log("[weekly-summary] no notes in the past 7 days, skip");
+    console.log(`[weekly-summary] no notes in ${weekStart} ~ ${weekEnd}, skip`);
     return;
   }
 

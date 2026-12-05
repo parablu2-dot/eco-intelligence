@@ -2,8 +2,8 @@ name: weekly-summary
 
 on:
   schedule:
-    # 매주 토요일 06:30 KST (금 21:30 UTC) — 지난 7일(일~토) 종합 (T4)
-    - cron: "30 21 * * 5"
+    # 매주 금 22:00 UTC (토 07:00 KST) — 직전 토~금 7일(KST 날짜) 종합
+    - cron: "0 22 * * 5"
     # 재시도 — 첫 실행이 cron 누락·API 장애로 결과를 못 남겼을 때만 실제로 돈다(결과 파일 있으면 skip)
     - cron: "30 1 * * 6"
   workflow_dispatch:
