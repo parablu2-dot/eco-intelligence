@@ -48,12 +48,12 @@ H.10만 남기고 boilerplate 필터링 적용(170건→54건). `src/crawlers/cr
 ## Summary 페이지 (Daily/Weekly 종합 + 메일 발송)
 - 화면은 대시보드 '오늘'·'주간' 탭(`data/summary/index.json`). 별도 `summary.html`은 2026-10-13 개편 때 삭제
 - `src/summary/daily-summary.mjs`: 그날 `data/daily/{axis}_{YYYYMMDD}.json` 전체를 모아 Claude API로 3꼭지 종합 → `data/summary/daily_{YYYYMMDD}.json`(+`daily_latest.json`) 저장 → 메일 발송
-- `src/summary/weekly-summary.mjs`: 지난 7일(오늘 포함)치를 모아 5꼭지 종합 → `data/summary/weekly_{YYYYMMDD}.json`(+`weekly_latest.json`) 저장 → 메일 발송
+- `src/summary/weekly-summary.mjs`: 직전에 끝난 토~금 7일(KST 날짜)치를 모아 5꼭지 종합 → `data/summary/weekly_{주 끝 금요일 YYYYMMDD}.json`(+`weekly_latest.json`) 저장 → 메일 발송
 - `scripts/build-summary-index.mjs`: `data/summary/{daily,weekly}_*.json`을 모아 `data/summary/index.json`으로 병합 (프론트 fetch 1회용)
 - 노트가 하루도 없으면(fail-soft) 요약 생성을 건너뜀 — 단 daily는 수집 상태가 fail/warn이면 상태만 담은 메일을 보낸다(T4)
-- weekly는 결과 파일(`weekly_{오늘}.json`)이 이미 있으면 skip — 재시도 cron이 중복 발송하지 않게(`workflow_dispatch` force로 재생성)
+- weekly는 결과 파일(`weekly_{주 끝 금요일}.json`)이 이미 있으면 skip — 재시도 cron이 중복 발송하지 않게(`workflow_dispatch` force로 재생성)
 - 메일 발송은 `src/lib/send-mail.mjs`(Resend API)로 처리 — `RESEND_API_KEY` 미등록 시 요약 파일 저장까지는 정상 진행하고 발송만 스킵
-- 워크플로: `.github/workflows/daily-summary.yml`(매일 07:40 KST, 7축 crawl/distill 이후), `.github/workflows/weekly-summary.yml`(매주 토요일 06:30 KST + 10:30 재시도, concurrency로 직렬화)
+- 워크플로: `.github/workflows/daily-summary.yml`(매일 07:40 KST, 7축 crawl/distill 이후), `.github/workflows/weekly-summary.yml`(매주 금 22:00 UTC = 토 07:00 KST + 토 10:30 KST 재시도, concurrency로 직렬화)
 
 ## 수집 상태 점검 (T4 조용한 실패 감지)
 크롤러·지표 수집은 fail-soft라 소스가 죽어도 워크플로는 초록불이다. 그 흔적을 모아 판정한다.

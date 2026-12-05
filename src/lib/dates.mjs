@@ -20,3 +20,20 @@ export function compactDate(d) {
 export function todayCompactKst() {
   return compactDate(nowKst());
 }
+
+// 주간 요약 구간 = 직전에 끝난 토~금 7일(KST 날짜). 내림차순 [금, ..., 토].
+// "오늘" KST는 아침 배치가 아직 안 끝났을 수 있어 제외하고, 어제부터 거슬러 가장 가까운 금요일을 끝으로 잡는다.
+// 정규 cron(금 22:00 UTC = 토 07:00 KST)에서는 어제 금요일로 끝나는 주가 되고,
+// 수동 실행(workflow_dispatch)은 요일과 상관없이 마지막으로 끝난 토~금 주를 다시 만든다.
+export function lastSatFriWeekCompact() {
+  const end = nowKst();
+  end.setUTCDate(end.getUTCDate() - 1);
+  while (end.getUTCDay() !== 5) end.setUTCDate(end.getUTCDate() - 1);
+  const dates = [];
+  for (let i = 0; i < 7; i++) {
+    const d = new Date(end);
+    d.setUTCDate(end.getUTCDate() - i);
+    dates.push(compactDate(d));
+  }
+  return dates;
+}
