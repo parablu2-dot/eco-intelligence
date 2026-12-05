@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T11:16:10.427Z",
+  "generated_at": "2026-12-05T02:48:24.793Z",
   "counts": {
-    "geopolitics": 431,
+    "geopolitics": 436,
     "polarization": 338,
     "fed_policy": 83,
     "productivity_ai": 59,
@@ -11,6 +11,153 @@
     "market_signals": 306
   },
   "notes": [
+    {
+      "id": "20261205_geopolitics_05",
+      "date": "2026-12-04",
+      "axis": "geopolitics",
+      "headline": "미국-가이아나 강화 파트너십, 베네수엘라-에세키보 국경 분쟁 입장 재확인",
+      "facts": [
+        "2026년 12월 4일 미국 국무장관 마르코 루비오가 가이아나 대통령 이르판 알리와 통화 (State Department Press Release)",
+        "미국은 가이아나-베네수엘라 간 에세키보 육지 경계에 대한 정책이 변하지 않았음을 명시 (State Department Official Position)"
+      ],
+      "keywords": [
+        "에세키보 분쟁",
+        "가이아나-베네수엘라",
+        "미국 중남미 외교",
+        "영토 분쟁",
+        "루비오 국무장관"
+      ],
+      "linked_axes": [
+        "us_investment"
+      ],
+      "watchlist": [
+        "베네수엘라의 에세키보 영유권 주장 재확대 가능성",
+        "중국의 가이아나 에너지 자원 투자 확대와 미국 이해관계 충돌",
+        "카리브해 지역 대국 경쟁 심화"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-guyanese-president-ali-2/",
+      "vault_pointer": null
+    },
+    {
+      "id": "20261205_geopolitics_04",
+      "date": "2026-12-04",
+      "axis": "geopolitics",
+      "headline": "미국, 태국과 인도태평양 안보 동맹 강화 의지 표명",
+      "facts": [
+        "태국 국경일: 2026년 12월 5일 (미국 국무부 공식 발표, 2026-12-04)",
+        "미국-태국 외교관계: '미국의 가장 오래된 외교 관계 중 하나' (국무부 발표)",
+        "2026년: 미국 독립 250주년 기념 공동 행사 개최 (국무부 발표)",
+        "양국 협력 영역: 호혜적 무역 확대, 경제 연계 강화, 투자·상업 기회 증진 (국무부 발표)",
+        "공동 대응 대상: 초국경 범죄, 마약 밀수, 사이버 범죄, 온라인 사기 네트워크 (국무부 발표)"
+      ],
+      "keywords": [
+        "미-태국 동맹",
+        "인도태평양 안보",
+        "무역 협력",
+        "초국경 범죄 대응"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "market_signals"
+      ],
+      "watchlist": [
+        "태국 정국 변동이 인도태평양 전략에 미칠 영향",
+        "미-태국 경제 협력 구체화 타이밍 및 규모"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/thailand-national-day-2/",
+      "vault_pointer": "us-state-dept/2026/thailand-national-day-20261204.md"
+    },
+    {
+      "id": "20261205_geopolitics_03",
+      "date": "2026-12-04",
+      "axis": "geopolitics",
+      "headline": "Trump 행정부, IMO 85차 회의에서 국제 해운 탄소세 차단 성공",
+      "facts": [
+        "2026년 12월 4일 IMO 해양환경보호위원회(MEPC) 85차 회의 개최",
+        "미국 주도 연합이 Net-Zero Framework(NZF) 글로벌 해운 탄소세 채택 저지",
+        "2027년 대체 프레임워크 협상 추진 결정",
+        "Trump 행정부 성명: '글로벌 탄소세 불허, 미국 주권 존중, 해양 연료 현실성 검토' 조건 제시"
+      ],
+      "keywords": [
+        "IMO 탄소세",
+        "해운 규제",
+        "미국 주권",
+        "에너지 정책",
+        "다자기구 대립",
+        "공급망"
+      ],
+      "linked_axes": [
+        "fed_policy",
+        "commodities_energy",
+        "market_signals"
+      ],
+      "vault_pointer": "state.gov/releases/2026-12-04-imo-carbon-tax",
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/trump-administration-takes-home-major-wins-at-international-maritime-organization-ensures-no-global-carbon-tax/",
+      "watchlist": [
+        "2027년 IMO 대체 프레임워크 협상 결과 및 미국 거부권 행사 가능성",
+        "해운업 비용 압박 완화에 따른 소비자/공급망 영향 평가 시간차",
+        "다자기구와 미국의 주권 외교 갈등 심화 추이"
+      ]
+    },
+    {
+      "id": "20261205_geopolitics_02",
+      "date": "2026-12-04",
+      "axis": "geopolitics",
+      "headline": "미 국무부, 워싱턴 외교관저택센터 부지 약 15에이커를 Children's National Hospital에 이관 추진",
+      "facts": [
+        "2026년 12월 4일 미 국무부가 Children's National Hospital 및 콜롬비아 특별구와 비구속적 양해각서(term sheet) 체결",
+        "이전 대상: 외교관저택센터(Foreign Missions Center) 부지 약 15에이커, 워싱턴 D.C. 북서부 구 월터 리드 육군의료센터(Walter Reed Army Medical Center) 부지 내 위치",
+        "Children's National은 기존 연구혁신캠퍼스 옆에 신규 임상캠퍼스 건설 예정",
+        "명목 최종 수수료로 이전되며, 부지 정리 비용은 병원이 전액 부담",
+        "최종 양도는 필수 규제 검토 및 승인 완료에 따라 결정",
+        "미 국무부는 외교관저택센터 나머지 부지 보유, 기존 외교관저택 2곳 접근성·보안 유지 및 역사적 예배당 보존 조건 적용"
+      ],
+      "keywords": [
+        "미국 국무부",
+        "Foreign Missions Center",
+        "워싱턴 D.C.",
+        "부동산 양도",
+        "의료시설 개발"
+      ],
+      "linked_axes": [],
+      "watchlist": [
+        "규제 승인 절차의 예상 소요 기간 및 가능한 지연 요인",
+        "외교관저택 보안 체계 변경에 따른 외교 운영 영향"
+      ],
+      "vault_pointer": "state.gov/releases/2026-12-04-fmc-children-national",
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/state-department-takes-steps-to-make-parcel-on-foreign-missions-center-site-available-for-a-new-childrens-national-hospital-campus/"
+    },
+    {
+      "id": "20261205_geopolitics_01",
+      "date": "2026-12-04",
+      "axis": "geopolitics",
+      "headline": "Quad 4차 대테러 협력 회의, 인도-태평양 신흥 테러 위협 대응 강화",
+      "facts": [
+        "2026년 12월 3일 호주 캔버라에서 Quad 4차 대테러 협력회의(CTWG) 개최",
+        "미국, 호주, 인도, 일본 고위급 대테러 담당자 참석",
+        "2026년 6월 4-5일 호주 시드니에서 개최된 Quad 대테러 탁상 훈련 후속 협약 승인",
+        "무인항공시스템(UAS)을 활용한 테러 위협, 초지능(super intelligence) 악용 등 신흥 기술 기반 테러 위협 논의",
+        "전략 커뮤니케이션, 대사관 간 협력, 적발 도구·프레임워크 강화 관련 다수 문서 승인",
+        "2027년 상호 대테러 우선과제 추진을 위한 지속적 협력 합의"
+      ],
+      "keywords": [
+        "Quad 대테러 협력",
+        "인도-태평양 안보",
+        "신흥 기술 테러",
+        "무인항공시스템(UAS)",
+        "정보 공유"
+      ],
+      "linked_axes": [
+        "us_investment"
+      ],
+      "watchlist": [
+        "테러 조직의 AI·UAS 활용 고도화 추이",
+        "Quad 국가 간 정보 공유 체계의 실질적 작동 여부",
+        "인도-태평양 지역 테러 위협 환경 변화 모니터링"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-on-the-quad-counterterrorism-working-group/",
+      "vault_pointer": null
+    },
     {
       "id": "20261204_market_signals_06",
       "date": "2026-12-04",
