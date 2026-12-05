@@ -1,0 +1,31 @@
+[
+  {
+    "id": "20261205_fed_policy_01",
+    "date": "2026-12-04",
+    "axis": "fed_policy",
+    "headline": "연방준비제도, First Bancorp의 신청 승인",
+    "facts": [
+      "Federal Reserve Board가 First Bancorp의 신청을 승인함 (2026년 12월 4일 공식 발표)",
+      "승인 대상: First Bancorp"
+    ],
+    "keywords": [
+      "은행인수합병",
+      "연준승인",
+      "규제심사",
+      "FirstBancorp",
+      "금융기관",
+      "은행감독"
+    ],
+    "linked_axes": [
+      "us_investment",
+      "market_signals"
+    ],
+    "watchlist": [
+      "First Bancorp 인수합병 거래 최종 완료 여부 및 시기",
+      "승인 조건 이행 현황",
+      "관련 소규모 금융기관의 경영 안정성"
+    ],
+    "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+    "vault_pointer": null
+  }
+]
