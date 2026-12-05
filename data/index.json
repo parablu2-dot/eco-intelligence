@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T03:00:40.330Z",
+  "generated_at": "2026-12-05T03:01:19.698Z",
   "counts": {
     "geopolitics": 436,
-    "polarization": 338,
+    "polarization": 340,
     "fed_policy": 84,
     "productivity_ai": 59,
     "us_investment": 74,
@@ -11,6 +11,63 @@
     "market_signals": 306
   },
   "notes": [
+    {
+      "id": "20261205_polarization_02",
+      "date": "2026-12-04",
+      "axis": "polarization",
+      "headline": "CBO 부국장, 2026년 연방 재정정책 현황을 주(State) 정부 회의에서 발표",
+      "facts": [
+        "Sam Papenfuss, CBO 예산분석부 부국장이 2026년 12월 4일 Council of State Governments 국가회의에서 연방 재정정책 현황 발표 (CBO 공식 발간물)",
+        "발표 주제는 연방 재정정책의 거시경제적 양극화 축 분석 (공식 출처: https://www.cbo.gov/publication/62916)"
+      ],
+      "keywords": [
+        "연방재정정책",
+        "거시경제양극화",
+        "주정부재정",
+        "예산분석",
+        "재정격차"
+      ],
+      "linked_axes": [
+        "fed_policy",
+        "rates_fx",
+        "us_investment"
+      ],
+      "watchlist": [
+        "연방-주(State) 간 재정 불균형 심화 가능성",
+        "양극화 추세 가시화에 따른 정책 대응 방향",
+        "2027년 이후 재정정책 경로의 불확실성"
+      ],
+      "source_url": "https://www.cbo.gov/publication/62916",
+      "vault_pointer": "cbo/2026/federal-fiscal-policy-62916"
+    },
+    {
+      "id": "20261205_polarization_01",
+      "date": "2026-12-04",
+      "axis": "polarization",
+      "headline": "CBO, S. 5765 Stop Scaring Seniors Act의 예산 효과 예비 추정 발표",
+      "facts": [
+        "미 의회예산국(CBO)이 2026년 12월 4일 S. 5765 법안의 예산영향 예비 추정치 발표",
+        "해당 법안은 '노인 협박 중단법(Stop Scaring Seniors Act)'으로 명명",
+        "Ron Johnson 의원에게 발송된 공식 편지 형식의 발간물"
+      ],
+      "keywords": [
+        "노인정책",
+        "사회보장",
+        "예산영향",
+        "의회예산국",
+        "미국 정부 지출"
+      ],
+      "linked_axes": [
+        "fed_policy",
+        "us_investment"
+      ],
+      "watchlist": [
+        "고령층 대상 정책의 재정 지속가능성 논의 심화",
+        "사회보장 개혁 논의와 정치적 양극화 연관성"
+      ],
+      "source_url": "https://www.cbo.gov/publication/62945",
+      "vault_pointer": "cbo-archive/2026-12/S5765-preliminary-budget-estimate"
+    },
     {
       "id": "20261205_geopolitics_05",
       "date": "2026-12-04",

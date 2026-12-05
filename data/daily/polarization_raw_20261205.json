@@ -1,0 +1,20 @@
+[
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "Preliminary Estimate of the Budgetary Effects of Enacting S. 5765, the Stop Scaring Seniors Act",
+    "summary_raw": "Letter to the Honorable Ron Johnson",
+    "published": "Fri, 04 Dec 2026 14:03:00 -0500",
+    "url": "https://www.cbo.gov/publication/62945"
+  },
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "Federal Fiscal Policy",
+    "summary_raw": "Presentation by Sam Papenfuss, Deputy Director of CBO's Budget Analysis Division, at the Council of State Governments 2026 National Conference.",
+    "published": "Fri, 04 Dec 2026 11:00:00 -0500",
+    "url": "https://www.cbo.gov/publication/62916"
+  }
+]
