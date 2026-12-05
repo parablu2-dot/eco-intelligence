@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:49:19.598Z",
+  "generated_at": "2026-12-05T09:28:57.151Z",
   "daily": [
     {
       "type": "daily",
@@ -12662,6 +12662,174 @@
           "axes": [
             "polarization",
             "commodities_energy"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "weekly",
+      "week_start": "2026-11-28",
+      "week_end": "2026-12-04",
+      "generated_at": "2026-12-05T09:28:55.682Z",
+      "axis_counts": {
+        "geopolitics": 14,
+        "polarization": 12,
+        "fed_policy": 1,
+        "productivity_ai": 1,
+        "us_investment": 2,
+        "rates_fx": 0,
+        "commodities_energy": 5,
+        "market_signals": 28
+      },
+      "note_count": 63,
+      "key_indicators": [
+        {
+          "axis": "market_signals",
+          "label": "잔존율 (KOSPI÷USD/KRW, 달러기준 피크 대비)",
+          "unit": "%",
+          "source": "computed",
+          "series_id": "RETENTION_RATE",
+          "source_url": null,
+          "value": 66.89731892691975,
+          "value_date": "2026-12-04",
+          "basis_date": "2026-12-04",
+          "derived_from": [
+            "kospi",
+            "usdkrw"
+          ],
+          "input_dates": {
+            "kospi": "2026-12-04",
+            "usdkrw": "2026-12-05"
+          },
+          "frequency": "D",
+          "indicator_id": "retention_rate",
+          "formula": "kospi_div_usdkrw",
+          "peak_date": "2026-06-22",
+          "fetched_at": "2026-12-05T03:42:50.993Z",
+          "week_change_pct": 8.82756509548958,
+          "week_change_basis_date": "2026-11-27",
+          "date": "2026-12-04",
+          "lag_days": 0,
+          "lag_calendar": "FX+KRX",
+          "lag_calendar_days": 1
+        },
+        {
+          "axis": "market_signals",
+          "label": "원/달러 환율",
+          "unit": "KRW",
+          "source": "Yahoo Finance",
+          "series_id": "KRW=X",
+          "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
+          "value": 1322.7,
+          "value_date": "2026-12-05",
+          "fetched_at": "2026-12-05T03:42:50.993Z",
+          "frequency": "D",
+          "indicator_id": "usdkrw",
+          "week_change_pct": -1.5503955135097482,
+          "week_change_basis_date": "2026-11-27",
+          "date": "2026-12-05",
+          "lag_days": 0,
+          "lag_calendar": "FX",
+          "lag_calendar_days": 0
+        },
+        {
+          "axis": "market_signals",
+          "label": "코스피",
+          "unit": "index",
+          "source": "Yahoo Finance",
+          "series_id": "^KS11",
+          "source_url": "https://finance.yahoo.com/quote/%5EKS11",
+          "value": 5241.55,
+          "value_date": "2026-12-04",
+          "fetched_at": "2026-12-05T03:42:50.993Z",
+          "frequency": "D",
+          "indicator_id": "kospi",
+          "week_change_pct": 6.629190927112333,
+          "week_change_basis_date": "2026-11-27",
+          "date": "2026-12-04",
+          "lag_days": 0,
+          "lag_calendar": "KRX",
+          "lag_calendar_days": 1
+        },
+        {
+          "axis": "market_signals",
+          "group": "bond",
+          "label": "미국 30년물 국채금리",
+          "unit": "%",
+          "source": "FRED",
+          "series_id": "DGS30",
+          "source_url": "https://fred.stlouisfed.org/series/DGS30",
+          "value": 5.42,
+          "value_date": "2026-12-03",
+          "fetched_at": "2026-12-05T03:42:50.993Z",
+          "frequency": "D",
+          "indicator_id": "us30y",
+          "week_change_pct": 3.4351145038167887,
+          "week_change_basis_date": "2026-11-25",
+          "date": "2026-12-03",
+          "lag_days": 1,
+          "lag_calendar": "US_GOV",
+          "lag_calendar_days": 2
+        },
+        {
+          "axis": "market_signals",
+          "label": "엔/달러 환율",
+          "unit": "JPY",
+          "source": "Yahoo Finance",
+          "series_id": "JPY=X",
+          "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
+          "value": 160.706,
+          "value_date": "2026-12-04",
+          "fetched_at": "2026-12-05T03:42:50.993Z",
+          "frequency": "D",
+          "indicator_id": "usdjpy",
+          "week_change_pct": 0.8946416008215559,
+          "week_change_basis_date": "2026-11-27",
+          "date": "2026-12-04",
+          "lag_days": 0,
+          "lag_calendar": "FX",
+          "lag_calendar_days": 1
+        }
+      ],
+      "points": [
+        {
+          "title": "AI 메모리 쇼티지 서사에 반도체 섹터 전방위 급등 — SK하이닉스·마이크론·키옥시아 등 이중 자릿수 랠리",
+          "body": "이번 주 SK하이닉스(주간 +13.8%, 한 달간 +33.9%), 마이크론(+26.6%), 키옥시아(+18~25%), Marvell(+17.5~23.3%), Broadcom(+13.9~14.4%), Qualcomm(+19.6%), CXMT(+13~18%)가 동반 급등했다. 공통 배경은 HBM/DRAM 공급부족이 2028~2029년까지 지속될 것이라는 CEO·골드만삭스 전망, 대규모 자사주매입·배당 확대(SK하이닉스 100조원, 키옥시아 2.2조엔, Micron 350억달러), MSCI·TOPIX 지수 편입비중 상향 등 수급 요인이다. 다만 다수 리포트는 이를 펀더멘털(실적·공급계약)과 엔비디아·반도체 섹터 전반의 투기적 모멘텀이 혼재된 복합 랠리로 평가하며, NAND 가격 하락 전환 등 업황 피크아웃 우려도 동시에 제기됐다.",
+          "axes": [
+            "market_signals",
+            "productivity_ai",
+            "us_investment"
+          ]
+        },
+        {
+          "title": "NATO·우크라이나 전쟁 확전 리스크에 미국-유럽 방위 공조 강화",
+          "body": "루비오 국무장관은 12월 1~2일 브뤼셀에서 NATO 사무총장 루테와 회담하며 유럽·캐나다의 방위비 증액과 대서양 방위산업기지 통합을 논의했다. 루비오는 요격미사일(interceptor)의 전세계적 품귀, 우크라이나의 리비아 내 러시아 함정 공격, 에스토니아의 국경 폐쇄 등을 들어 '교착된 분쟁이 제3국으로 확산될 위험'을 경고했다. 폴란드 내 미군 영구기지 등 전력배치 재검토도 동맹국 의견 수렴 단계에 있다.",
+          "axes": [
+            "geopolitics"
+          ]
+        },
+        {
+          "title": "미국, 중국 국무원 6개 칙령 겨냥 기업 리스크 경고 — 반도체·희토류 공급망 압박 지속",
+          "body": "11월 30일 국무부·국토안보부·USTR이 공동으로 중국 국무원의 6개 칙령(835·834·837·839·841·842)이 미국 기업의 자산 압류, 공급망 다변화 보복, 반도체 IP 강제 라이선싱 등으로 이어질 수 있다고 경고했다. 중국의 희토류 공급망 지배력이 경제적 강압 수단으로 활용된 선례도 재확인됐다. 이는 동시에 벌어진 글로벌 반도체 섹터 랠리 및 엔비디아 칩 우회수출 조사와 맞물려 미중 기술 패권 경쟁이 지속되고 있음을 시사한다.",
+          "axes": [
+            "geopolitics",
+            "us_investment"
+          ]
+        },
+        {
+          "title": "중국 정부발 증시 부양 조치가 메모리·AI주 반등 견인",
+          "body": "11월 27일 리창 총리 주재 국무원 회의에서 '국가대표팀' 펀드를 통한 증시 안정화와 유동성 확충 방침이 발표되자 선전종합지수(+7.24%), STAR50(+15.07%)이 급등했고 CXMT는 단일일 12.97% 폭등했다. 이어 인민은행이 자사주매입 재대출 금리를 0.25%p 인하하자 CXMT가 추가로 13.63% 급등하는 등, 정책발 유동성 공급이 개별 기업 실적보다 더 큰 단기 변동 요인으로 작용했다. CXMT는 11월 중순 52주 신저가(32~36위안) 이후 정책 지원에 힘입어 12월 초 39위안대로 반등했다.",
+          "axes": [
+            "market_signals",
+            "geopolitics"
+          ]
+        },
+        {
+          "title": "미국 전력수요 구조적 확대 — AI 데이터센터발 전력·연료 인프라 재편 가속",
+          "body": "EIA에 따르면 2025년 미국 여름철(6~9월) 전력부문 발전량이 기록적 폭염 속 사상 최고치를 기록했으며 천연가스·재생에너지가 수요 증가를 분담했다. 전 세계 전력 생산량도 2000년 대비 2배 이상(15.1조→31.8조 kWh) 증가한 것으로 집계돼 AI·데이터센터 확산에 따른 전력 수요 구조 변화가 장기 추세로 자리잡고 있음을 보여준다. 네바다·하와이 등 역내 정제 능력이 취약한 주들의 연료 공급망 의존성 분석도 같은 맥락에서 미국 에너지 인프라의 지역별 취약성을 재조명했다.",
+          "axes": [
+            "commodities_energy",
+            "productivity_ai"
           ]
         }
       ]

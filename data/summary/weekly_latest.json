@@ -1,17 +1,17 @@
 {
   "type": "weekly",
-  "week_start": "2026-11-29",
-  "week_end": "2026-12-05",
-  "generated_at": "2026-12-05T02:58:39.896Z",
+  "week_start": "2026-11-28",
+  "week_end": "2026-12-04",
+  "generated_at": "2026-12-05T09:28:55.682Z",
   "axis_counts": {
-    "geopolitics": 19,
+    "geopolitics": 14,
     "polarization": 12,
     "fed_policy": 1,
     "productivity_ai": 1,
     "us_investment": 2,
     "rates_fx": 0,
-    "commodities_energy": 4,
-    "market_signals": 24
+    "commodities_energy": 5,
+    "market_signals": 28
   },
   "note_count": 63,
   "key_indicators": [
@@ -22,7 +22,7 @@
       "source": "computed",
       "series_id": "RETENTION_RATE",
       "source_url": null,
-      "value": 66.60739013262722,
+      "value": 66.89731892691975,
       "value_date": "2026-12-04",
       "basis_date": "2026-12-04",
       "derived_from": [
@@ -31,19 +31,19 @@
       ],
       "input_dates": {
         "kospi": "2026-12-04",
-        "usdkrw": "2026-12-04"
+        "usdkrw": "2026-12-05"
       },
       "frequency": "D",
       "indicator_id": "retention_rate",
       "formula": "kospi_div_usdkrw",
       "peak_date": "2026-06-22",
-      "fetched_at": "2026-12-04T11:08:03.237Z",
-      "week_change_pct": 8.355913237985455,
+      "fetched_at": "2026-12-05T03:42:50.993Z",
+      "week_change_pct": 8.82756509548958,
       "week_change_basis_date": "2026-11-27",
       "date": "2026-12-04",
       "lag_days": 0,
       "lag_calendar": "FX+KRX",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -52,14 +52,14 @@
       "source": "Yahoo Finance",
       "series_id": "KRW=X",
       "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
-      "value": 1322.12,
-      "value_date": "2026-12-04",
-      "fetched_at": "2026-12-04T11:08:03.237Z",
+      "value": 1322.7,
+      "value_date": "2026-12-05",
+      "fetched_at": "2026-12-05T03:42:50.993Z",
       "frequency": "D",
       "indicator_id": "usdkrw",
-      "week_change_pct": -1.5935653710754696,
+      "week_change_pct": -1.5503955135097482,
       "week_change_basis_date": "2026-11-27",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "lag_days": 0,
       "lag_calendar": "FX",
       "lag_calendar_days": 0
@@ -73,7 +73,7 @@
       "source_url": "https://finance.yahoo.com/quote/%5EKS11",
       "value": 5241.55,
       "value_date": "2026-12-04",
-      "fetched_at": "2026-12-04T11:08:03.237Z",
+      "fetched_at": "2026-12-05T03:42:50.993Z",
       "frequency": "D",
       "indicator_id": "kospi",
       "week_change_pct": 6.629190927112333,
@@ -81,7 +81,7 @@
       "date": "2026-12-04",
       "lag_days": 0,
       "lag_calendar": "KRX",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -92,13 +92,13 @@
       "series_id": "DGS30",
       "source_url": "https://fred.stlouisfed.org/series/DGS30",
       "value": 5.42,
-      "value_date": "2026-12-02",
-      "fetched_at": "2026-12-04T11:08:03.237Z",
+      "value_date": "2026-12-03",
+      "fetched_at": "2026-12-05T03:42:50.993Z",
       "frequency": "D",
       "indicator_id": "us30y",
       "week_change_pct": 3.4351145038167887,
       "week_change_basis_date": "2026-11-25",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "lag_days": 1,
       "lag_calendar": "US_GOV",
       "lag_calendar_days": 2
@@ -110,23 +110,23 @@
       "source": "Yahoo Finance",
       "series_id": "JPY=X",
       "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
-      "value": 161.06,
+      "value": 160.706,
       "value_date": "2026-12-04",
-      "fetched_at": "2026-12-04T11:08:03.237Z",
+      "fetched_at": "2026-12-05T03:42:50.993Z",
       "frequency": "D",
       "indicator_id": "usdjpy",
-      "week_change_pct": 1.116890322877311,
+      "week_change_pct": 0.8946416008215559,
       "week_change_basis_date": "2026-11-27",
       "date": "2026-12-04",
       "lag_days": 0,
       "lag_calendar": "FX",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     }
   ],
   "points": [
     {
-      "title": "AI 메모리 반도체 랠리, 공급부족 전망과 자사주 매입이 쌍끌이",
-      "body": "SK하이닉스는 11/26~12/4 7거래일 연속 상승해 33.9% 급등했고, Micron(+22~27%), Kioxia(+15~25%), Broadcom(+14%), Marvell(+15~23%), Qualcomm(+19.6%) 등 메모리·AI 반도체주가 한 주간 동반 급등했다. 골드만삭스의 마이크론 등급 상향과 HBM·D램 공급부족이 2027~2028년까지 지속될 것이란 경영진 발언이 펀더멘털 배경이었고, SK하이닉스(100조원), Kioxia(2.2조엔), Micron(350억달러) 등 대규모 자사주 매입·주주환원 발표가 수급을 뒷받침했다. 다만 다수 급등이 실적 확정 전 애널리스트 기대와 엔비디아발 섹터 모멘텀에 의존해 변동성도 동반 확대됐다.",
+      "title": "AI 메모리 쇼티지 서사에 반도체 섹터 전방위 급등 — SK하이닉스·마이크론·키옥시아 등 이중 자릿수 랠리",
+      "body": "이번 주 SK하이닉스(주간 +13.8%, 한 달간 +33.9%), 마이크론(+26.6%), 키옥시아(+18~25%), Marvell(+17.5~23.3%), Broadcom(+13.9~14.4%), Qualcomm(+19.6%), CXMT(+13~18%)가 동반 급등했다. 공통 배경은 HBM/DRAM 공급부족이 2028~2029년까지 지속될 것이라는 CEO·골드만삭스 전망, 대규모 자사주매입·배당 확대(SK하이닉스 100조원, 키옥시아 2.2조엔, Micron 350억달러), MSCI·TOPIX 지수 편입비중 상향 등 수급 요인이다. 다만 다수 리포트는 이를 펀더멘털(실적·공급계약)과 엔비디아·반도체 섹터 전반의 투기적 모멘텀이 혼재된 복합 랠리로 평가하며, NAND 가격 하락 전환 등 업황 피크아웃 우려도 동시에 제기됐다.",
       "axes": [
         "market_signals",
         "productivity_ai",
@@ -134,33 +134,34 @@
       ]
     },
     {
-      "title": "우크라이나 전쟁 확전 리스크, 나토 방위 태세 강화로 이어져",
-      "body": "루비오 국무장관은 12월 1일 인터셉터(요격체계)가 전 세계적으로 부족하다고 밝히며, 에스토니아의 대러 국경 봉쇄와 우크라이나의 리비아 소재 러시아 군함 공격 등 교전이 역내를 넘어 확산될 위험을 경고했다. 12월 2일 브뤼셀 NATO 본부 회담에서는 유럽·캐나다의 방위비 증액과 폴란드 내 미군 영구기지 등 전력배치 재검토가 논의됐으며, 미국은 '지속 가능한' 방식의 종전 협상 지원 의지를 재확인했다.",
+      "title": "NATO·우크라이나 전쟁 확전 리스크에 미국-유럽 방위 공조 강화",
+      "body": "루비오 국무장관은 12월 1~2일 브뤼셀에서 NATO 사무총장 루테와 회담하며 유럽·캐나다의 방위비 증액과 대서양 방위산업기지 통합을 논의했다. 루비오는 요격미사일(interceptor)의 전세계적 품귀, 우크라이나의 리비아 내 러시아 함정 공격, 에스토니아의 국경 폐쇄 등을 들어 '교착된 분쟁이 제3국으로 확산될 위험'을 경고했다. 폴란드 내 미군 영구기지 등 전력배치 재검토도 동맹국 의견 수렴 단계에 있다.",
       "axes": [
         "geopolitics"
       ]
     },
     {
-      "title": "미중 전략경쟁 심화 — 규제 리스크 경고와 다자외교 동시 전개",
-      "body": "11월 30일 미 국무부·국토안보부·USTR은 중국 국무원의 6개 칙령(자산 압수, 공급망 제재, 비자 제한, 반도체 IP 강제 라이선싱 등)이 미국 기업의 법적 리스크를 키운다는 공동 경보를 발령했다. 같은 주 미-EU는 브뤼셀에서 8차 대중국 대화를 열어 경제안보 공조를 다졌고, 12월 4일에는 미국 주도 연합이 IMO에서 글로벌 해운 탄소세(NZF) 채택을 저지하며 '미국 주권'을 명분으로 다자규범에 제동을 걸었다.",
+      "title": "미국, 중국 국무원 6개 칙령 겨냥 기업 리스크 경고 — 반도체·희토류 공급망 압박 지속",
+      "body": "11월 30일 국무부·국토안보부·USTR이 공동으로 중국 국무원의 6개 칙령(835·834·837·839·841·842)이 미국 기업의 자산 압류, 공급망 다변화 보복, 반도체 IP 강제 라이선싱 등으로 이어질 수 있다고 경고했다. 중국의 희토류 공급망 지배력이 경제적 강압 수단으로 활용된 선례도 재확인됐다. 이는 동시에 벌어진 글로벌 반도체 섹터 랠리 및 엔비디아 칩 우회수출 조사와 맞물려 미중 기술 패권 경쟁이 지속되고 있음을 시사한다.",
       "axes": [
-        "geopolitics"
-      ]
-    },
-    {
-      "title": "연준·SEC, 금융 인프라·투자자 보호 규정 세부 정비 지속",
-      "body": "연준은 12월 1일 FedNow 서비스에서 중개기관 활용을 허용하는 규칙을 최종 확정해 즉시결제 인프라를 확장했다. SEC는 같은 주 투자자문가의 의결권 행사 책임에 대한 보충 지침을 발표했고, 모건스탠리 계열 3개 SBS 딜러에 보고 위반으 로 징계를 내리는 등 규제 집행을 이어갔다. 이는 반도체주 급등으로 쏠리는 투자자금 흐름 속에서 거버넌스·결제 인프라 기반을 다지는 배경 작업으로 읽힌다.",
-      "axes": [
-        "fed_policy",
+        "geopolitics",
         "us_investment"
       ]
     },
     {
-      "title": "의회 입법은 지역·산업 현안 중심으로 완만히 진행, 에너지는 지역 인프라 의존 구조 부각",
-      "body": "CBO는 한 주간 자동차 산업보호법(H.R.10158), 오픈소스 AI 리더십법(H.R.10152), 지진재해감축 재인가법 등 다수 법안에 대한 비용추계를 발간하며 입법 트래픽이 지속됐으나 당적 대립이 두드러지는 핵심 쟁점은 부재했다. 에너지 축에서는 네바다·하와이가 각각 인접 주 파이프라인과 해상 수입에 전적으로 의존하는 구조적 취약성이 재확인됐고, 미국 전력부문은 여름철 천연가스·재생에너지 수요 충당으로 사상 최고 발전량을 기록했다.",
+      "title": "중국 정부발 증시 부양 조치가 메모리·AI주 반등 견인",
+      "body": "11월 27일 리창 총리 주재 국무원 회의에서 '국가대표팀' 펀드를 통한 증시 안정화와 유동성 확충 방침이 발표되자 선전종합지수(+7.24%), STAR50(+15.07%)이 급등했고 CXMT는 단일일 12.97% 폭등했다. 이어 인민은행이 자사주매입 재대출 금리를 0.25%p 인하하자 CXMT가 추가로 13.63% 급등하는 등, 정책발 유동성 공급이 개별 기업 실적보다 더 큰 단기 변동 요인으로 작용했다. CXMT는 11월 중순 52주 신저가(32~36위안) 이후 정책 지원에 힘입어 12월 초 39위안대로 반등했다.",
       "axes": [
-        "polarization",
-        "commodities_energy"
+        "market_signals",
+        "geopolitics"
+      ]
+    },
+    {
+      "title": "미국 전력수요 구조적 확대 — AI 데이터센터발 전력·연료 인프라 재편 가속",
+      "body": "EIA에 따르면 2025년 미국 여름철(6~9월) 전력부문 발전량이 기록적 폭염 속 사상 최고치를 기록했으며 천연가스·재생에너지가 수요 증가를 분담했다. 전 세계 전력 생산량도 2000년 대비 2배 이상(15.1조→31.8조 kWh) 증가한 것으로 집계돼 AI·데이터센터 확산에 따른 전력 수요 구조 변화가 장기 추세로 자리잡고 있음을 보여준다. 네바다·하와이 등 역내 정제 능력이 취약한 주들의 연료 공급망 의존성 분석도 같은 맥락에서 미국 에너지 인프라의 지역별 취약성을 재조명했다.",
+      "axes": [
+        "commodities_energy",
+        "productivity_ai"
       ]
     }
   ]
