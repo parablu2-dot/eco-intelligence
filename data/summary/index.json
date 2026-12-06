@@ -1,6 +1,146 @@
 {
-  "generated_at": "2026-12-05T09:28:57.151Z",
+  "generated_at": "2026-12-06T03:28:33.764Z",
   "daily": [
+    {
+      "type": "daily",
+      "date": "2026-12-06",
+      "generated_at": "2026-12-06T03:28:30.654Z",
+      "axis_counts": {
+        "geopolitics": 1,
+        "polarization": 0,
+        "fed_policy": 0,
+        "productivity_ai": 0,
+        "us_investment": 0,
+        "rates_fx": 0,
+        "commodities_energy": 0,
+        "market_signals": 0
+      },
+      "key_indicators": [
+        {
+          "axis": "market_signals",
+          "label": "잔존율 (KOSPI÷USD/KRW, 달러기준 피크 대비)",
+          "unit": "%",
+          "source": "computed",
+          "series_id": "RETENTION_RATE",
+          "source_url": null,
+          "value": 66.89731892691975,
+          "value_date": "2026-12-04",
+          "basis_date": "2026-12-04",
+          "derived_from": [
+            "kospi",
+            "usdkrw"
+          ],
+          "input_dates": {
+            "kospi": "2026-12-04",
+            "usdkrw": "2026-12-05"
+          },
+          "frequency": "D",
+          "indicator_id": "retention_rate",
+          "formula": "kospi_div_usdkrw",
+          "peak_date": "2026-06-22",
+          "fetched_at": "2026-12-06T03:21:46.448Z",
+          "week_change_pct": 8.82756509548958,
+          "week_change_basis_date": "2026-11-27",
+          "date": "2026-12-04",
+          "lag_days": 0,
+          "lag_calendar": "FX+KRX",
+          "lag_calendar_days": 2
+        },
+        {
+          "axis": "market_signals",
+          "label": "원/달러 환율",
+          "unit": "KRW",
+          "source": "Yahoo Finance",
+          "series_id": "KRW=X",
+          "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
+          "value": 1322.7,
+          "value_date": "2026-12-05",
+          "fetched_at": "2026-12-06T03:21:46.448Z",
+          "frequency": "D",
+          "indicator_id": "usdkrw",
+          "week_change_pct": -1.5503955135097482,
+          "week_change_basis_date": "2026-11-27",
+          "date": "2026-12-05",
+          "lag_days": 0,
+          "lag_calendar": "FX",
+          "lag_calendar_days": 1
+        },
+        {
+          "axis": "market_signals",
+          "label": "코스피",
+          "unit": "index",
+          "source": "Yahoo Finance",
+          "series_id": "^KS11",
+          "source_url": "https://finance.yahoo.com/quote/%5EKS11",
+          "value": 5241.55,
+          "value_date": "2026-12-04",
+          "fetched_at": "2026-12-06T03:21:46.448Z",
+          "frequency": "D",
+          "indicator_id": "kospi",
+          "week_change_pct": 6.629190927112333,
+          "week_change_basis_date": "2026-11-27",
+          "date": "2026-12-04",
+          "lag_days": 0,
+          "lag_calendar": "KRX",
+          "lag_calendar_days": 2
+        },
+        {
+          "axis": "market_signals",
+          "group": "bond",
+          "label": "미국 30년물 국채금리",
+          "unit": "%",
+          "source": "FRED",
+          "series_id": "DGS30",
+          "source_url": "https://fred.stlouisfed.org/series/DGS30",
+          "value": 5.42,
+          "value_date": "2026-12-03",
+          "fetched_at": "2026-12-06T03:21:46.448Z",
+          "frequency": "D",
+          "indicator_id": "us30y",
+          "week_change_pct": 3.4351145038167887,
+          "week_change_basis_date": "2026-11-25",
+          "date": "2026-12-03",
+          "lag_days": 1,
+          "lag_calendar": "US_GOV",
+          "lag_calendar_days": 3
+        },
+        {
+          "axis": "market_signals",
+          "label": "엔/달러 환율",
+          "unit": "JPY",
+          "source": "Yahoo Finance",
+          "series_id": "JPY=X",
+          "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
+          "value": 160.706,
+          "value_date": "2026-12-04",
+          "fetched_at": "2026-12-06T03:21:46.448Z",
+          "frequency": "D",
+          "indicator_id": "usdjpy",
+          "week_change_pct": 0.8946416008215559,
+          "week_change_basis_date": "2026-11-27",
+          "date": "2026-12-04",
+          "lag_days": 0,
+          "lag_calendar": "FX",
+          "lag_calendar_days": 2
+        }
+      ],
+      "points": [
+        {
+          "title": "서방 11개국·EU, 콩고 FRN 공세 규탄하며 르완다에 군사지원 중단 촉구",
+          "body": "2026년 12월 5일 미국·EU 등 11개국이 프랑스 의장국인 국제접촉그룹(ICG) 명의로 성명을 내고 FRN의 루지지 평원 공세 및 미넴베·고지대 전투 확대를 규탄했다. UN 안보리 결의 2773·2808을 근거로 르완다의 FRN 군사지원 즉시 중단과 콩고 영토에서의 무조건 철수를 요구했으며, 도하 프레임워크 협정 틀 내 협상 재개도 촉구했다.",
+          "axes": [
+            "geopolitics"
+          ]
+        },
+        {
+          "title": "콩고 동부 리스크에 에볼라 발병까지 중첩",
+          "body": "군사적 긴장 고조와 동시에 DRC 내 에볼라 역학 발병이 국제적 보건 긴급상황으로 인정되면서, 분쟁과 보건 위기가 겹치는 복합 리스크 국면이 형성되고 있다. 이는 향후 인도적 지원 및 외교적 중재의 복잡성을 가중시킬 수 있는 요인이다.",
+          "axes": [
+            "geopolitics"
+          ]
+        }
+      ]
+    },
     {
       "type": "daily",
       "date": "2026-12-05",
