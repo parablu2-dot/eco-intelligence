@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T03:48:19.196Z",
+  "generated_at": "2026-12-06T02:08:31.280Z",
   "counts": {
-    "geopolitics": 436,
+    "geopolitics": 437,
     "polarization": 340,
     "fed_policy": 84,
     "productivity_ai": 59,
@@ -11,6 +11,39 @@
     "market_signals": 309
   },
   "notes": [
+    {
+      "id": "20261206_geopolitics_01",
+      "date": "2026-12-05",
+      "axis": "geopolitics",
+      "headline": "국제접촉그룹, 콩고 대호수 지역 FRN 공세 규탄 및 르완다 군사지원 중단 촉구",
+      "facts": [
+        "2026년 12월 5일 미국·벨기에·캐나다·덴마크·EU·프랑스·독일·네덜란드·스웨덴·스위스·영국 11개국 및 EU가 국제접촉그룹(ICG) 성명 발표",
+        "ICG는 프랑스 의장국으로 구성",
+        "FRN의 루지지 평원 공세, 미넴베 및 고지대 전투 증대 규탄",
+        "UN 안보리 결의안 2773, 2808 준거하여 르완다의 FRN 군사지원 즉시 중단 및 콩고 영토에서 무조건 철수 촉구",
+        "콩고 민주공화국(DRC)에 대한 에볼라 역학 발병이 국제적 보건 긴급상황 인정",
+        "도하 프레임워크 협정 범위 내 협상 재개 촉구"
+      ],
+      "keywords": [
+        "콩고 대호수 분쟁",
+        "르완다 군사개입",
+        "FRN 공세",
+        "인도주의적 일시중단",
+        "도하 평화프로세스",
+        "국제 다자 성명"
+      ],
+      "linked_axes": [
+        "polarization",
+        "us_investment"
+      ],
+      "watchlist": [
+        "르완다의 실제 군사지원 중단 여부 및 검증 메커니즘 부재",
+        "에볼라 확산이 역내 국가 경계 초월 가능성",
+        "도하 협상 진전 없을 시 ICG 추가 제재 조치 가능성",
+        "민간군사회사(PMC) 개입 확대 추세 모니터링"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-from-the-international-contact-group-for-the-great-lakes-region/"
+    },
     {
       "id": "20261205_market_signals_03",
       "date": "2026-12-05",
