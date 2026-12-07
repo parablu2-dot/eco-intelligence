@@ -1,7 +1,7 @@
 {
   "type": "daily",
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T03:28:30.654Z",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T03:47:54.003Z",
   "axis_counts": {
     "geopolitics": 1,
     "polarization": 0,
@@ -10,7 +10,7 @@
     "us_investment": 0,
     "rates_fx": 0,
     "commodities_energy": 0,
-    "market_signals": 0
+    "market_signals": 2
   },
   "key_indicators": [
     {
@@ -20,28 +20,28 @@
       "source": "computed",
       "series_id": "RETENTION_RATE",
       "source_url": null,
-      "value": 66.89731892691975,
-      "value_date": "2026-12-04",
-      "basis_date": "2026-12-04",
+      "value": 67.76711080559029,
+      "value_date": "2026-12-07",
+      "basis_date": "2026-12-07",
       "derived_from": [
         "kospi",
         "usdkrw"
       ],
       "input_dates": {
-        "kospi": "2026-12-04",
-        "usdkrw": "2026-12-05"
+        "kospi": "2026-12-07",
+        "usdkrw": "2026-12-07"
       },
       "frequency": "D",
       "indicator_id": "retention_rate",
       "formula": "kospi_div_usdkrw",
       "peak_date": "2026-06-22",
-      "fetched_at": "2026-12-06T03:21:46.448Z",
-      "week_change_pct": 8.82756509548958,
-      "week_change_basis_date": "2026-11-27",
-      "date": "2026-12-04",
+      "fetched_at": "2026-12-07T03:40:30.467Z",
+      "week_change_pct": 2.8605778408196834,
+      "week_change_basis_date": "2026-11-30",
+      "date": "2026-12-07",
       "lag_days": 0,
       "lag_calendar": "FX+KRX",
-      "lag_calendar_days": 2
+      "lag_calendar_days": 0
     },
     {
       "axis": "market_signals",
@@ -50,17 +50,17 @@
       "source": "Yahoo Finance",
       "series_id": "KRW=X",
       "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
-      "value": 1322.7,
-      "value_date": "2026-12-05",
-      "fetched_at": "2026-12-06T03:21:46.448Z",
+      "value": 1314.6,
+      "value_date": "2026-12-07",
+      "fetched_at": "2026-12-07T03:40:30.467Z",
       "frequency": "D",
       "indicator_id": "usdkrw",
-      "week_change_pct": -1.5503955135097482,
-      "week_change_basis_date": "2026-11-27",
-      "date": "2026-12-05",
+      "week_change_pct": -1.2670184889123985,
+      "week_change_basis_date": "2026-11-30",
+      "date": "2026-12-07",
       "lag_days": 0,
       "lag_calendar": "FX",
-      "lag_calendar_days": 1
+      "lag_calendar_days": 0
     },
     {
       "axis": "market_signals",
@@ -69,17 +69,17 @@
       "source": "Yahoo Finance",
       "series_id": "^KS11",
       "source_url": "https://finance.yahoo.com/quote/%5EKS11",
-      "value": 5241.55,
-      "value_date": "2026-12-04",
-      "fetched_at": "2026-12-06T03:21:46.448Z",
+      "value": 5302.48,
+      "value_date": "2026-12-07",
+      "fetched_at": "2026-12-07T03:40:30.467Z",
       "frequency": "D",
       "indicator_id": "kospi",
-      "week_change_pct": 6.629190927112333,
-      "week_change_basis_date": "2026-11-27",
-      "date": "2026-12-04",
+      "week_change_pct": 1.557315301774356,
+      "week_change_basis_date": "2026-11-30",
+      "date": "2026-12-07",
       "lag_days": 0,
       "lag_calendar": "KRX",
-      "lag_calendar_days": 2
+      "lag_calendar_days": 0
     },
     {
       "axis": "market_signals",
@@ -91,7 +91,7 @@
       "source_url": "https://fred.stlouisfed.org/series/DGS30",
       "value": 5.42,
       "value_date": "2026-12-03",
-      "fetched_at": "2026-12-06T03:21:46.448Z",
+      "fetched_at": "2026-12-07T03:40:30.467Z",
       "frequency": "D",
       "indicator_id": "us30y",
       "week_change_pct": 3.4351145038167887,
@@ -99,7 +99,7 @@
       "date": "2026-12-03",
       "lag_days": 1,
       "lag_calendar": "US_GOV",
-      "lag_calendar_days": 3
+      "lag_calendar_days": 4
     },
     {
       "axis": "market_signals",
@@ -108,32 +108,43 @@
       "source": "Yahoo Finance",
       "series_id": "JPY=X",
       "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
-      "value": 160.706,
-      "value_date": "2026-12-04",
-      "fetched_at": "2026-12-06T03:21:46.448Z",
+      "value": 160.938,
+      "value_date": "2026-12-07",
+      "fetched_at": "2026-12-07T03:40:30.467Z",
       "frequency": "D",
       "indicator_id": "usdjpy",
-      "week_change_pct": 0.8946416008215559,
-      "week_change_basis_date": "2026-11-27",
-      "date": "2026-12-04",
+      "week_change_pct": 0.8629899043606164,
+      "week_change_basis_date": "2026-11-30",
+      "date": "2026-12-07",
       "lag_days": 0,
       "lag_calendar": "FX",
-      "lag_calendar_days": 2
+      "lag_calendar_days": 0
     }
   ],
   "points": [
     {
-      "title": "서방 11개국·EU, 콩고 FRN 공세 규탄하며 르완다에 군사지원 중단 촉구",
-      "body": "2026년 12월 5일 미국·EU 등 11개국이 프랑스 의장국인 국제접촉그룹(ICG) 명의로 성명을 내고 FRN의 루지지 평원 공세 및 미넴베·고지대 전투 확대를 규탄했다. UN 안보리 결의 2773·2808을 근거로 르완다의 FRN 군사지원 즉시 중단과 콩고 영토에서의 무조건 철수를 요구했으며, 도하 프레임워크 협정 틀 내 협상 재개도 촉구했다.",
+      "title": "AI 메모리 수퍼사이클 기대가 Micron·Kioxia 동반 급등 견인",
+      "body": "Micron은 Goldman Sachs의 투자의견 상향과 CEO의 '2028년까지 공급부족 지속' 발언에 힘입어 한 주간 12.4%~16% 급등했고, Kioxia도 2조2000억엔 규모 자사주 매입과 미국 ADS 상장 추진 공시로 5거래일 누적 약 28% 폭등했다. 두 종목 모두 메모리 공급 타이트·AI 수요 확대라는 동일한 펀더멘털 서사를 공유하며 반도체 섹터 전반의 리레이팅을 이끌고 있다.",
       "axes": [
-        "geopolitics"
+        "productivity_ai",
+        "us_investment"
       ]
     },
     {
-      "title": "콩고 동부 리스크에 에볼라 발병까지 중첩",
-      "body": "군사적 긴장 고조와 동시에 DRC 내 에볼라 역학 발병이 국제적 보건 긴급상황으로 인정되면서, 분쟁과 보건 위기가 겹치는 복합 리스크 국면이 형성되고 있다. 이는 향후 인도적 지원 및 외교적 중재의 복잡성을 가중시킬 수 있는 요인이다.",
+      "title": "OpenAI 매출 둔화 보도, AI 밸류체인 전반에 투기적 변동성 전염",
+      "body": "WSJ의 OpenAI 4분기 매출 목표 미달 보도가 나오자 Micron은 당일 7% 급락했고, Kioxia도 장중 +11%에서 마감 -6%로 급반전하는 등 AI 관련 반도체주 전반이 동반 매도세를 겪었다. 이는 메모리 업체들의 견조한 펀더멘털과 별개로, AI 수요 서사 자체에 대한 시장 신뢰가 흔들릴 경우 밸류체인 전반이 동시에 출렁일 수 있음을 보여준다.",
       "axes": [
-        "geopolitics"
+        "productivity_ai",
+        "us_investment"
+      ]
+    },
+    {
+      "title": "미국-핀란드 방위·기술·핵심광물 협력, 공급망 재편 전선 확대",
+      "body": "미국은 핀란드 독립 109주년을 계기로 F-35 도입, Critical Minerals Framework, 조선산업 재구축 투자 등 방위·기술·자원 공급망 전반에 걸친 협력을 강화했다. 이는 반도체·AI 밸류체인에서의 공급망 긴장과 맞물려, 동맹국 기반의 핵심광물·방산 공급망 다변화 전략이 지정학 축에서 더욱 구체화되고 있음을 시사한다.",
+      "axes": [
+        "geopolitics",
+        "commodities_energy",
+        "us_investment"
       ]
     }
   ]
