@@ -1,0 +1,32 @@
+[
+  {
+    "id": "20261207_geopolitics_01",
+    "date": "2026-12-06",
+    "axis": "geopolitics",
+    "headline": "미국, 핀란드 독립 109주년 계기 방위·기술·북극 협력 강화 선언",
+    "facts": [
+      "핀란드는 2026년 독립 109주년 기념 (1917년 독립 기준)",
+      "핀란드가 2026년 F-35 항공기 첫 도입 (미국-핀란드 방위협력 확대)",
+      "미국-핀란드 간 Pax Silica, Technology Prosperity Deal, Critical Minerals Framework 체결을 통한 공급망 협력 진행 중",
+      "핀란드가 미국 조선소 투자 및 기술 지원을 통해 북대서양 조선 산업 재구축 참여"
+    ],
+    "watchlist": [
+      "핀란드의 F-35 운용 능력이 북유럽 NATO 방위력에 미칠 장기 영향",
+      "Critical Minerals Framework 하에서 희토류·반도체 소재 공급망 완성도 및 중국 의존도 변화",
+      "북극 지역 미국-핀란드 협력 심화에 대한 러시아의 대응 가능성"
+    ],
+    "keywords": [
+      "핀란드-미국 동맹",
+      "NATO 방위력",
+      "F-35 도입",
+      "북극 지정학",
+      "공급망 안보",
+      "기술협력"
+    ],
+    "linked_axes": [
+      "us_investment",
+      "commodities_energy"
+    ],
+    "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/finland-national-day-2/"
+  }
+]
