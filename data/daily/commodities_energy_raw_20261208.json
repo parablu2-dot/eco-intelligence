@@ -1,0 +1,11 @@
+[
+  {
+    "axis": "commodities_energy",
+    "source_name": "EIA - Today in Energy",
+    "source_tier": "primary",
+    "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+    "summary_raw": "The Pacific Northwest (PNW) is home to one of the West Coast's most important refining centers, supplying Washington and Oregon as well as other West Coast states with transportation fuels such as gasoline, distillate fuel oil, and jet fuel. The PNW's five refineries are all located along Washington's Puget Sound. Combined, their atmospheric distillation capacity totals around 650,000 barrels per calendar day (a measure of capacity under normal operating conditions), about 27% of total refining capacity on the West Coast. This region is also known as Petroleum Administration for Defense District 5 (PADD 5). These refineries' products are distributed throughout the Pacific Northwest via pipeline and barge. Fuels are also shipped by marine vessels to other parts of the West Coast (especially California and Alaska) and exported to other countries.",
+    "published": "Mon, 7 Dec 2026  09:00:00 EST",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584"
+  }
+]

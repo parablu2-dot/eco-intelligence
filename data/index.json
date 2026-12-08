@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:38:41.260Z",
+  "generated_at": "2026-12-08T07:44:29.557Z",
   "counts": {
     "geopolitics": 439,
     "polarization": 345,
@@ -7,7 +7,7 @@
     "productivity_ai": 59,
     "us_investment": 78,
     "rates_fx": 55,
-    "commodities_energy": 66,
+    "commodities_energy": 67,
     "market_signals": 314
   },
   "notes": [
@@ -191,6 +191,38 @@
         "문화외교를 통한 국가 이미지 제고 전략의 실질적 효과"
       ],
       "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-at-the-kennedy-center-honors-medallion-dinner/"
+    },
+    {
+      "id": "20261208_commodities_energy_01",
+      "date": "2026-12-07",
+      "axis": "commodities_energy",
+      "headline": "Pacific Northwest의 5개 정유소, 미 서해안 운송연료 공급의 27% 담당",
+      "facts": [
+        "Pacific Northwest (PADD 5)의 5개 정유소는 모두 Washington 주의 Puget Sound 인근에 위치 (EIA, 2026-12-07)",
+        "PNW 정유소 대기압 증류 용량 합계: 약 650,000 배럴/일 (EIA)",
+        "PNW 정유소 용량이 미 서해안 전체 정유 용량의 약 27%를 차지 (EIA)",
+        "PNW 정유소 생산품: 휘발유, 경질유(distillate fuel oil), 제트유 (EIA)",
+        "PNW 정유소 제품 유통: 파이프라인 및 바지선으로 태평양 연안 전역, 해상 운송으로 캘리포니아·알래스카 및 해외 수출 (EIA)"
+      ],
+      "keywords": [
+        "태평양 연안 정유",
+        "PADD 5",
+        "증류 용량",
+        "운송연료",
+        "파겟사운드",
+        "에너지 인프라"
+      ],
+      "linked_axes": [
+        "market_signals",
+        "us_investment"
+      ],
+      "watchlist": [
+        "PNW 정유소 가동률 변동이 서해안 연료 가격에 미치는 영향",
+        "지정학적 사건으로 인한 해상 운송 경로 차질 시나리오",
+        "환경규제 강화에 따른 PNW 정유소 투자 계획 변화"
+      ],
+      "vault_pointer": "commodities_energy/2026/12/eia-pnw-refineries-20261207.txt",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68584"
     },
     {
       "id": "20261207_market_signals_02",
