@@ -1,0 +1,129 @@
+[
+  {
+    "id": "20261208_polarization_01",
+    "date": "2026-12-07",
+    "axis": "polarization",
+    "headline": "상원 에너지·천연자원위원회, 상류 래리탄 강 유역 보호 지정 연구법안 가결(2026.12.3)",
+    "facts": [
+      "S. 3542 상원 보고서 채택일: 2026년 12월 3일 (상원 에너지·천연자원위원회)",
+      "CBO 공식 발간 일시: 2026년 12월 7일 14:14 EST",
+      "법안명: Upper Raritan River Watershed Wild and Scenic River Study Act of 2025"
+    ],
+    "watchlist": [
+      "환경보호 규제와 지역 개발 이익 간 양극화 심화 가능성",
+      "뉴저지주 상류 유역 관리 권한 연방-주정부 간 갈등 소지",
+      "자연자원 지정과 민간 토지 소유권 제한 논의의 정치적 분극화"
+    ],
+    "keywords": [
+      "환경규제",
+      "지역개발",
+      "자원보호",
+      "연방-주정부 갈등",
+      "양극화",
+      "상류 유역 관리"
+    ],
+    "linked_axes": [
+      "fed_policy"
+    ],
+    "source_url": "https://www.cbo.gov/publication/63012",
+    "vault_pointer": "cbo/2026/S3542_raritan_watershed_20261207.md"
+  },
+  {
+    "id": "20261208_polarization_02",
+    "date": "2026-12-07",
+    "axis": "polarization",
+    "headline": "S. 791 Justice Thurgood Marshall School Affiliated Area Establishment Act, Senate Committee 보고 (2026-12-03)",
+    "facts": [
+      "S. 791은 2026년 12월 3일 Senate Committee on Energy and Natural Resources에서 보고됨 (CBO 공식 발간 기준: 2026-12-07)"
+    ],
+    "keywords": [
+      "지역개발법안",
+      "상원에너지위원회",
+      "교육 관련 지정 지역"
+    ],
+    "linked_axes": [],
+    "watchlist": [],
+    "source_url": "https://www.cbo.gov/publication/63013",
+    "vault_pointer": null
+  },
+  {
+    "id": "20261208_polarization_03",
+    "date": "2026-12-07",
+    "axis": "polarization",
+    "headline": "뮬리카 강 유역 야생경관 강 지정 연구법 상원위 보고 (2026.12.3)",
+    "facts": [
+      "상원 에너지·천연자원위원회가 S. 4595를 2026년 12월 3일 보고함 (CBO 발간일: 2026년 12월 7일)",
+      "본 법안은 뮬리카 강 유역(Mullica River Watershed, 뉴저지주)의 야생경관 강 지정 가능성에 대한 연구 의무화 규정 포함"
+    ],
+    "keywords": [
+      "환경정책",
+      "지역개발",
+      "상원입법",
+      "자연보전",
+      "재정영향"
+    ],
+    "linked_axes": [
+      "fed_policy"
+    ],
+    "vault_pointer": "cbo/2026-q4/S4595_mullica_wild_scenic.md",
+    "source_url": "https://www.cbo.gov/publication/63014",
+    "watchlist": [
+      "뮬리카 강 유역 지정으로 인한 지역 부동산/개발권 가치 변화",
+      "뉴저지주-연방정부 간 토지관리권 충돌 가능성",
+      "환경보전 vs 지역경제 개발 간 양극화 심화 위험"
+    ]
+  },
+  {
+    "id": "20261208_polarization_04",
+    "date": "2026-12-07",
+    "axis": "polarization",
+    "headline": "북극곰 보전 법안(H.R. 6251), 下院자원위 가결 보도(2026.7.15)",
+    "facts": [
+      "H.R. 6251 Polar Bear Conservation and Fairness Act of 2026이 下院자원위원회에서 2026년 7월 15일 가결 보도됨 (CBO 발간 2026-12-07)",
+      "CBO 공식 발간물 번호: 63015"
+    ],
+    "keywords": [
+      "북극곰 보전",
+      "환경법안",
+      "下院입법"
+    ],
+    "linked_axes": [
+      "us_investment"
+    ],
+    "watchlist": [
+      "법안의 경제·재정 영향 범위 미상 (CBO 비용 추정 여부 미확인)",
+      "지역 경제(석유·자원채굴 vs. 환경보호) 간 양극화 가능성",
+      "원주민·산업계 이해관계 충돌 여부"
+    ],
+    "source_url": "https://www.cbo.gov/publication/63015",
+    "vault_pointer": "cbo/2026/h_r_6251_polar_bear_conservation_fairness_act_20261207"
+  },
+  {
+    "id": "20261208_polarization_05",
+    "date": "2026-12-04",
+    "axis": "polarization",
+    "headline": "House Majority Leader, 2026년 12월 7일주 중 규칙 중단 하에서 검토될 법안의 직접지출 및 세입 영향 추정",
+    "facts": [
+      "미국 하원 다수당 지도부가 규칙 중단(suspension of the rules) 절차 하에서 검토될 법안을 발표 (2026년 12월 7일주)",
+      "CBO(의회예산국)는 발표된 법안들의 직접지출(direct spending)과 세입(revenues) 영향을 추정 (2026년 12월 4일 발표)"
+    ],
+    "watchlist": [
+      "규칙 중단 절차 사용 증가 추세와 양당간 입법 합의 가능성의 관계",
+      "예산영향 추정 대상 법안들의 소득/지역별 분배 효과 (경제 양극화 증폭 가능성)",
+      "CBO 추정치와 실제 집행 결과 간의 괴리 누적"
+    ],
+    "keywords": [
+      "규칙중단절차",
+      "의회예산국",
+      "직접지출",
+      "세입추정",
+      "입법양극화"
+    ],
+    "linked_axes": [
+      "fed_policy",
+      "us_investment"
+    ],
+    "vault_pointer": "cbo/2026-12/62900_house_suspension_rules",
+    "source_url": "https://www.cbo.gov/publication/62900"
+  }
+]
