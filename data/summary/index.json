@@ -1,6 +1,153 @@
 {
-  "generated_at": "2026-12-07T03:47:55.162Z",
+  "generated_at": "2026-12-08T07:52:34.138Z",
   "daily": [
+    {
+      "type": "daily",
+      "date": "2026-12-08",
+      "generated_at": "2026-12-08T07:52:31.087Z",
+      "axis_counts": {
+        "geopolitics": 1,
+        "polarization": 5,
+        "fed_policy": 0,
+        "productivity_ai": 0,
+        "us_investment": 2,
+        "rates_fx": 0,
+        "commodities_energy": 1,
+        "market_signals": 0
+      },
+      "key_indicators": [
+        {
+          "axis": "market_signals",
+          "label": "잔존율 (KOSPI÷USD/KRW, 달러기준 피크 대비)",
+          "unit": "%",
+          "source": "computed",
+          "series_id": "RETENTION_RATE",
+          "source_url": null,
+          "value": 67.74703895611438,
+          "value_date": "2026-12-08",
+          "basis_date": "2026-12-08",
+          "derived_from": [
+            "kospi",
+            "usdkrw"
+          ],
+          "input_dates": {
+            "kospi": "2026-12-08",
+            "usdkrw": "2026-12-08"
+          },
+          "frequency": "D",
+          "indicator_id": "retention_rate",
+          "formula": "kospi_div_usdkrw",
+          "peak_date": "2026-06-22",
+          "fetched_at": "2026-12-08T07:47:08.306Z",
+          "week_change_pct": 1.0247289958394332,
+          "week_change_basis_date": "2026-12-01",
+          "date": "2026-12-08",
+          "lag_days": 0,
+          "lag_calendar": "FX+KRX",
+          "lag_calendar_days": 0
+        },
+        {
+          "axis": "market_signals",
+          "label": "원/달러 환율",
+          "unit": "KRW",
+          "source": "Yahoo Finance",
+          "series_id": "KRW=X",
+          "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
+          "value": 1321.42,
+          "value_date": "2026-12-08",
+          "fetched_at": "2026-12-08T07:47:08.306Z",
+          "frequency": "D",
+          "indicator_id": "usdkrw",
+          "week_change_pct": -0.19335492277183647,
+          "week_change_basis_date": "2026-12-01",
+          "date": "2026-12-08",
+          "lag_days": 0,
+          "lag_calendar": "FX",
+          "lag_calendar_days": 0
+        },
+        {
+          "axis": "market_signals",
+          "label": "코스피",
+          "unit": "index",
+          "source": "Yahoo Finance",
+          "series_id": "^KS11",
+          "source_url": "https://finance.yahoo.com/quote/%5EKS11",
+          "value": 5328.41,
+          "value_date": "2026-12-08",
+          "fetched_at": "2026-12-08T07:47:08.306Z",
+          "frequency": "D",
+          "indicator_id": "kospi",
+          "week_change_pct": 0.8293927091090834,
+          "week_change_basis_date": "2026-12-01",
+          "date": "2026-12-08",
+          "lag_days": 0,
+          "lag_calendar": "KRX",
+          "lag_calendar_days": 0
+        },
+        {
+          "axis": "market_signals",
+          "group": "bond",
+          "label": "미국 30년물 국채금리",
+          "unit": "%",
+          "source": "FRED",
+          "series_id": "DGS30",
+          "source_url": "https://fred.stlouisfed.org/series/DGS30",
+          "value": 5.37,
+          "value_date": "2026-12-04",
+          "fetched_at": "2026-12-08T07:47:08.306Z",
+          "frequency": "D",
+          "indicator_id": "us30y",
+          "week_change_pct": 0.7504690431519707,
+          "week_change_basis_date": "2026-11-27",
+          "date": "2026-12-04",
+          "lag_days": 1,
+          "lag_calendar": "US_GOV",
+          "lag_calendar_days": 4
+        },
+        {
+          "axis": "market_signals",
+          "label": "엔/달러 환율",
+          "unit": "JPY",
+          "source": "Yahoo Finance",
+          "series_id": "JPY=X",
+          "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
+          "value": 160.498,
+          "value_date": "2026-12-08",
+          "fetched_at": "2026-12-08T07:47:08.306Z",
+          "frequency": "D",
+          "indicator_id": "usdjpy",
+          "week_change_pct": 0.555730877207132,
+          "week_change_basis_date": "2026-12-01",
+          "date": "2026-12-08",
+          "lag_days": 0,
+          "lag_calendar": "FX",
+          "lag_calendar_days": 0
+        }
+      ],
+      "points": [
+        {
+          "title": "레바논-이스라엘, 30년 만에 첫 고위급 회담 개최",
+          "body": "국무부 벤자민 프랭클린 룸에서 레바논과 이스라엘 정부 관계자 간 회담이 약 30년 만에 처음으로 성사된 사실이 뒤늦게 공개됐다. 루비오 장관의 문화외교 강조 연설과 함께 발표되며, 미국이 중동 외교 채널의 '재개방'을 성과로 내세우는 모양새다. 이는 지정학 축에서 장기 교착 완화 시그널로 주목할 만하다.",
+          "axes": [
+            "geopolitics"
+          ]
+        },
+        {
+          "title": "SEC, 대형 투자사기 2건 동시 기소…금융감독 강도 지속",
+          "body": "SEC가 같은 날(12/7) 러시아 국적자의 4천만 달러 가짜 CD 사기와 테네시 위스키 업체 Uncle Nearest의 1억 3,600만 달러 투자자 기만 혐의를 각각 기소했다. 두 사건 모두 허위 수익 부풀리기·가짜 금융상품을 통한 투자 유치라는 공통 수법을 보이며, 민간 자본시장에 대한 감독 당국의 단속 강도가 유지되고 있음을 시사한다.",
+          "axes": [
+            "us_investment"
+          ]
+        },
+        {
+          "title": "서해안 연료공급, 소수 정유소에 집중된 구조적 리스크",
+          "body": "EIA에 따르면 워싱턴주 퓨젯사운드 인근 5개 정유소가 미 서해안(PADD 5) 정유 용량의 약 27%, 하루 65만 배럴을 담당하고 있다. 휘발유·경질유·제트유를 파이프라인·바지선·해상운송으로 캘리포니아, 알래스카, 해외까지 공급하는 구조로, 소수 설비에 대한 의존도가 높아 공급 충격 시 서해안 전역 연료가격 변동성을 키울 수 있는 잠재 리스크로 평가된다.",
+          "axes": [
+            "commodities_energy"
+          ]
+        }
+      ]
+    },
     {
       "type": "daily",
       "date": "2026-12-07",
