@@ -1,16 +1,73 @@
 {
-  "generated_at": "2026-12-08T07:18:04.871Z",
+  "generated_at": "2026-12-08T07:23:46.801Z",
   "counts": {
     "geopolitics": 439,
     "polarization": 345,
     "fed_policy": 84,
     "productivity_ai": 59,
-    "us_investment": 76,
+    "us_investment": 78,
     "rates_fx": 55,
     "commodities_energy": 66,
     "market_signals": 314
   },
   "notes": [
+    {
+      "id": "20261208_us_investment_02",
+      "date": "2026-12-07",
+      "axis": "us_investment",
+      "headline": "SEC, 테네시 위스키 회사 Uncle Nearest와 경영진 3명을 1억 3,600만 달러 규모 투자 사기혐의로 기소",
+      "facts": [
+        "SEC가 2026년 12월 7일 Uncle Nearest 공동창업자 Fawn Weaver, Keith Weaver, 전 CFO Michael Senzaki를 기소",
+        "Shelbyville, Tennessee 소재 Uncle Nearest는 1억 3,600만 달러 이상을 투자자로부터 사기 모금",
+        "피고인들이 수익을 허위로 부풀려 민간 투자자 유치 목적으로 기만"
+      ],
+      "keywords": [
+        "투자 사기",
+        "수익 조작",
+        "민간 투자자",
+        "SEC 기소",
+        "위스키 회사",
+        "자본 사기"
+      ],
+      "linked_axes": [
+        "market_signals",
+        "polarization"
+      ],
+      "watchlist": [
+        "유사 비공개 투자 펀딩에서의 재무 허위 공시 적발 사례 증가 추세",
+        "주류·럭셔리 상품 부문의 고평가 투자 거품 가능성",
+        "민간 투자자 보호 규제 강화 필요성"
+      ],
+      "vault_pointer": "sec/2026/2026-123-uncle-nearest-fraud.md",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently"
+    },
+    {
+      "id": "20261208_us_investment_01",
+      "date": "2026-12-07",
+      "axis": "us_investment",
+      "headline": "SEC, 최근 송환된 러시아 국적자를 4천만 달러 규모 가짜 CD 투자 사기 혐의로 기소",
+      "facts": [
+        "SEC가 Viacheslav Slabenko(러시아 국적, 최근 미국으로 송환됨)를 기소 (2026년 12월 7일)",
+        "혐의 사건 규모: 4천만 달러",
+        "사기 수법: 가짜 양도성예금증(CD)을 제공하는 웹사이트를 통한 장기간 사기 행위"
+      ],
+      "keywords": [
+        "투자 사기",
+        "송환",
+        "러시아 국적자",
+        "양도성예금증(CD)",
+        "증권 위반"
+      ],
+      "linked_axes": [
+        "polarization"
+      ],
+      "watchlist": [
+        "유사 웹사이트 기반 CD 사기 사건의 규모와 피해자 규모",
+        "러시아 조직 범죄와 미국 금융시장 사기의 연계 고리"
+      ],
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+      "vault_pointer": null
+    },
     {
       "id": "20261208_polarization_04",
       "date": "2026-12-07",
