@@ -1,0 +1,11 @@
+[
+  {
+    "axis": "rates_fx",
+    "source_name": "Federal Reserve - H.10 Foreign Exchange Rates",
+    "source_tier": "primary",
+    "title": "Foreign Exchange Rates - Revision to G.5 release & H.10 Data Download files",
+    "summary_raw": "Due to a technical issue, November 2026 data for most currencies and the dollar indexes in the December 1, 2026, G.5 release were incorrect. Additionally, Data Download Program files associated with the November 30, 2026, and December 7, 2026, H.10 release were incorrect. The affected entries and files have been corrected as of December 8, 2026.",
+    "published": "2026-12-08T21:15:00.000Z",
+    "url": "http://www.federalreserve.gov/feeds/H10.html#3988"
+  }
+]

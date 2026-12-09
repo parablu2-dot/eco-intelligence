@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T06:22:34.866Z",
+  "generated_at": "2026-12-09T06:41:21.714Z",
   "counts": {
     "geopolitics": 442,
     "polarization": 346,
     "fed_policy": 84,
     "productivity_ai": 60,
     "us_investment": 80,
-    "rates_fx": 55,
+    "rates_fx": 56,
     "commodities_energy": 67,
     "market_signals": 314
   },
@@ -66,6 +66,31 @@
       ],
       "source_url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
       "vault_pointer": "sec/press-releases/2026/2026-126_crypto_broker_dealer.txt"
+    },
+    {
+      "id": "20261209_rates_fx_01",
+      "date": "2026-12-08",
+      "axis": "rates_fx",
+      "headline": "연준 H.10·G.5 환율 데이터 기술 오류 수정 (2026년 11월분)",
+      "facts": [
+        "2026년 12월 1일 G.5 발표에 포함된 2026년 11월 대부분 통화 및 달러지수 데이터 오류 확인",
+        "2026년 11월 30일, 12월 7일 H.10 발표 관련 Data Download Program 파일 오류 확인",
+        "오류 항목 및 파일은 2026년 12월 8일 기준으로 수정 완료",
+        "연준 H.10 Foreign Exchange Rates (primary tier 공식 통계)에서 발표"
+      ],
+      "keywords": [
+        "환율 데이터 오류",
+        "G.5 발표",
+        "H.10 환율",
+        "기술 오류 수정",
+        "달러지수"
+      ],
+      "linked_axes": [],
+      "watchlist": [
+        "수정된 환율 데이터가 금융시장 참여자의 거래 결정에 미친 영향 추적 필요",
+        "오류 발생 근본 원인 및 재발 방지 대책 모니터링"
+      ],
+      "source_url": "http://www.federalreserve.gov/feeds/H10.html#3988"
     },
     {
       "id": "20261209_productivity_ai_01",
