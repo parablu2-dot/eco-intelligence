@@ -1,0 +1,26 @@
+[
+  {
+    "id": "20261209_productivity_ai_01",
+    "date": "2026-12-08",
+    "axis": "productivity_ai",
+    "headline": "NIST, 프라이버시 프레임워크 1.1 버전 최종화 — 사이버보안 프레임워크와의 통합 지원",
+    "facts": [
+      "NIST가 프라이버시 프레임워크의 업데이트 버전 1.1을 2026년 12월 8일 최종화 (출처: NIST 공식 뉴스)",
+      "버전 1.1은 조직이 NIST 사이버보안 프레임워크와 함께 프라이버시 프레임워크를 사용할 수 있도록 설계됨"
+    ],
+    "keywords": [
+      "NIST 프라이버시 프레임워크",
+      "규정 준수 체계",
+      "데이터 거버넌스"
+    ],
+    "linked_axes": [
+      "fed_policy"
+    ],
+    "watchlist": [
+      "프레임워크 1.1 채택 속도와 산업별 구현 편차 모니터링",
+      "AI/ML 시스템의 프라이버시 요구사항 명확화 필요성"
+    ],
+    "vault_pointer": "nist-news/2026/12/privacy-framework-v1.1-finalized",
+    "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11"
+  }
+]
