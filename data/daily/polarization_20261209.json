@@ -1,0 +1,30 @@
+[
+  {
+    "id": "20261209_polarization_01",
+    "date": "2026-12-08",
+    "axis": "polarization",
+    "headline": "10월~11월 2027회계연도 연방 적자 588억 달러, 전년동기 대비 130억 달러 증가",
+    "facts": [
+      "2027회계연도 첫 두 달(10월~11월 2026)의 연방 적자는 588억 달러 (CBO 추정)",
+      "전년도 동일 기간 적자 대비 130억 달러 초과 (2026회계연도 10월~11월 적자: 458억 달러)"
+    ],
+    "keywords": [
+      "연방적자",
+      "재정수지",
+      "양극화",
+      "세입-지출 불균형",
+      "CBO 추정"
+    ],
+    "linked_axes": [
+      "fed_policy",
+      "rates_fx"
+    ],
+    "vault_pointer": "cbo/2026-12-08/61987_monthly_budget_review",
+    "source_url": "https://www.cbo.gov/publication/61987",
+    "watchlist": [
+      "2027회계연도 전체 적자 궤적 추이",
+      "세입(tax revenue) 부진과 지출(mandatory spending) 증가 간 구조적 괴리",
+      "고금리 환경에서 채무 상환 비용(interest payments) 가중화"
+    ]
+  }
+]
