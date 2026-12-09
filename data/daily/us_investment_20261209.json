@@ -1,0 +1,58 @@
+[
+  {
+    "id": "20261209_us_investment_01",
+    "date": "2026-12-08",
+    "axis": "us_investment",
+    "headline": "SEC, 암호자산 기반 증권에 대한 브로커-딜러 재무책임 규제 프레임워크 제안",
+    "facts": [
+      "2026년 12월 8일 미국 증권거래위원회(SEC)가 토큰화 증권 및 비(非)증권 암호자산에 대한 브로커-딜러 재무책임 요건 적용을 위한 기존 규칙 개정 및 신규 규칙 제안",
+      "제안은 종합적 규제 프레임워크 제공을 목표로 함 (출처: SEC 공식 보도자료 2026-126호)"
+    ],
+    "keywords": [
+      "암호자산 규제",
+      "브로커-딜러",
+      "토큰화 증권",
+      "재무책임 요건",
+      "SEC 개정안"
+    ],
+    "linked_axes": [
+      "fed_policy",
+      "market_signals"
+    ],
+    "watchlist": [
+      "규제 프레임워크 최종 확정 일정 및 시장 적응 기간",
+      "암호자산 기반 증권 발행 규모 증가에 따른 시스템 리스크 평가",
+      "국제 규제 경합(EU MiCA 등)에 따른 미국 금융기관의 준수 비용"
+    ],
+    "source_url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+    "vault_pointer": "sec/press-releases/2026/2026-126_crypto_broker_dealer.txt"
+  },
+  {
+    "id": "20261209_us_investment_02",
+    "date": "2026-12-08",
+    "axis": "us_investment",
+    "headline": "SEC, 국경 간 사기 적발으로 개인 26명·기관 8곳 고발",
+    "facts": [
+      "미국 증권거래위원회(SEC)가 2026년 12월 8일 개인 26명과 외국 및 미국 기반 기관 8곳에 대한 고발을 발표 (SEC 보도자료 2026-125)",
+      "본 조치는 미국 투자자와 시장에 영향을 미치는 국경 간 사기 및 기타 위법행위에 대응하기 위한 계속 중인 단속의 일환"
+    ],
+    "keywords": [
+      "국경 간 사기",
+      "SEC 단속",
+      "투자자 보호",
+      "불법거래",
+      "미국 시장",
+      "규제집행"
+    ],
+    "linked_axes": [
+      "market_signals",
+      "geopolitics"
+    ],
+    "watchlist": [
+      "향후 고발 세부 사항 공개 및 관련 사건 진행 상황",
+      "국경 간 사기 조직의 광범위한 네트워크 규모 추적"
+    ],
+    "vault_pointer": "sec/press-releases/2026-12-08_26individuals_8entities_crossborder_fraud.txt",
+    "source_url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american"
+  }
+]
