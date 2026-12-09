@@ -1,0 +1,147 @@
+{
+  "type": "daily",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:08:11.466Z",
+  "axis_counts": {
+    "geopolitics": 3,
+    "polarization": 1,
+    "fed_policy": 0,
+    "productivity_ai": 1,
+    "us_investment": 2,
+    "rates_fx": 1,
+    "commodities_energy": 0,
+    "market_signals": 0
+  },
+  "key_indicators": [
+    {
+      "axis": "market_signals",
+      "label": "잔존율 (KOSPI÷USD/KRW, 달러기준 피크 대비)",
+      "unit": "%",
+      "source": "computed",
+      "series_id": "RETENTION_RATE",
+      "source_url": null,
+      "value": 66.9411266423816,
+      "value_date": "2026-12-09",
+      "basis_date": "2026-12-09",
+      "derived_from": [
+        "kospi",
+        "usdkrw"
+      ],
+      "input_dates": {
+        "kospi": "2026-12-09",
+        "usdkrw": "2026-12-09"
+      },
+      "frequency": "D",
+      "indicator_id": "retention_rate",
+      "formula": "kospi_div_usdkrw",
+      "peak_date": "2026-06-22",
+      "fetched_at": "2026-12-09T06:53:57.594Z",
+      "week_change_pct": -1.1159560889217113,
+      "week_change_basis_date": "2026-12-02",
+      "date": "2026-12-09",
+      "lag_days": 0,
+      "lag_calendar": "FX+KRX",
+      "lag_calendar_days": 0
+    },
+    {
+      "axis": "market_signals",
+      "label": "원/달러 환율",
+      "unit": "KRW",
+      "source": "Yahoo Finance",
+      "series_id": "KRW=X",
+      "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
+      "value": 1320.38,
+      "value_date": "2026-12-09",
+      "fetched_at": "2026-12-09T06:53:57.594Z",
+      "frequency": "D",
+      "indicator_id": "usdkrw",
+      "week_change_pct": -0.5348465192102406,
+      "week_change_basis_date": "2026-12-02",
+      "date": "2026-12-09",
+      "lag_days": 0,
+      "lag_calendar": "FX",
+      "lag_calendar_days": 0
+    },
+    {
+      "axis": "market_signals",
+      "label": "코스피",
+      "unit": "index",
+      "source": "Yahoo Finance",
+      "series_id": "^KS11",
+      "source_url": "https://finance.yahoo.com/quote/%5EKS11",
+      "value": 5260.88,
+      "value_date": "2026-12-09",
+      "fetched_at": "2026-12-09T06:53:57.594Z",
+      "frequency": "D",
+      "indicator_id": "kospi",
+      "week_change_pct": -1.6448339558344454,
+      "week_change_basis_date": "2026-12-02",
+      "date": "2026-12-09",
+      "lag_days": 0,
+      "lag_calendar": "KRX",
+      "lag_calendar_days": 0
+    },
+    {
+      "axis": "market_signals",
+      "group": "bond",
+      "label": "미국 30년물 국채금리",
+      "unit": "%",
+      "source": "FRED",
+      "series_id": "DGS30",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "value": 5.37,
+      "value_date": "2026-12-07",
+      "fetched_at": "2026-12-09T06:53:57.594Z",
+      "frequency": "D",
+      "indicator_id": "us30y",
+      "week_change_pct": 1.129943502824868,
+      "week_change_basis_date": "2026-11-30",
+      "date": "2026-12-07",
+      "lag_days": 1,
+      "lag_calendar": "US_GOV",
+      "lag_calendar_days": 2
+    },
+    {
+      "axis": "market_signals",
+      "label": "엔/달러 환율",
+      "unit": "JPY",
+      "source": "Yahoo Finance",
+      "series_id": "JPY=X",
+      "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
+      "value": 161.221,
+      "value_date": "2026-12-09",
+      "fetched_at": "2026-12-09T06:53:57.594Z",
+      "frequency": "D",
+      "indicator_id": "usdjpy",
+      "week_change_pct": 0.31795984368453395,
+      "week_change_basis_date": "2026-12-02",
+      "date": "2026-12-09",
+      "lag_days": 0,
+      "lag_calendar": "FX",
+      "lag_calendar_days": 0
+    }
+  ],
+  "points": [
+    {
+      "title": "이란 '경제 단절 작전' 심화: 석유 밀수망·인권탄압 기관 동시 제재",
+      "body": "미 재무부 OFAC가 이란 불법 석유 무역을 지원해온 바란스키 해운 네트워크를 제재했고, 해당 선박 다수가 IRGC·쿠즈 부대와 연계된 것으로 확인됐다. 동시에 국무부는 2026년 1월 시위대 고문 혐의로 라칸 감옥을 CAATSA 106조로 지정하며 제재 작전 발표 이후 이란이 석유 선적을 중단하고 해상 비축량을 소진하는 등 실질적 압박 효과가 나타나고 있다.",
+      "axes": [
+        "geopolitics"
+      ]
+    },
+    {
+      "title": "미 국무부, 터키·루마니아와 잇단 통화로 지역 동맹망 재확인",
+      "body": "루비오 국무장관이 터키 외무장관과 남카프카스 안정·G20 협력을, 루마니아 외무장관과는 방위·에너지·인프라·핵심광물 협력 확대를 각각 논의했다. 두 통화 모두 미국이 지정학적 긴장 국면에서 NATO 측면 동맹을 다지며 에너지·자원 공급망 안보를 함께 강조하는 패턴을 보여준다.",
+      "axes": [
+        "geopolitics"
+      ]
+    },
+    {
+      "title": "SEC, 암호자산 규제 정비와 국경간 사기 단속 동시 추진",
+      "body": "SEC가 토큰화 증권 등 암호자산에 대한 브로커-딜러 재무책임 규제 프레임워크를 새로 제안하는 한편, 같은 날 국경 간 투자사기 혐의로 개인 26명과 기관 8곳을 고발했다. 규제 명확화와 집행 강화를 동시에 추진함으로써 미국 자본시장에 대한 신뢰 확보와 신흥 자산군에 대한 감독 공백 해소를 노리는 모습이다.",
+      "axes": [
+        "us_investment"
+      ]
+    }
+  ]
+}
