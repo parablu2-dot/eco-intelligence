@@ -1,0 +1,85 @@
+[
+  {
+    "id": "20261209_geopolitics_01",
+    "date": "2026-12-08",
+    "axis": "geopolitics",
+    "headline": "미국-터키 외교장관 통화: 남카프카스 지역 안정과 G20 정상회담 준비 협력 강조",
+    "facts": [
+      "2026년 12월 8일 마르코 루비오 미국 국무장관과 하칸 피단 터키 외무장관 통화 실시 (출처: 미국무부 대변인실)",
+      "통화에서 지역 역학 관계, 미국-터키 협력의 중요성, 남카프카스 지역의 지속적 평화·안정·지역 연결성 강화 논의"
+    ],
+    "keywords": [
+      "터키-미국 협력",
+      "남카프카스 안정",
+      "G20 정상회담",
+      "지역 연결성",
+      "미국 외교정책"
+    ],
+    "linked_axes": [],
+    "watchlist": [
+      "터키의 남카프카스 중재 역할 변화 추이",
+      "미국-터키 간 쿠르드 문제 입장 차이 관리"
+    ],
+    "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-turkish-foreign-minister-fidan-3/",
+    "vault_pointer": null
+  },
+  {
+    "id": "20261209_geopolitics_02",
+    "date": "2026-12-08",
+    "axis": "geopolitics",
+    "headline": "미 국무부, 루비오 국무장관-루마니아 외무장관 통화로 NATO 동맹 강화 및 방위·에너지·인프라 협력 확대 논의",
+    "facts": [
+      "2026년 12월 8일 마르코 루비오 미국 국무장관이 루마니아의 단 네쿨라에스쿠 외무장관과 통화 (미 국무부 공식 발표)",
+      "통화에서 방위(defense), 에너지(energy), 인프라(infrastructure), 핵심 광물(critical minerals) 분야의 양국 협력 확대 기회 검토"
+    ],
+    "keywords": [
+      "루마니아",
+      "NATO 동맹",
+      "지역 안보",
+      "에너지 협력",
+      "핵심 광물"
+    ],
+    "linked_axes": [
+      "us_investment",
+      "commodities_energy"
+    ],
+    "watchlist": [
+      "루마니아의 에너지 공급망 안정성 모니터링 (러시아 에너지 의존도 관련)",
+      "NATO 동맹국의 국방력 강화 진행 상황",
+      "미국의 핵심 광물 조달 전략에서 루마니아의 역할"
+    ],
+    "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-romania-foreign-minister-neculaescu/",
+    "vault_pointer": "state.gov/2026-12-08/rubio-neculaescu-call"
+  },
+  {
+    "id": "20261209_geopolitics_03",
+    "date": "2026-12-08",
+    "axis": "geopolitics",
+    "headline": "미국, 바란스키 이란 석유 네트워크와 라칸 감옥 제재 — '경제 단절 작전' 강화",
+    "facts": [
+      "2026년 12월 8일 미 재무부 OFAC, 러시아 기반 Viktor Baranskyi가 주도한 글로벌 불법 해운망에 제재 부과 (이란 불법 석유 무역 촉진)",
+      "'경제 단절 작전' 출범 이후 이란 정부, 선박에 석유 적재 중단 및 해상 석유 비축량 소진 (미 발표)",
+      "바란스키 네트워크 소속 선박 중 일부는 이란혁명수비대(IRGC) 및 IRGC-쿠즈 부대와 연계",
+      "BELLA 1 탱커: 미 해안경비대 베네수엘라 항로 중 압수 (바란스키 네트워크 운영)",
+      "2026년 1월 시위 중 체포자에 대한 가혹행위 기록: 심각한 폭행, 강제 자백 (라칸 감옥)",
+      "미 국무부, 이란 라칸 감옥(라슈트 중앙 감옥, 길란주 라슈트 소재)을 CAATSA 106조 기준 지정 — 국제인권 위반(표현의 자유 추구자 고문)"
+    ],
+    "keywords": [
+      "이란 제재",
+      "석유 금수",
+      "해운 네트워크",
+      "인권 침해",
+      "경제 압박"
+    ],
+    "linked_axes": [
+      "commodities_energy",
+      "us_investment"
+    ],
+    "watchlist": [
+      "바란스키 네트워크 계열사의 호라즈 우회 경로 발굴 가능성",
+      "중국-중동 석유 운송 대체 경로 활성화 우려",
+      "이란 감옥 인권 악화에 따른 국내 저항 확산과 체제 안정성 변수"
+    ],
+    "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-the-baranskyi-iranian-oil-network-and-an-iranian-prison-responsible-for-human-rights-abuses/"
+  }
+]
