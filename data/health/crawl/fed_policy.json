@@ -1,16 +1,16 @@
 {
   "axis": "fed_policy",
-  "last_run_at": "2026-12-09T06:02:05.501Z",
+  "last_run_at": "2026-12-10T09:54:40.244Z",
   "sources": [
     {
       "name": "Federal Reserve - Press Releases",
       "ok": true,
       "items": 20,
-      "fresh": 0,
+      "fresh": 2,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-09T06:02:05.501Z",
-      "last_fresh_at": "2026-12-05T03:00:36.410Z"
+      "last_ok_at": "2026-12-10T09:54:40.244Z",
+      "last_fresh_at": "2026-12-10T09:54:40.244Z"
     },
     {
       "name": "Federal Reserve - Monetary Policy",
@@ -19,7 +19,7 @@
       "fresh": 0,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-09T06:02:05.501Z",
+      "last_ok_at": "2026-12-10T09:54:40.244Z",
       "last_fresh_at": null
     }
   ]

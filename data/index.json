@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T09:15:35.750Z",
+  "generated_at": "2026-12-10T09:54:47.154Z",
   "counts": {
     "geopolitics": 444,
     "polarization": 346,
-    "fed_policy": 84,
+    "fed_policy": 86,
     "productivity_ai": 60,
     "us_investment": 80,
     "rates_fx": 56,
@@ -84,6 +84,58 @@
         "정부 셧다운 시 해외 군 주둔 철수 위협의 현실성"
       ],
       "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-26/"
+    },
+    {
+      "id": "20261210_fed_policy_02",
+      "date": "2026-12-09",
+      "axis": "fed_policy",
+      "headline": "연준, 12월 8-9일 FOMC 회의 경제전망 발표",
+      "facts": [
+        "연방준비제도와 연방공개시장위원회가 2026년 12월 8-9일 FOMC 회의에서 경제전망을 발표 (출처: Federal Reserve Press Release, 2026-12-09)"
+      ],
+      "keywords": [
+        "FOMC 회의",
+        "경제전망",
+        "통화정책",
+        "연준 프로젝션",
+        "2026년 12월"
+      ],
+      "linked_axes": [
+        "rates_fx",
+        "market_signals"
+      ],
+      "watchlist": [
+        "FOMC 경제전망의 금리경로 시사점",
+        "인플레이션 전망치 변동",
+        "고용 및 성장률 전망의 조정 방향"
+      ],
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "vault_pointer": null
+    },
+    {
+      "id": "20261210_fed_policy_01",
+      "date": "2026-12-09",
+      "axis": "fed_policy",
+      "headline": "Federal Reserve issues FOMC statement on December 9, 2026",
+      "facts": [
+        "Federal Open Market Committee (FOMC) statement issued on Wednesday, December 9, 2026 at 19:00 GMT",
+        "Statement released via Federal Reserve official press release channel"
+      ],
+      "keywords": [
+        "FOMC",
+        "통화정책",
+        "연준성명",
+        "통상위원회",
+        "금리결정",
+        "경제전망"
+      ],
+      "linked_axes": [
+        "rates_fx",
+        "market_signals"
+      ],
+      "watchlist": [],
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "vault_pointer": null
     },
     {
       "id": "20261209_us_investment_02",
