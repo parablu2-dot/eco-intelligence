@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:26:26.130Z",
+  "generated_at": "2026-12-10T10:44:51.128Z",
   "counts": {
     "geopolitics": 444,
     "polarization": 347,
@@ -8,9 +8,33 @@
     "us_investment": 80,
     "rates_fx": 56,
     "commodities_energy": 69,
-    "market_signals": 314
+    "market_signals": 315
   },
   "notes": [
+    {
+      "id": "20261210_market_signals_01",
+      "date": "2026-12-10",
+      "axis": "market_signals",
+      "headline": "Micron(MU) 주가 2026-12-09 전일 대비 11.1% 급등, 종가 739.08달러",
+      "facts": [
+        "Micron Technology(MU) 주가는 2026년 12월 9일 11.11% 상승해 739.08달러(전일 대비 +73.93달러)로 마감했으며 거래량은 약 4,842만주로 3개월 평균 대비 약 58% 많았다 (Yahoo Finance/Motley Fool, finance.yahoo.com/quote/MU).",
+        "급등의 직접 계기는 Fundamental(정책/제도 요인)로, CHIPS Act 자금 수령 조건이었던 2년간의 자사주 매입 제한이 2026년 12월 9일 만료되어 350억 1600만 달러 규모의 자사주 매입 승인(Board가 2026년 10월에 확대 승인)이 즉시 사용 가능해진 것이다.",
+        "Micron은 CHIPS Act 지원금 62억 달러를 받는 대가로 2년간 대규모 자사주 매입을 자제하기로 합의했으며, 이 제한이 2026년 12월 9일 만료됐다.",
+        "CFO Mark Murphy는 앞서 실적 콜에서 2026년 12월 9일(CHIPS 계약 체결 2주년)부터 자본환원(자사주 매입 등)을 확대하겠다고 공언한 바 있다.",
+        "Micron은 2026 회계연도에 기록적 잉여현금흐름을 기록했고, AI용 고대역폭메모리(HBM) 공급이 2027년분까지 거의 매진된 상태로, 재무 펀더멘털이 이번 매입 재개의 배경이 되었다.",
+        "다음 주요 촉매는 2026년 12월 17일 예정된 Micron의 2027 회계연도 1분기 실적 발표이며, RBC·Stifel 등 애널리스트들은 메모리 공급과잉 우려와 AI 수요 지속성 사이에서 의견이 엇갈리고 있다.",
+        "일부 분석에서는 이번 급등이 실적 발표 전 '일회성 가격 지지 요인'으로, 섹터 전반의 동반 상승이 아닌 Micron 개별 종목 특이적 움직임이라는 평가도 제기됐다."
+      ],
+      "keywords": [
+        "Micron",
+        "CHIPS Act",
+        "자사주매입",
+        "HBM",
+        "반도체",
+        "실적발표"
+      ],
+      "source_url": "https://finance.yahoo.com/quote/MU"
+    },
     {
       "id": "20261210_productivity_ai_01",
       "date": "2026-12-09",
