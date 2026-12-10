@@ -1,16 +1,42 @@
 {
-  "generated_at": "2026-12-10T09:56:05.597Z",
+  "generated_at": "2026-12-10T10:00:08.115Z",
   "counts": {
     "geopolitics": 444,
     "polarization": 347,
     "fed_policy": 86,
-    "productivity_ai": 60,
+    "productivity_ai": 61,
     "us_investment": 80,
     "rates_fx": 56,
     "commodities_energy": 67,
     "market_signals": 314
   },
   "notes": [
+    {
+      "id": "20261210_productivity_ai_01",
+      "date": "2026-12-09",
+      "axis": "productivity_ai",
+      "headline": "NIST, AI 위험관리 프레임워크 2.0 초안 공개 및 공개 의견 수렴",
+      "facts": [
+        "NIST가 AI Risk Management Framework 1.0의 후속작인 SI(Super Intelligence) Risk Management Framework 2.0 초안을 2026년 12월 9일 공개 (출처: NIST 공식 뉴스)"
+      ],
+      "keywords": [
+        "초인공지능 위험관리",
+        "NIST 프레임워크",
+        "AI 규제",
+        "공개 의견수렴",
+        "생산성 혁신"
+      ],
+      "linked_axes": [
+        "fed_policy"
+      ],
+      "watchlist": [
+        "초인공지능 단계로의 기술 전환 시 프레임워크 적용 가능성",
+        "민간 AI 개발사의 프레임워크 준수 의무화 여부",
+        "국제 AI 규제 표준화와의 조화 수준"
+      ],
+      "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+      "vault_pointer": null
+    },
     {
       "id": "20261210_polarization_01",
       "date": "2026-12-09",
