@@ -1,0 +1,20 @@
+[
+  {
+    "axis": "commodities_energy",
+    "source_name": "EIA - Today in Energy",
+    "source_tier": "primary",
+    "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+    "summary_raw": "Alaska's transportation fuel market is heavily influenced by its vast geography, subarctic climate, and rugged terrain. Jet fuel demand is particularly strong in Alaska because air travel is necessary to connect remote communities. Distillate fuel demand, which includes diesel fuel demand, in Alaska is boosted by oil production and resource extraction, as well as marine transport, which plays a critical role in moving both people and goods throughout the state.",
+    "published": "Wed, 9 Dec 2026  09:00:00 EST",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605"
+  },
+  {
+    "axis": "commodities_energy",
+    "source_name": "EIA - Today in Energy",
+    "source_tier": "primary",
+    "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+    "summary_raw": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state in PADD 5 without any operating petroleum refineries, receiving refined products via pipeline from Southern California, New Mexico, and Texas.",
+    "published": "Tue, 8 Dec 2026  09:00:00 EST",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604"
+  }
+]

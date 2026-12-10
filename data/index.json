@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:20:27.444Z",
+  "generated_at": "2026-12-10T10:26:26.130Z",
   "counts": {
     "geopolitics": 444,
     "polarization": 347,
@@ -7,7 +7,7 @@
     "productivity_ai": 61,
     "us_investment": 80,
     "rates_fx": 56,
-    "commodities_energy": 67,
+    "commodities_energy": 69,
     "market_signals": 314
   },
   "notes": [
@@ -191,6 +191,63 @@
       "watchlist": [],
       "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "vault_pointer": null
+    },
+    {
+      "id": "20261210_commodities_energy_01",
+      "date": "2026-12-09",
+      "axis": "commodities_energy",
+      "headline": "알래스카 주내 정유소가 운송연료 공급의 대부분을 담당",
+      "facts": [
+        "알래스카의 운송연료 시장은 광활한 지리, 아한대 기후, 험준한 지형에 의해 큰 영향을 받음 (EIA, 2026-12-09)",
+        "알래스카에서 제트유 수요는 원거리 커뮤니티 연결을 위해 항공 운송이 필수적이기 때문에 특히 높음 (EIA, 2026-12-09)",
+        "디스틸레이트유(경유 포함) 수요는 석유 생산, 자원 채취, 해상 운송에 의해 증가함 (EIA, 2026-12-09)"
+      ],
+      "watchlist": [
+        "알래스카 주내 정유 설비 용량 변화 모니터링 필요",
+        "원거리 지역 운송 비용 상승이 연료 공급 체인에 미치는 영향",
+        "기후 변화로 인한 항공 운송 및 해상 운송 수요 변동성"
+      ],
+      "keywords": [
+        "알래스카 정유소",
+        "운송연료",
+        "항공유 수요",
+        "경유",
+        "해상 운송"
+      ],
+      "linked_axes": [
+        "market_signals"
+      ],
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68605"
+    },
+    {
+      "id": "20261210_commodities_energy_02",
+      "date": "2026-12-08",
+      "axis": "commodities_energy",
+      "headline": "Arizona, PADD 5 유일 정유소 미보유 주(州), 주간 파이프라인에 연료 공급 의존",
+      "facts": [
+        "Arizona는 PADD 5 지역 중 유일하게 가동 중인 석유정유소가 없는 주이다 (EIA, 2026-12-08)",
+        "Arizona는 미국에서 인구 증가 속도가 가장 빠른 주 중 하나이다 (EIA, 2026-12-08)",
+        "Arizona의 정제유 제품은 Southern California, New Mexico, Texas로부터 파이프라인으로 공급받는다 (EIA, 2026-12-08)"
+      ],
+      "watchlist": [
+        "파이프라인 중단 시 Arizona 연료 시장의 공급망 취약성",
+        "인구 증가에 따른 수송 연료 수요 증가가 주간 공급 체계에 미치는 압력",
+        "PADD 5 지역 정유소 용량 충분성에 대한 중기 리스크"
+      ],
+      "keywords": [
+        "Arizona",
+        "정유소",
+        "파이프라인",
+        "PADD 5",
+        "연료 공급",
+        "인구 증가"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "market_signals"
+      ],
+      "vault_pointer": "commodities_energy/padd5/arizona_refinery_2026q4.md",
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68604"
     },
     {
       "id": "20261209_us_investment_02",
