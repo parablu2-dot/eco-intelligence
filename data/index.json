@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T07:03:45.848Z",
+  "generated_at": "2026-12-10T09:15:35.750Z",
   "counts": {
-    "geopolitics": 442,
+    "geopolitics": 444,
     "polarization": 346,
     "fed_policy": 84,
     "productivity_ai": 60,
@@ -11,6 +11,80 @@
     "market_signals": 314
   },
   "notes": [
+    {
+      "id": "20261210_geopolitics_02",
+      "date": "2026-12-09",
+      "axis": "geopolitics",
+      "headline": "미국, CJNG 마약카르텔 금융망 적발 34개 개인·단체 제재",
+      "facts": [
+        "2026년 12월 9일 미 국무부, CJNG 관련 34개 개인·단체에 OFAC 제재 발동",
+        "2026년 4월 멕시코 당국, CJNG 고위 지도자 아우디아스 플로레스 실바('야르디네로') 체포",
+        "2026년 2월 미 국务부, CJNG를 Foreign Terrorist Organization(FTO) 및 Specially Designated Global Terrorist(SDGT) 지정",
+        "제재 대상: Kovay Gardens 리조트 고위직 3명, 관련 회사 5개, 푸에르토 발라르타 자금 수거자 1명 포함",
+        "CJNG 타임셰어 사기는 나야릿과 푸에르토 발라르타 지역에서 미국 시민, 특히 고령층의 저축 약탈",
+        "행정명령 E.O. 14059(마약류 제재)와 E.O. 13224(테러리스트 제재)에 따라 시행"
+      ],
+      "watchlist": [
+        "CJNG 야르디네로 체포 후에도 금융망이 지속적으로 작동 중 — 조직 복원력 평가 필요",
+        "미국 거주자 대상 타임셰어 사기 확대 추이",
+        "멕시코 내 부패관료 연루 범위 확산"
+      ],
+      "keywords": [
+        "CJNG",
+        "마약카르텔",
+        "금융제재",
+        "테러조직",
+        "멕시코",
+        "자금세탁"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "market_signals"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/disrupting-cartel-de-jalisco-nueva-generacions-financial-network/"
+    },
+    {
+      "id": "20261210_geopolitics_01",
+      "date": "2026-12-09",
+      "axis": "geopolitics",
+      "headline": "루비오 국무장관, 우크라이나·이란·베네수엘라·중국 칩 외교 정책 연설회 개최",
+      "facts": [
+        "2026년 미 국무부 여권 발급 건수: 2,530만 건",
+        "국무부 양자 보건협약 체결: 36건, 보건 사업 규모 $27억 이상 (2026년)",
+        "2026년 서반구 경찰·검사 지원 불법 자금 압수: $35억, 체포 7,000명",
+        "국무부 계약 비용 절감: 659개 계약 축소/533개 계약 종료로 $271만 절감",
+        "팍스 실리카(Pax Silica) 칩 공급망 연합: 7개국→26개국 (1년간)",
+        "아메리카의 방패(Shield of the Americas): 15개국 (서반구 주권 방어 동맹)",
+        "2026년 11월 29일 베네수엘라 개입 1주년 경과, 니콜라스 마두로 제거 완료",
+        "쿠바 인구 감소: 최근 6-7년간 15-20% 감소",
+        "베네수엘라 국내 정치: 최고법원(TSJ)·선거위원회(CNE) 재구성 협상 진행 중",
+        "우크라이나 전쟁: 약 5년 지속, 사상자 비율 국제 평균 역전 (사망 > 부상)",
+        "이란 에너지 봉쇄: 이란유 해상 판매 차단, 글로벌 석유 가격 안정화",
+        "미 국무부 고객만족도: 연방 정부 기관 중 최초 1위 평가 (2026년)",
+        "트럼프-시진핑 회담: G20 마이애미 (2026년 12월 2주, 올해 4번째 정상회담)"
+      ],
+      "keywords": [
+        "미국 외교 정책",
+        "우크라이나 지원",
+        "이란 경제 제재",
+        "베네수엘라 민주화 전환",
+        "중국 반도체 통제",
+        "서반구 주권"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "commodities_energy",
+        "market_signals"
+      ],
+      "watchlist": [
+        "쿠바 체제 변화 타이밍 불확실성 (루비오 명시적 일정 거부)",
+        "이란 에너지 봉쇄의 글로벌 경제 영향 가시화 시점",
+        "베네수엘라 선거 일정 및 미국 개입의 한계",
+        "미-중 칩 협상 진전도 (Nvidia 사건 조사와 병행)",
+        "정부 셧다운 시 해외 군 주둔 철수 위협의 현실성"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-26/"
+    },
     {
       "id": "20261209_us_investment_02",
       "date": "2026-12-08",
