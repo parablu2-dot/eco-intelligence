@@ -1,0 +1,149 @@
+{
+  "type": "daily",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T10:48:09.213Z",
+  "axis_counts": {
+    "geopolitics": 2,
+    "polarization": 1,
+    "fed_policy": 2,
+    "productivity_ai": 1,
+    "us_investment": 0,
+    "rates_fx": 0,
+    "commodities_energy": 2,
+    "market_signals": 1
+  },
+  "key_indicators": [
+    {
+      "axis": "market_signals",
+      "label": "잔존율 (KOSPI÷USD/KRW, 달러기준 피크 대비)",
+      "unit": "%",
+      "source": "computed",
+      "series_id": "RETENTION_RATE",
+      "source_url": null,
+      "value": 68.04106342757248,
+      "value_date": "2026-12-10",
+      "basis_date": "2026-12-10",
+      "derived_from": [
+        "kospi",
+        "usdkrw"
+      ],
+      "input_dates": {
+        "kospi": "2026-12-10",
+        "usdkrw": "2026-12-10"
+      },
+      "frequency": "D",
+      "indicator_id": "retention_rate",
+      "formula": "kospi_div_usdkrw",
+      "peak_date": "2026-06-22",
+      "fetched_at": "2026-12-10T10:33:52.816Z",
+      "week_change_pct": -2.716202603185317,
+      "week_change_basis_date": "2026-12-03",
+      "date": "2026-12-10",
+      "lag_days": 0,
+      "lag_calendar": "FX+KRX",
+      "lag_calendar_days": 0
+    },
+    {
+      "axis": "market_signals",
+      "label": "원/달러 환율",
+      "unit": "KRW",
+      "source": "Yahoo Finance",
+      "series_id": "KRW=X",
+      "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
+      "value": 1321.31,
+      "value_date": "2026-12-10",
+      "fetched_at": "2026-12-10T10:33:52.816Z",
+      "frequency": "D",
+      "indicator_id": "usdkrw",
+      "week_change_pct": -0.3221198415971971,
+      "week_change_basis_date": "2026-12-03",
+      "date": "2026-12-10",
+      "lag_days": 0,
+      "lag_calendar": "FX",
+      "lag_calendar_days": 0
+    },
+    {
+      "axis": "market_signals",
+      "label": "코스피",
+      "unit": "index",
+      "source": "Yahoo Finance",
+      "series_id": "^KS11",
+      "source_url": "https://finance.yahoo.com/quote/%5EKS11",
+      "value": 5351.09,
+      "value_date": "2026-12-10",
+      "fetched_at": "2026-12-10T10:33:52.816Z",
+      "frequency": "D",
+      "indicator_id": "kospi",
+      "week_change_pct": -3.0295730172596915,
+      "week_change_basis_date": "2026-12-03",
+      "date": "2026-12-10",
+      "lag_days": 0,
+      "lag_calendar": "KRX",
+      "lag_calendar_days": 0
+    },
+    {
+      "axis": "market_signals",
+      "group": "bond",
+      "label": "미국 30년물 국채금리",
+      "unit": "%",
+      "source": "FRED",
+      "series_id": "DGS30",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "value": 5.38,
+      "value_date": "2026-12-08",
+      "fetched_at": "2026-12-10T10:33:52.816Z",
+      "frequency": "D",
+      "indicator_id": "us30y",
+      "week_change_pct": -0.5545286506469547,
+      "week_change_basis_date": "2026-12-01",
+      "date": "2026-12-08",
+      "lag_days": 1,
+      "lag_calendar": "US_GOV",
+      "lag_calendar_days": 2
+    },
+    {
+      "axis": "market_signals",
+      "label": "엔/달러 환율",
+      "unit": "JPY",
+      "source": "Yahoo Finance",
+      "series_id": "JPY=X",
+      "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
+      "value": 161.081,
+      "value_date": "2026-12-10",
+      "fetched_at": "2026-12-10T10:33:52.816Z",
+      "frequency": "D",
+      "indicator_id": "usdjpy",
+      "week_change_pct": 0.313241578009123,
+      "week_change_basis_date": "2026-12-03",
+      "date": "2026-12-10",
+      "lag_days": 0,
+      "lag_calendar": "FX",
+      "lag_calendar_days": 0
+    }
+  ],
+  "points": [
+    {
+      "title": "CHIPS법 자사주 매입 제한 해제, Micron 11% 급등으로 AI 메모리 랠리 재점화",
+      "body": "Micron은 CHIPS Act 보조금 62억 달러 수령 조건이었던 2년 자사주 매입 제한이 2026년 12월 9일 만료되자 350억 달러 규모 매입이 즉시 집행 가능해지며 주가가 11.1% 급등(종가 739.08달러, 거래량 3개월 평균 대비 58%↑)했다. 이는 HBM 공급이 2027년분까지 매진된 AI 수요 펀더멘털과 정책 변수가 맞물린 결과로, 다음 촉매는 12월 17일 실적 발표다.",
+      "axes": [
+        "productivity_ai",
+        "market_signals"
+      ]
+    },
+    {
+      "title": "FOMC, 12월 8-9일 회의서 성명·경제전망 발표",
+      "body": "연방공개시장위원회는 12월 9일 19:00 GMT 공식 성명을 발표하고 동시에 새 경제전망을 공개했다. 통화정책 방향에 대한 구체적 수치는 별도 분석이 필요하지만, 이번 회의는 연말 금리·환율 경로에 대한 시장 기대를 재설정하는 분수령으로 작용할 전망이다.",
+      "axes": [
+        "fed_policy"
+      ]
+    },
+    {
+      "title": "루비오의 다축 외교: 이란 석유 봉쇄·대중 반도체 연합 확대가 지정학-원자재 연결고리 형성",
+      "body": "국무부는 이란산 원유 해상 판매를 차단해 글로벌 유가 안정화에 기여했다고 밝혔고, 동시에 대중국 견제용 '팍스 실리카' 반도체 공급망 연합을 1년 만에 7개국에서 26개국으로 확장했다. 베네수엘라 개입 1주년(마두로 제거 완료)과 CJNG 카르텔 34개 대상 제재까지 더해져, 에너지·반도체·마약·정권교체가 하나의 서반구·대중 전략으로 묶이는 양상이다.",
+      "axes": [
+        "geopolitics",
+        "commodities_energy"
+      ]
+    }
+  ]
+}
