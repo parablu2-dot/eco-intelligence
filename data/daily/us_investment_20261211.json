@@ -1,0 +1,29 @@
+[
+  {
+    "id": "20261211_us_investment_01",
+    "date": "2026-12-10",
+    "axis": "us_investment",
+    "headline": "SEC, 1940년 투자고문법 기록유지 규칙 현대화 및 채널외 통신 감시 강화 방안 제안",
+    "facts": [
+      "SEC가 2026년 12월 10일 투자고문법(Investment Advisers Act of 1940) 하의 기록유지 규칙 개정안 제시 (source: SEC Press Release 2026-127)",
+      "개정안은 현행 사업 관행 및 기술 역량을 반영하도록 현대화 목표 (source: SEC 보도자료)"
+    ],
+    "keywords": [
+      "투자고문 규제",
+      "기록유지 의무",
+      "채널외 통신 감시",
+      "디지털 규제",
+      "투자자 보호"
+    ],
+    "linked_axes": [
+      "fed_policy",
+      "market_signals"
+    ],
+    "watchlist": [
+      "규정 준수 비용 상승에 따른 소규모 자산운용사 퇴출 가능성",
+      "채널외 통신(채팅, SNS) 추적 기술의 오류율 및 프라이버시 침해 논쟁",
+      "국제 투자고문 규정 조화 여부"
+    ],
+    "source_url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel"
+  }
+]
