@@ -1,0 +1,29 @@
+[
+  {
+    "id": "20261211_fed_policy_01",
+    "date": "2026-12-10",
+    "axis": "fed_policy",
+    "headline": "연방 금융감독당국들이 은행 규제자본 프레임워크 현대화 최종규칙 발표",
+    "facts": [
+      "2026년 12월 10일 미국 연방준비제도(Federal Reserve)를 포함한 금융감독당국들이 규제자본 프레임워크 현대화를 위한 최종규칙을 발표함",
+      "해당 규칙은 은행 시스템의 건전성 유지를 목표로 함"
+    ],
+    "keywords": [
+      "규제자본",
+      "은행감독",
+      "자본프레임워크",
+      "금융안정성",
+      "최종규칙"
+    ],
+    "linked_axes": [
+      "market_signals",
+      "us_investment"
+    ],
+    "watchlist": [
+      "규제자본 기준 강화에 따른 중소 금융기관 대출 위축 가능성",
+      "규제 현대화에 따른 은행 준수 비용 증가 임팩트",
+      "국제 규제기준(Basel) 조화 수준"
+    ],
+    "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+  }
+]
