@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T10:44:51.128Z",
+  "generated_at": "2026-12-11T10:48:54.775Z",
   "counts": {
-    "geopolitics": 444,
+    "geopolitics": 451,
     "polarization": 347,
     "fed_policy": 86,
     "productivity_ai": 61,
@@ -11,6 +11,194 @@
     "market_signals": 315
   },
   "notes": [
+    {
+      "id": "20261211_geopolitics_01",
+      "date": "2026-12-11",
+      "axis": "geopolitics",
+      "headline": "미국, 부르키나파소와 경제협력 확대 의지 표명",
+      "facts": [
+        "부르키나파소 국경일은 12월 11일 (Secretary of State Marco Rubio 성명, 2026-12-11)",
+        "미국과 부르키나파소는 60년 이상 외교 관계 유지 (State Department Press Statement, 2026-12-11)",
+        "미국은 부르키나파소 내 혁신, 자본, 전문성 투자를 통한 일자리 창출 계획 명시 (State Department Press Statement, 2026-12-11)"
+      ],
+      "watchlist": [
+        "부르키나파소의 정치적 안정성 변화가 미국 투자 및 협력에 미치는 영향",
+        "부르키나파소의 중국·러시아 등 타 대국과의 관계 진전이 미-부르키나파소 협력에 미치는 영향"
+      ],
+      "keywords": [
+        "부르키나파소",
+        "미국 외교",
+        "경제협력",
+        "지정학"
+      ],
+      "linked_axes": [
+        "us_investment"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/burkina-faso-national-day-2/"
+    },
+    {
+      "id": "20261211_geopolitics_07",
+      "date": "2026-12-10",
+      "axis": "geopolitics",
+      "headline": "미국 국무장관 루비오, 자메이카 총리 홀니스와 전략적 파트너십 강화 협의",
+      "facts": [
+        "2026년 12월 10일 미 국무장관 마르코 루비오가 자메이카 총리 앤드류 홀니스와 통화 (U.S. Department of State 공식 발표)"
+      ],
+      "keywords": [
+        "미국-자메이카 협력",
+        "카리브해 지역외교",
+        "양자관계",
+        "전략적 파트너십"
+      ],
+      "linked_axes": [],
+      "watchlist": [],
+      "vault_pointer": "state.gov/releases/2026-12-10/rubio-holness-call",
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-jamaican-prime-minister-holness-3/"
+    },
+    {
+      "id": "20261211_geopolitics_06",
+      "date": "2026-12-10",
+      "axis": "geopolitics",
+      "headline": "미국 국무장관 루비오, 콜롬비아 대통령과 통화—양국 협력 우선순위 재확인",
+      "facts": [
+        "2026년 12월 10일 마르코 루비오 미국 국무장관과 아벨라르도 데 라 에스프리엘라 콜롬비아 대통령이 통화 (State Department 발표)",
+        "루비오 국무장관은 2026년 중 바란킬라 공식 방문을 사전에 실시한 것으로 기록됨"
+      ],
+      "keywords": [
+        "미국-콜롬비아 외교",
+        "루비오 국무장관",
+        "양자 협력",
+        "라틴아메리카 관계"
+      ],
+      "linked_axes": [],
+      "watchlist": [
+        "콜롬비아와의 협력 의제 구체 사항 (공식 발표 미포함)",
+        "지역 안보·경제 관련 신규 양해각서 여부"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-colombian-president-de-la-espriella-3/",
+      "vault_pointer": "state.gov/2026-12-10/rubio-colombia-call"
+    },
+    {
+      "id": "20261211_geopolitics_05",
+      "date": "2026-12-10",
+      "axis": "geopolitics",
+      "headline": "미국 국무부, G20 정상회담 개최로 경제 번영과 글로벌 안보 도전 대응 주도",
+      "facts": [
+        "마르코 루비오 미 국무장관, 2026년 12월 11-16일 마이애미에서 G20 정상회담 참석 (미 국무부 발표, 2026-12-10)",
+        "트럼프 대통령이 경제 성장과 미국민 번영 추진을 위해 각국 정상 주최 (미 국무부 발표)",
+        "2026년 미국이 G20 의장국 연도 종료 (미 국무부 발표)",
+        "2026년 미국 의장 하에 G20이 경제 번영과 글로벌 안보 도전 대응이라는 핵심 임무로 복귀 (미 국무부 발표)"
+      ],
+      "keywords": [
+        "G20 정상회담",
+        "미국 의장국",
+        "경제 번영",
+        "글로벌 안보",
+        "다자협력"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "market_signals"
+      ],
+      "watchlist": [
+        "G20 정상회담 결과문 및 공동 성명의 보호주의 완화 또는 강화 신호",
+        "글로벌 안보 도전(지역 분쟁, 무역 긴장) 논의 결과의 경제정책 파급 가능성",
+        "미국 의장국 종료 후 차기 의장국(브라질 추정)의 정책 방향 전환 가능성"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubio-to-attend-the-g20-leaders-summit-in-miami/"
+    },
+    {
+      "id": "20261211_geopolitics_04",
+      "date": "2026-12-10",
+      "axis": "geopolitics",
+      "headline": "미 국무부, AQAP 지도자 2명을 글로벌 테러 지정자로 공식 지정",
+      "facts": [
+        "2026년 12월 10일, 미 국무부가 AQAP(아라비아반도 알카에다) 지도자 Sa'ad bin Atef al-Awlaki와 Ibrahim Ahmed Mahmoud al-Qosi(Khubayb al-Sudani)를 Specially Designated Global Terrorists로 지정",
+        "Al-Awlaki는 2024년에 AQAP 에미르로 임명됨",
+        "AQAP는 2015년 프랑스 Charlie Hebdo 공격 책임",
+        "AQAP의 선동으로 2019년 Naval Air Station Pensacola에서 총기 난사 사건 발생 (미 해군 군인 3명 사망, 8명 부상)",
+        "Al-Qosi는 AQAP Shura 위원회 소속이며 외부 작전 계획 및 감독 관여"
+      ],
+      "keywords": [
+        "테러 지정",
+        "AQAP",
+        "미국 국방안보",
+        "중동 테러조직",
+        "Executive Order 13224"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "market_signals"
+      ],
+      "watchlist": [
+        "AQAP의 미국-동맹국 대상 공격 위협 고조",
+        "테러 자금 추적 및 차단의 국제 협력 필요성"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/terrorist-designation-of-aqap-leaders/"
+    },
+    {
+      "id": "20261211_geopolitics_03",
+      "date": "2026-12-10",
+      "axis": "geopolitics",
+      "headline": "미국, 동남아 온라인 사기 조직 대응 접촉군 4차 회의 개최...2025년 미국인 피해액 182억 달러",
+      "facts": [
+        "2026년 12월 10일 미 국무부, 동남아 온라인 사기 대응 접촉군 4차 회의 개최 (워싱턴 DC)",
+        "2025년 동남아 기반 사기 집단이 미국인으로부터 약 182억 달러 도탈 (State Dept. 발표)",
+        "2026년 접촉군 구성: 미국, 호주, 캐나다, 인도네시아, 일본, 말레이시아, 뉴질랜드, 필리핀, 한국, 싱가포르, 태국, 영국, 베트남 (13개국)",
+        "2026년 11월 18일 13개 접촉군 정부, 온라인 사기 대응 원칙 성명서 발표",
+        "트럼프 행정부 2026년 3월 6일 행정명령 14390 발표 (사이버범죄·사기·약탈적 행위 대응)",
+        "사기 네트워크 주로 중국 조직범죄 집단 운영, 인신매매 피해자 강제 동원"
+      ],
+      "watchlist": [
+        "동남아 국가들의 사이버 범죄 용의자 인도 거부 가능성",
+        "미국의 대동남아 외교압박 강도 및 경제제재 확대 여부",
+        "중국 조직범죄 집단과 북한·이란 등 대적국 간 사이버 활동 연계 가능성"
+      ],
+      "keywords": [
+        "온라인사기",
+        "동남아",
+        "조직범죄",
+        "국제협력",
+        "지정학적리스크",
+        "사이버범죄"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "polarization"
+      ],
+      "vault_pointer": "state.gov/releases/2026-12-10-contact-group-scams",
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-convenes-fourth-meeting-of-the-contact-group-on-countering-criminal-online-scams/"
+    },
+    {
+      "id": "20261211_geopolitics_02",
+      "date": "2026-12-10",
+      "axis": "geopolitics",
+      "headline": "Rubio 국무장관, 미국적 가치와 문화 정체성 강조—좌파 극단주의 및 국경·경찰 폐지 운동 비판",
+      "facts": [
+        "2026년 12월 10일 Secretary of State Marco Rubio가 DAR Constitution Hall(워싱턴 D.C.)에서 Fox Nation Patriot Awards 연설 발표",
+        "Rubio는 연설에서 Norman Rockwell의 1943년 작 '자유의 표현(Freedom of Speech)'을 인용하며 미국적 자유의 개념을 설명",
+        "Rubio는 좌파 극단주의(left-wing extremism)를 '국경, 경찰 부서, 감옥의 폐지 및 미국의 전통과 상징의 확대된 축소'를 옹호한다고 비판",
+        "Rubio는 현임 대통령 Trump의 국무장관으로서 '지난 2년간 세계 여행'을 언급",
+        "2026년 FIFA World Cup이 미국에서 개최되었음을 언급 (여름 시즌)"
+      ],
+      "keywords": [
+        "미국 정체성",
+        "문화 보수주의",
+        "좌파 극단주의 비판",
+        "국경 정책",
+        "기술 혁명"
+      ],
+      "linked_axes": [
+        "polarization"
+      ],
+      "watchlist": [
+        "미국 내 문화 전쟁(cultural war) 심화 추이 모니터링",
+        "국경·경찰 개혁 정책 vs 보수 진영 간 갈등 지속 가능성",
+        "AI·기술 혁명에 대한 행정부의 규제 방향 불확실성"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-at-the-fox-nation-patriot-awards/",
+      "vault_pointer": "state-dept-press/2026/12/rubio-fox-nation-patriot-awards.txt"
+    },
     {
       "id": "20261210_market_signals_01",
       "date": "2026-12-10",
