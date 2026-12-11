@@ -1,0 +1,139 @@
+[
+  {
+    "id": "20261211_polarization_01",
+    "date": "2026-12-10",
+    "axis": "polarization",
+    "headline": "CBO, 재정적자 감축을 위한 정책 옵션집 공개 (세입 증대 또는 지출 삭감)",
+    "facts": [
+      "CBO(미 의회예산국)가 2026년 12월 10일 연방 예산적자 감축을 위한 정책 옵션들을 발표 (CBO 공식 발간물)",
+      "제시된 옵션들은 세입 증대 또는 지출 삭감을 통한 적자 감축 방안 포함"
+    ],
+    "keywords": [
+      "재정적자",
+      "세입정책",
+      "지출삭감",
+      "예산옵션",
+      "미국 재정"
+    ],
+    "linked_axes": [
+      "fed_policy",
+      "rates_fx"
+    ],
+    "watchlist": [
+      "양극화 심화에 따른 세입/지출 정책의 정치적 분열 가능성",
+      "계층별 조세 및 복지 정책 선택에 따른 소득 불평등 영향"
+    ],
+    "vault_pointer": "cbo/2026/publication_62923",
+    "source_url": "https://www.cbo.gov/publication/62923"
+  },
+  {
+    "id": "20261211_polarization_02",
+    "date": "2026-12-10",
+    "axis": "polarization",
+    "headline": "CBO, 2027~2036년 적자 감축을 위한 64개 정책옵션 제시",
+    "facts": [
+      "미국 의회예산국(CBO)이 2026년 12월 10일 발표한 보고서는 2027~2036년 연방 예산 적자 감축을 위한 64개의 지출 또는 세입 정책옵션을 포함 (출처: CBO)",
+      "본 보고서는 CBO가 정기적으로 발간하는 정책옵션 집합 형태의 간행물"
+    ],
+    "keywords": [
+      "재정적자",
+      "정책옵션",
+      "예산편성",
+      "세입정책",
+      "지출삭감"
+    ],
+    "linked_axes": [
+      "fed_policy",
+      "rates_fx"
+    ],
+    "watchlist": [
+      "정책옵션 간 양극단 선택으로 인한 거시경제 양극화 심화 가능성",
+      "세입 대 지출 조정 비율에 따른 소득분배 불평등 영향",
+      "2027년 이후 경기순환 변화에 따른 적자감축 정책의 실제 효과성"
+    ],
+    "source_url": "https://www.cbo.gov/publication/62259",
+    "vault_pointer": null
+  },
+  {
+    "id": "20261211_polarization_03",
+    "date": "2026-12-10",
+    "axis": "polarization",
+    "headline": "H.R. 1266 마약류(자일라진) 대응법, 하원 통과 (2026.9.15)",
+    "facts": [
+      "H.R. 1266(Combating Illicit Xylazine Act)이 2026년 9월 15일 미국 하원을 통과함 (CBO 공식 발간, 2026.12.10 발표)"
+    ],
+    "keywords": [
+      "자일라진",
+      "합성약물",
+      "공중보건",
+      "규제정책",
+      "오피오이드위기",
+      "의약감시"
+    ],
+    "linked_axes": [
+      "fed_policy"
+    ],
+    "watchlist": [
+      "법안 상원 통과 여부 및 일정",
+      "자일라진 규제 강화가 소외계층 의료접근성에 미치는 불균등 영향",
+      "도시/지역 간 약물중독 대응 역량 격차 심화 가능성"
+    ],
+    "vault_pointer": "cbo/2026/h1266-xylazine-act",
+    "source_url": "https://www.cbo.gov/publication/62947"
+  },
+  {
+    "id": "20261211_polarization_04",
+    "date": "2026-12-10",
+    "axis": "polarization",
+    "headline": "Senate Judiciary Committee reports S. 545 Combating Illicit Xylazine Act on drug policy enforcement",
+    "facts": [
+      "S. 545 (Combating Illicit Xylazine Act) reported by Senate Committee on the Judiciary on April 15, 2026",
+      "CBO publication issued December 10, 2026"
+    ],
+    "keywords": [
+      "마약정책",
+      "릴라진",
+      "의약품규제",
+      "의회예산",
+      "약물단속",
+      "공중보건"
+    ],
+    "linked_axes": [
+      "fed_policy"
+    ],
+    "watchlist": [
+      "재정 영향 평가 및 국고 지출 규모",
+      "약물 중독 위기에 대한 지역별 양극화 대응"
+    ],
+    "source_url": "https://www.cbo.gov/publication/62946",
+    "vault_pointer": null
+  },
+  {
+    "id": "20261211_polarization_05",
+    "date": "2026-12-10",
+    "axis": "polarization",
+    "headline": "2027년도 연속 예산안(H.R. 1520) 하원 통과 — 입법부·군사건설·재향군인부 포함",
+    "facts": [
+      "H.R. 1520(Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027)이 2026년 12월 9일 하원 통과",
+      "CBO 공식 발간 일자: 2026년 12월 10일"
+    ],
+    "keywords": [
+      "연속예산안",
+      "재정양극화",
+      "군사건설예산",
+      "재향군인",
+      "의회예산"
+    ],
+    "linked_axes": [
+      "fed_policy",
+      "us_investment"
+    ],
+    "watchlist": [
+      "재향군인 복지 예산 배분 형평성 논쟁 가능성",
+      "군사건설 투자의 지역별 불균형 심화 추적 필요",
+      "연속예산안 반복에 따른 예산 경직화 위험"
+    ],
+    "vault_pointer": "cbo/2026-12/H.R.1520_further_continuing_appropriations_2027",
+    "source_url": "https://www.cbo.gov/publication/63017"
+  }
+]

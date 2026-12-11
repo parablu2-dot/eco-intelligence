@@ -1,0 +1,47 @@
+[
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "Director's Statement on CBO's Latest Volume of Budget Options",
+    "summary_raw": "CBO's Director describes the budget options that the agency released today. They describe a variety of policies that would reduce federal budget deficits by increasing revenues or decreasing spending.",
+    "published": "Thu, 10 Dec 2026 14:00:00 -0500",
+    "url": "https://www.cbo.gov/publication/62923"
+  },
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "Options for Reducing the Deficit: 2027 to 2036",
+    "summary_raw": "CBO periodically issues a compendium of policy options and their estimated effects on the federal budget. This report presents 64 options for altering spending or revenues to reduce federal budget deficits.",
+    "published": "Thu, 10 Dec 2026 14:00:00 -0500",
+    "url": "https://www.cbo.gov/publication/62259"
+  },
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "H.R. 1266, Combating Illicit Xylazine Act",
+    "summary_raw": "As passed by the House of Representatives on September 15, 2026",
+    "published": "Thu, 10 Dec 2026 12:57:00 -0500",
+    "url": "https://www.cbo.gov/publication/62947"
+  },
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "S. 545, Combating Illicit Xylazine Act",
+    "summary_raw": "As reported by the Senate Committee on the Judiciary on April 15, 2026",
+    "published": "Thu, 10 Dec 2026 12:54:00 -0500",
+    "url": "https://www.cbo.gov/publication/62946"
+  },
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "H.R. 1520, the Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+    "summary_raw": "As Passed by the House of Representatives on December 9, 2026",
+    "published": "Thu, 10 Dec 2026 11:10:00 -0500",
+    "url": "https://www.cbo.gov/publication/63017"
+  }
+]
