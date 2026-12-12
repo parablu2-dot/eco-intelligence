@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T11:46:55.780Z",
+  "generated_at": "2026-12-12T10:54:06.368Z",
   "counts": {
-    "geopolitics": 451,
+    "geopolitics": 453,
     "polarization": 352,
     "fed_policy": 87,
     "productivity_ai": 61,
@@ -11,6 +11,61 @@
     "market_signals": 318
   },
   "notes": [
+    {
+      "id": "20261212_geopolitics_01",
+      "date": "2026-12-12",
+      "axis": "geopolitics",
+      "headline": "미국, 케냐 건국일 축하 성명 발표 및 양국 협력 강화 의지 표현",
+      "facts": [
+        "2026년 12월 12일 마르코 루비오 국무장관이 케냐 건국일(Jamhuri Day) 축하 공식 성명 발표",
+        "미국은 케냐와의 경제 협력 확대와 양국민 번영 추구 의향 표명"
+      ],
+      "keywords": [
+        "케냐",
+        "미국-케냐 관계",
+        "경제 협력",
+        "양자 관계"
+      ],
+      "linked_axes": [
+        "us_investment"
+      ],
+      "watchlist": [
+        "동아프리카 지역 미국의 전략적 영향력 확대 의도",
+        "인도-태평양 전략 맥락에서 케냐의 역할 강화 가능성"
+      ],
+      "vault_pointer": "state.gov/releases/2026/12/kenya-national-day-2",
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/kenya-national-day-2/"
+    },
+    {
+      "id": "20261212_geopolitics_02",
+      "date": "2026-12-11",
+      "axis": "geopolitics",
+      "headline": "미국, 린지 그레이엄 자연안보·대테러 재단 공식 설립 — 국무부·내무부·산림청 주도",
+      "facts": [
+        "2026년 12월 11일 미 국무부가 '린지 O. 그레이엄 미국 자연안보·대테러 재단(USFNSC)' 공식 설립 발표 (출처: State Dept Press Release)",
+        "초대 본부 이사진: 국무장관(Marco Rubio), 내무장관, 미국산림청장 (만장일치 결의로 정관·이해충돌방지정책 승인)",
+        "국무장관이 전쟁장관을 추가 비상임 이사로 지정 (2026년 12월)",
+        "Samuel Robson Walton, L. Daniel Hammond, Joseph C. Semsar, Dr. Ari Novy 4인을 이사회 임명, 2027년 1월 1일부터 4년 임기 시작"
+      ],
+      "watchlist": [
+        "재단의 실제 자금 규모 및 예산 출처 미공개 — 향후 추적 필요",
+        "민간 인사(Walton 등) 임명의 정치적 의도 및 이해관계 연관성 모니터링",
+        "자연보안·테러 대응이라는 명목의 외교정책 도구화 가능성"
+      ],
+      "keywords": [
+        "미국 외교정책",
+        "자연안보·대테러",
+        "정부기구 신설",
+        "행정부 조직",
+        "자연자산 보존"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "fed_policy"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubio-and-secretary-burgum-launch-the-united-states-foundation-for-natural-security-and-counterterrorism/",
+      "vault_pointer": null
+    },
     {
       "id": "20261211_market_signals_03",
       "date": "2026-12-11",
