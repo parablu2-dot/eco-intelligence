@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T10:54:06.368Z",
+  "generated_at": "2026-12-12T11:25:00.681Z",
   "counts": {
     "geopolitics": 453,
     "polarization": 352,
-    "fed_policy": 87,
+    "fed_policy": 88,
     "productivity_ai": 61,
     "us_investment": 81,
     "rates_fx": 56,
@@ -65,6 +65,29 @@
       ],
       "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubio-and-secretary-burgum-launch-the-united-states-foundation-for-natural-security-and-counterterrorism/",
       "vault_pointer": null
+    },
+    {
+      "id": "20261212_fed_policy_01",
+      "date": "2026-12-11",
+      "axis": "fed_policy",
+      "headline": "연방준비제도, 3개 은행의 전직 임직원에 대한 집행 조치 발동",
+      "facts": [
+        "2026년 12월 11일 연방준비제도이사회가 BancFirst, Bank of Hawaii, Frost Bank의 전직 임직원에 대한 집행 조치를 발동함 (출처: Federal Reserve Press Release, 2026-12-11)"
+      ],
+      "watchlist": [
+        "은행 임직원 개인에 대한 집행 조치의 구체적 위반 사항 및 처벌 수위",
+        "해당 은행들의 규제 준수 체계 개선 여부",
+        "유사 위반 사례의 업계 내 확산 가능성"
+      ],
+      "keywords": [
+        "연방준비제도",
+        "집행조치",
+        "규제준수",
+        "은행감시",
+        "개인책임"
+      ],
+      "linked_axes": [],
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
     },
     {
       "id": "20261211_market_signals_03",
