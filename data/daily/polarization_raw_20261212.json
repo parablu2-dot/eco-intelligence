@@ -1,0 +1,20 @@
+[
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+    "summary_raw": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues.",
+    "published": "Fri, 11 Dec 2026 13:16:00 -0500",
+    "url": "https://www.cbo.gov/publication/62901"
+  },
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "Answers to Questions for the Record Following a Hearing to Receive an Update on Golden Dome",
+    "summary_raw": "The Senate Armed Services' Subcommittee on Strategic Forces convened a hearing at which David E. Mosher, CBO's Director of National Security Analysis, testified. This document provides CBO's answers to questions submitted for the record.",
+    "published": "Fri, 11 Dec 2026 11:24:00 -0500",
+    "url": "https://www.cbo.gov/publication/62891"
+  }
+]

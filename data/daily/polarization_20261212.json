@@ -1,0 +1,55 @@
+[
+  {
+    "id": "20261212_polarization_01",
+    "date": "2026-12-11",
+    "axis": "polarization",
+    "headline": "CBO, 12월 14주 하원 긴급절차 법안의 직접지출·세수 영향 평가",
+    "facts": [
+      "미 하원 다수당 지도부가 긴급절차(suspension of the rules)로 처리할 법안 목록 발표 (2026년 12월 14주)",
+      "의회예산국(CBO)이 해당 법안들의 직접지출(direct spending) 및 세수(revenues) 영향 추정 (공식 발간 2026년 12월 11일)"
+    ],
+    "keywords": [
+      "예산영향평가",
+      "긴급절차입법",
+      "재정양극화",
+      "지출정책",
+      "의회예산국"
+    ],
+    "linked_axes": [
+      "fed_policy",
+      "us_investment"
+    ],
+    "watchlist": [
+      "긴급절차 법안의 누적 재정 적자 영향 미상 (CBO 발간물에서 구체 수치 미제시)",
+      "소수당 의석권 약화 시 하원 예산 양극화 심화 가능성"
+    ],
+    "vault_pointer": "cbo/publications/62901",
+    "source_url": "https://www.cbo.gov/publication/62901"
+  },
+  {
+    "id": "20261212_polarization_02",
+    "date": "2026-12-11",
+    "axis": "polarization",
+    "headline": "CBO 국방분석국장, 전략군 소위 질의에 Golden Dome 프로그램 관련 서면 답변 제출",
+    "facts": [
+      "2026년 12월 11일 미 상원군사위 전략군 소위가 Golden Dome 프로그램 관련 청문회 개최 (CBO 발간물 기준)",
+      "David E. Mosher CBO 국방분석국(Director of National Security Analysis) 국장이 증언자로 참석",
+      "청문회 후속 질의에 대한 서면 답변 문서 발행"
+    ],
+    "keywords": [
+      "국방예산",
+      "전략무기체계",
+      "의회예산국"
+    ],
+    "linked_axes": [
+      "fed_policy",
+      "us_investment"
+    ],
+    "vault_pointer": "cbo/publications/62891",
+    "source_url": "https://www.cbo.gov/publication/62891",
+    "watchlist": [
+      "Golden Dome 프로그램의 구체적 예산 규모 및 연도별 배분 구조 미상",
+      "장기 국방투자 계획에서 신흥국(특히 중국) 군사력 증강과의 상대적 경쟁력 평가 여부"
+    ]
+  }
+]
