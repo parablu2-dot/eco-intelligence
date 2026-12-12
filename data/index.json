@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T11:32:19.871Z",
+  "generated_at": "2026-12-12T11:41:23.370Z",
   "counts": {
     "geopolitics": 453,
     "polarization": 354,
     "fed_policy": 88,
     "productivity_ai": 61,
-    "us_investment": 81,
+    "us_investment": 85,
     "rates_fx": 56,
     "commodities_energy": 69,
     "market_signals": 318
@@ -35,6 +35,102 @@
       ],
       "vault_pointer": "state.gov/releases/2026/12/kenya-national-day-2",
       "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/kenya-national-day-2/"
+    },
+    {
+      "id": "20261212_us_investment_04",
+      "date": "2026-12-11",
+      "axis": "us_investment",
+      "headline": "SEC 소규모기업 자본조성 사무국, 2026년 자본조달 역학 현황 보고서 발표",
+      "facts": [
+        "미국증권거래위원회(SEC) 소규모기업자본조성 옹호관(Office of the Advocate for Small Business Capital Formation)이 2026년 12월 11일 의회에 자본조달 현황 보고서 제출",
+        "본 보고서는 자본조달 역학(capital-raising dynamics)에 대한 데이터 기반 종합 자료로 구성"
+      ],
+      "keywords": [
+        "소규모기업 자본조성",
+        "자본조달 역학",
+        "SEC 정책보고",
+        "의회 제출",
+        "투자조성"
+      ],
+      "linked_axes": [
+        "fed_policy",
+        "market_signals"
+      ],
+      "watchlist": [
+        "소규모기업 자금조달 환경 변화 추이 모니터링",
+        "자본시장 접근성 개선 정책 반영도"
+      ],
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics"
+    },
+    {
+      "id": "20261212_us_investment_03",
+      "date": "2026-12-11",
+      "axis": "us_investment",
+      "headline": "SEC, PCAOB 이사회 멤버 Steven D. Laughton 2기 임명",
+      "facts": [
+        "Steven D. Laughton이 PCAOB(공개기업회계감시위원회) 이사회 멤버로 2기 임명됨 (2026년 12월 11일 발표)",
+        "Laughton은 2026년 2월 10일에 PCAOB 이사회에 입성함"
+      ],
+      "watchlist": [
+        "PCAOB 독립성과 감시 강화의 실질적 효과",
+        "회계감시 체계 개선이 미국 자본시장 신뢰도에 미치는 영향"
+      ],
+      "keywords": [
+        "PCAOB",
+        "회계감시",
+        "기업지배구조",
+        "증권규제",
+        "감시위원회",
+        "미국 자본시장"
+      ],
+      "linked_axes": [
+        "fed_policy",
+        "market_signals"
+      ],
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
+      "vault_pointer": null
+    },
+    {
+      "id": "20261212_us_investment_02",
+      "date": "2026-12-11",
+      "axis": "us_investment",
+      "headline": "SEC, 투자자 자문위원회 위원 모집 공고",
+      "facts": [
+        "미국증권거래위원회(SEC)가 투자자 자문위원회(Investor Advisory Committee) 위원 후보 모집 공고 발표 (2026년 12월 11일)",
+        "해당 위원회는 1934년 증권거래법 제39조에 따라 설립됨"
+      ],
+      "keywords": [
+        "투자자 자문위원회",
+        "SEC 위원 모집",
+        "증권규제",
+        "투자자 보호"
+      ],
+      "linked_axes": [],
+      "vault_pointer": "sec/press-releases/2026-130",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee"
+    },
+    {
+      "id": "20261212_us_investment_01",
+      "date": "2026-12-11",
+      "axis": "us_investment",
+      "headline": "SEC, 증권 차입 및 공매도 포지션 보고 규제 완화 개정안 제시",
+      "facts": [
+        "SEC가 2026년 12월 11일 Exchange Act Rule 10c-1a 개정안 제안 (공식 보도자료 2026-131)",
+        "개정의 목표: 등록 국가증권협회(RNSA)에 보고하는 커버 증권 차입 정보 보고 부담 감소"
+      ],
+      "keywords": [
+        "증권 차입 보고",
+        "공매도 포지션",
+        "규제 완화",
+        "Exchange Act Rule 10c-1a",
+        "보고 간소화"
+      ],
+      "linked_axes": [
+        "fed_policy",
+        "market_signals"
+      ],
+      "vault_pointer": "sec/press-releases/2026-131",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions"
     },
     {
       "id": "20261212_polarization_02",

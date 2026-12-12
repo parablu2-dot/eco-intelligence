@@ -1,0 +1,38 @@
+[
+  {
+    "axis": "us_investment",
+    "source_name": "SEC - Press Releases",
+    "source_tier": "primary",
+    "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+    "summary_raw": "The Securities and Exchange Commission today proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting information about covered securities loans to a registered national securities association (RNSA).…",
+    "published": "Fri, 11 Dec 2026 14:00:00 -0500",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions"
+  },
+  {
+    "axis": "us_investment",
+    "source_name": "SEC - Press Releases",
+    "source_tier": "primary",
+    "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+    "summary_raw": "The Securities and Exchange Commission is seeking candidates for appointment as members of the SEC’s Investor Advisory Committee, established pursuant to Section 39 of the Securities Exchange Act of 1934, to help protect investors and improve…",
+    "published": "Fri, 11 Dec 2026 12:39:07 -0500",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee"
+  },
+  {
+    "axis": "us_investment",
+    "source_name": "SEC - Press Releases",
+    "source_tier": "primary",
+    "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
+    "summary_raw": "The Securities and Exchange Commission today announced the appointment of Steven D. Laughton to a second term as a Board Member of the Public Company Accounting Oversight Board (PCAOB). Mr. Laughton joined the Board on Feb. 10, 2026, filling the…",
+    "published": "Fri, 11 Dec 2026 11:18:00 -0500",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob"
+  },
+  {
+    "axis": "us_investment",
+    "source_name": "SEC - Press Releases",
+    "source_tier": "primary",
+    "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
+    "summary_raw": "The Securities and Exchange Commission’s Office of the Advocate for Small Business Capital Formation today published and delivered to Congress its 2026 staff report that serves as a comprehensive and data-rich resource on capital-raising…",
+    "published": "Fri, 11 Dec 2026 10:20:46 -0500",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics"
+  }
+]
