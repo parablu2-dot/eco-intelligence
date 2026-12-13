@@ -1,15 +1,15 @@
 {
   "axis": "geopolitics",
-  "last_run_at": "2026-12-12T10:53:54.486Z",
+  "last_run_at": "2026-12-13T08:59:53.131Z",
   "sources": [
     {
       "name": "U.S. Department of State - Press Releases",
       "ok": true,
       "items": 10,
-      "fresh": 2,
+      "fresh": 0,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-12T10:53:54.486Z",
+      "last_ok_at": "2026-12-13T08:59:53.131Z",
       "last_fresh_at": "2026-12-12T10:53:54.486Z"
     }
   ]
