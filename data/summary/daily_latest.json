@@ -1,9 +1,9 @@
 {
   "type": "daily",
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T09:46:46.286Z",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T10:13:16.515Z",
   "axis_counts": {
-    "geopolitics": 0,
+    "geopolitics": 2,
     "polarization": 0,
     "fed_policy": 0,
     "productivity_ai": 0,
@@ -20,28 +20,28 @@
       "source": "computed",
       "series_id": "RETENTION_RATE",
       "source_url": null,
-      "value": 64.17127105299176,
-      "value_date": "2026-12-11",
-      "basis_date": "2026-12-11",
+      "value": 64.97023237722298,
+      "value_date": "2026-12-14",
+      "basis_date": "2026-12-14",
       "derived_from": [
         "kospi",
         "usdkrw"
       ],
       "input_dates": {
-        "kospi": "2026-12-11",
-        "usdkrw": "2026-12-13"
+        "kospi": "2026-12-14",
+        "usdkrw": "2026-12-14"
       },
       "frequency": "D",
       "indicator_id": "retention_rate",
       "formula": "kospi_div_usdkrw",
       "peak_date": "2026-06-22",
-      "fetched_at": "2026-12-13T09:43:19.084Z",
-      "week_change_pct": -4.074969709523306,
-      "week_change_basis_date": "2026-12-04",
-      "date": "2026-12-11",
+      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "week_change_pct": -2.588802051745278,
+      "week_change_basis_date": "2026-12-07",
+      "date": "2026-12-14",
       "lag_days": 0,
       "lag_calendar": "FX+KRX",
-      "lag_calendar_days": 2
+      "lag_calendar_days": 0
     },
     {
       "axis": "market_signals",
@@ -50,14 +50,14 @@
       "source": "Yahoo Finance",
       "series_id": "KRW=X",
       "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
-      "value": 1323.7,
-      "value_date": "2026-12-13",
-      "fetched_at": "2026-12-13T09:43:19.084Z",
+      "value": 1326.91,
+      "value_date": "2026-12-14",
+      "fetched_at": "2026-12-14T10:03:52.982Z",
       "frequency": "D",
       "indicator_id": "usdkrw",
-      "week_change_pct": 0.5553054391342213,
-      "week_change_basis_date": "2026-12-04",
-      "date": "2026-12-13",
+      "week_change_pct": 0.8359208102831851,
+      "week_change_basis_date": "2026-12-07",
+      "date": "2026-12-14",
       "lag_days": 0,
       "lag_calendar": "FX",
       "lag_calendar_days": 0
@@ -69,17 +69,17 @@
       "source": "Yahoo Finance",
       "series_id": "^KS11",
       "source_url": "https://finance.yahoo.com/quote/%5EKS11",
-      "value": 5064.32,
-      "value_date": "2026-12-11",
-      "fetched_at": "2026-12-13T09:43:19.084Z",
+      "value": 5131.24,
+      "value_date": "2026-12-14",
+      "fetched_at": "2026-12-14T10:03:52.982Z",
       "frequency": "D",
       "indicator_id": "kospi",
-      "week_change_pct": -3.3812481287310154,
-      "week_change_basis_date": "2026-12-04",
-      "date": "2026-12-11",
+      "week_change_pct": -1.7745215765496722,
+      "week_change_basis_date": "2026-12-07",
+      "date": "2026-12-14",
       "lag_days": 0,
       "lag_calendar": "KRX",
-      "lag_calendar_days": 2
+      "lag_calendar_days": 0
     },
     {
       "axis": "market_signals",
@@ -91,7 +91,7 @@
       "source_url": "https://fred.stlouisfed.org/series/DGS30",
       "value": 5.3,
       "value_date": "2026-12-10",
-      "fetched_at": "2026-12-13T09:43:19.084Z",
+      "fetched_at": "2026-12-14T10:03:52.982Z",
       "frequency": "D",
       "indicator_id": "us30y",
       "week_change_pct": -2.214022140221404,
@@ -99,7 +99,7 @@
       "date": "2026-12-10",
       "lag_days": 1,
       "lag_calendar": "US_GOV",
-      "lag_calendar_days": 3
+      "lag_calendar_days": 4
     },
     {
       "axis": "market_signals",
@@ -108,42 +108,42 @@
       "source": "Yahoo Finance",
       "series_id": "JPY=X",
       "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
-      "value": 161.37,
-      "value_date": "2026-12-11",
-      "fetched_at": "2026-12-13T09:43:19.084Z",
+      "value": 161.91,
+      "value_date": "2026-12-14",
+      "fetched_at": "2026-12-14T10:03:52.982Z",
       "frequency": "D",
       "indicator_id": "usdjpy",
-      "week_change_pct": 0.27029698201466557,
-      "week_change_basis_date": "2026-12-04",
-      "date": "2026-12-11",
+      "week_change_pct": 0.7278800963371197,
+      "week_change_basis_date": "2026-12-07",
+      "date": "2026-12-14",
       "lag_days": 0,
       "lag_calendar": "FX",
-      "lag_calendar_days": 2
+      "lag_calendar_days": 0
     }
   ],
   "points": [
     {
-      "title": "AI 밸류체인 내부 디커플링: 메모리 급락 vs 커스텀칩 급등",
-      "body": "같은 주(12/5~11) Kioxia는 -10.2%(마진콜 청산, NAND 현물가 -20% 급락, Micron 투자의견 하향 겹침) 급락한 반면, Broadcom은 +10.6%(AI 매출 245%↑, 2027 AI매출 가이던스 1,250억달러 상향) 급등했다. 이는 'AI 트레이드 전반의 신뢰 균열'이라는 공통 배경 속에서도 메모리(범용 부품)와 커스텀 실리콘(XPU) 간 수요 체력이 극명하게 갈리고 있음을 보여준다. 동일한 AI 섹터 내에서 승자-패자가 뚜렷이 분리되는 국면이 시작된 것으로 해석된다.",
+      "title": "미국, G20 앞두고 중앙아시아 두 정상과 연쇄 회담…자원·에너지 공급망 포석",
+      "body": "루비오 국무장관이 마이애미에서 카자흐스탄 토카예프 대통령과 우즈베키스탄 미르지요예프 대통령을 연이어 만나 핵심광물, 민간 원자력, ICT인프라, 에너지안보 협력을 논의했다. C5+1 플랫폼을 통한 이번 양자회담은 우즈베키스탄의 첫 G20 참석을 앞두고 이뤄져, 미국이 중-러 영향권인 중앙아시아에서 자원·전략산업 공급망 거점을 확보하려는 행보로 해석된다.",
+      "axes": [
+        "geopolitics",
+        "commodities_energy"
+      ]
+    },
+    {
+      "title": "AI 데이터센터 투자 조정 신호가 반도체주 명암을 가르다",
+      "body": "Nscale의 Anthropic향 데이터센터 건설 일시중단 소식이 도화선이 되어 NAND 현물가 급락과 겹치면서 Kioxia 주가가 한 주 만에 -15.7% 폭락, JPMorgan은 목표주가를 51.5% 하향했다. 반면 브로드컴은 AI 수요 기반 매출 97% 증가와 두 배 늘어난 가이던스, 배당 인상에 힘입어 같은 기간 10.6% 급등해 'AI 버블 경계'와 '실적 기반 랠리'가 동시에 나타나는 시장 분화를 보여준다.",
       "axes": [
         "productivity_ai",
         "us_investment"
       ]
     },
     {
-      "title": "메모리 사이클, 펀더멘털보다 투기적 청산이 낙폭 증폭",
-      "body": "Kioxia의 10%대 급락은 자체 실적 쇼크가 아니라 Micron 목표주가 하향(1,300→760달러), NAND 스팟가 1주일 -20.46% 급락, 신용매수 잔고 급증(4,541만→5,236만주)에 따른 레버리지 청산이 복합적으로 작용한 결과다. 2.2조엔 자사주매입은 승인됐으나 실제 매입 개시(12/21)가 하락 구간보다 늦어 매수 지지력이 부재했다. 메모리 섹터는 펀더멘털 둔화 신호(10~12월 영업이익 가이던스 컨센서스 대비 -15%)에 투기적 포지션 되돌림이 더해지며 변동성이 과도하게 증폭되는 구조적 취약성을 드러냈다.",
+      "title": "레버리지 청산이 반도체 투매를 증폭, 금리·마진거래 리스크 노출",
+      "body": "Kioxia의 급락은 실적 가이던스 부진과 NAND 가격 급락이라는 펀더멘털 요인 외에도 미국발 반도체주 투매에 따른 마진 롱 포지션 청산이 겹치며 증폭됐다. 2.2조엔 규모 자사주 매입 발표에도 불구하고 고점 대비 70% 이상 하락한 점은 AI 설비투자 사이클의 변동성이 레버리지를 통해 금융시장 전반으로 전이될 수 있음을 시사한다.",
       "axes": [
-        "productivity_ai",
-        "us_investment"
-      ]
-    },
-    {
-      "title": "Broadcom, 실적·배당·자사주매입 '삼중 확인'으로 AI 확신 베팅 강화",
-      "body": "Broadcom은 4분기 EPS 3.91달러(컨센서스 상회), 매출 354.4억달러(+96.7%)를 기록했고 AI 매출이 245% 증가(223억달러)하며 XPU가 성장의 핵심으로 부상했다. 회사는 200억달러 자사주매입 승인과 분기배당 인상(0.65→0.72달러)에 더해 JPMorgan의 목표주가 600달러 상향까지 겹치며 주가가 주간 10.6% 상승했다. 이는 커스텀 AI 가속기 수요에 대한 시장 확신이 자본배분 정책과 애널리스트 평가 양쪽에서 동시에 강화되고 있음을 시사한다.",
-      "axes": [
-        "productivity_ai",
-        "us_investment"
+        "rates_fx",
+        "productivity_ai"
       ]
     }
   ]
