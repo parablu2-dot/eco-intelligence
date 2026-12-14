@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T09:45:58.152Z",
+  "generated_at": "2026-12-14T09:24:15.598Z",
   "counts": {
-    "geopolitics": 453,
+    "geopolitics": 455,
     "polarization": 354,
     "fed_policy": 88,
     "productivity_ai": 61,
@@ -11,6 +11,56 @@
     "market_signals": 322
   },
   "notes": [
+    {
+      "id": "20261214_geopolitics_02",
+      "date": "2026-12-13",
+      "axis": "geopolitics",
+      "headline": "미국-우즈베키스탄, 원자력·운송·광물 부문 협력 확대 논의",
+      "facts": [
+        "2026년 12월 13일 마르코 루비오 국무장관이 마이애미에서 우즈베키스탄 샤바트 미르지요예프 대통령과 만남 (주재: 세르히오 고르 대사)",
+        "우즈베키스탄이 G20 정상회담에 처음으로 참석 예정",
+        "루비오 국무장관이 2026년 10월 사마르칸드에서 열린 C5+1 장관급 회의에 참석",
+        "양국이 민간 원자력 에너지, 운송, 핵심광물 부문의 상업적 기회 확대 협의"
+      ],
+      "keywords": [
+        "우즈베키스탄",
+        "지정학적 협력",
+        "원자력 에너지",
+        "핵심광물",
+        "미국-중앙아시아 관계"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "commodities_energy"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-meeting-with-uzbekistan-president-mirziyoyev/"
+    },
+    {
+      "id": "20261214_geopolitics_01",
+      "date": "2026-12-13",
+      "axis": "geopolitics",
+      "headline": "미국-카자흐스탄, G20 정상회의 앞두고 양자 협력 강화 논의",
+      "facts": [
+        "2026년 12월 13일 마르코 루비오 미국 국무장관이 카자흐스탄 토카예프 대통령과 마이애미에서 오찬 회담 개최 (출처: U.S. Department of State, 2026-12-13)",
+        "양자회담은 G20 정상회의 개최 직전에 실시 (출처: 미국 국무부 발표)",
+        "논의 주제: 양국 경제협력 심화, 전략산업·ICT인프라·에너지안보 분야 협력 (출처: 미국 국무부 발표)",
+        "안보협력 및 C5+1 외교 플랫폼을 통한 중앙아시아 지역 연결성·안정성·회복력·번영 추진 강조 (출처: 미국 국무부 발표)"
+      ],
+      "keywords": [
+        "미국-카자흐스탄 협력",
+        "에너지안보",
+        "중앙아시아",
+        "C5+1 플랫폼",
+        "지역 연결성",
+        "양자 경제협력"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "commodities_energy"
+      ],
+      "vault_pointer": "state.gov/releases/2026-12-13-rubio-tokayev",
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-meeting-with-kazakhstan-president-tokayev-2/"
+    },
     {
       "id": "20261213_market_signals_02",
       "date": "2026-12-13",
