@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:03:52.982Z",
+  "generated_at": "2026-12-15T16:06:34.860Z",
   "expected_count": 46,
   "indicators": [
     {
@@ -9,14 +9,14 @@
       "source": "FRED",
       "series_id": "USEPUINDXD",
       "source_url": "https://fred.stlouisfed.org/series/USEPUINDXD",
-      "value": 641.91,
-      "value_date": "2026-12-10",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 458.81,
+      "value_date": "2026-12-14",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
-      "date": "2026-12-10",
+      "date": "2026-12-14",
       "lag_days": 1,
       "lag_calendar": "US_GOV",
-      "lag_calendar_days": 4
+      "lag_calendar_days": 2
     },
     {
       "axis": "polarization",
@@ -27,12 +27,12 @@
       "source_url": "https://fred.stlouisfed.org/series/SIPOVGINIUSA",
       "value": 41.8,
       "value_date": "2024-01-01",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "A",
       "date": "2024-01-01",
-      "lag_days": 748,
+      "lag_days": 750,
       "lag_calendar": "US_GOV",
-      "lag_calendar_days": 1078
+      "lag_calendar_days": 1080
     },
     {
       "axis": "fed_policy",
@@ -42,13 +42,13 @@
       "series_id": "DFF",
       "source_url": "https://fred.stlouisfed.org/series/DFF",
       "value": 4.14,
-      "value_date": "2026-12-10",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value_date": "2026-12-11",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
-      "date": "2026-12-10",
-      "lag_days": 1,
+      "date": "2026-12-11",
+      "lag_days": 2,
       "lag_calendar": "US_GOV",
-      "lag_calendar_days": 4
+      "lag_calendar_days": 5
     },
     {
       "axis": "productivity_ai",
@@ -59,12 +59,12 @@
       "source_url": "https://fred.stlouisfed.org/series/OPHNFB",
       "value": 122.317,
       "value_date": "2026-07-01",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "Q",
       "date": "2026-07-01",
-      "lag_days": 112,
+      "lag_days": 114,
       "lag_calendar": "US_GOV",
-      "lag_calendar_days": 166
+      "lag_calendar_days": 168
     },
     {
       "axis": "us_investment",
@@ -75,12 +75,12 @@
       "source_url": "https://fred.stlouisfed.org/series/SP500",
       "value": 7066.17,
       "value_date": "2026-12-11",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
       "date": "2026-12-11",
-      "lag_days": 0,
+      "lag_days": 2,
       "lag_calendar": "NYSE",
-      "lag_calendar_days": 3
+      "lag_calendar_days": 5
     },
     {
       "axis": "rates_fx",
@@ -89,14 +89,14 @@
       "source": "Yahoo Finance",
       "series_id": "KRW=X",
       "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
-      "value": 1326.91,
-      "value_date": "2026-12-14",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 1339.58,
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "FX",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     },
     {
       "axis": "rates_fx",
@@ -106,17 +106,17 @@
       "source": "FRED",
       "series_id": "DGS2",
       "source_url": "https://fred.stlouisfed.org/series/DGS2",
-      "value": 4.78,
-      "value_date": "2026-12-10",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 4.74,
+      "value_date": "2026-12-11",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
       "indicator_id": "us2y",
-      "week_change_pct": -1.646090534979425,
-      "week_change_basis_date": "2026-12-03",
-      "date": "2026-12-10",
-      "lag_days": 1,
+      "week_change_pct": -1.0438413361169065,
+      "week_change_basis_date": "2026-12-04",
+      "date": "2026-12-11",
+      "lag_days": 2,
       "lag_calendar": "US_GOV",
-      "lag_calendar_days": 4
+      "lag_calendar_days": 5
     },
     {
       "axis": "rates_fx",
@@ -126,17 +126,17 @@
       "source": "FRED",
       "series_id": "DFII10",
       "source_url": "https://fred.stlouisfed.org/series/DFII10",
-      "value": 2.8,
-      "value_date": "2026-12-10",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 2.79,
+      "value_date": "2026-12-11",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
       "indicator_id": "us10y_tips_real",
-      "week_change_pct": -5.084745762711876,
-      "week_change_basis_date": "2026-12-03",
-      "date": "2026-12-10",
-      "lag_days": 1,
+      "week_change_pct": -3.7931034482758577,
+      "week_change_basis_date": "2026-12-04",
+      "date": "2026-12-11",
+      "lag_days": 2,
       "lag_calendar": "US_GOV",
-      "lag_calendar_days": 4
+      "lag_calendar_days": 5
     },
     {
       "axis": "rates_fx",
@@ -146,17 +146,17 @@
       "source": "FRED",
       "series_id": "BAMLC0A0CM",
       "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-      "value": 0.97,
-      "value_date": "2026-12-10",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 0.99,
+      "value_date": "2026-12-11",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
       "indicator_id": "us_ig_oas",
-      "week_change_pct": 4.301075268817196,
-      "week_change_basis_date": "2026-12-03",
-      "date": "2026-12-10",
-      "lag_days": 1,
+      "week_change_pct": 5.319148936170218,
+      "week_change_basis_date": "2026-12-04",
+      "date": "2026-12-11",
+      "lag_days": 2,
       "lag_calendar": "US_GOV",
-      "lag_calendar_days": 4
+      "lag_calendar_days": 5
     },
     {
       "axis": "rates_fx",
@@ -166,17 +166,17 @@
       "source": "FRED",
       "series_id": "BAMLH0A0HYM2",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "value": 3.76,
-      "value_date": "2026-12-10",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 3.8,
+      "value_date": "2026-12-11",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
       "indicator_id": "us_hy_oas",
-      "week_change_pct": 8.045977011494248,
-      "week_change_basis_date": "2026-12-03",
-      "date": "2026-12-10",
-      "lag_days": 1,
+      "week_change_pct": 7.042253521126761,
+      "week_change_basis_date": "2026-12-04",
+      "date": "2026-12-11",
+      "lag_days": 2,
       "lag_calendar": "US_GOV",
-      "lag_calendar_days": 4
+      "lag_calendar_days": 5
     },
     {
       "axis": "rates_fx",
@@ -187,13 +187,13 @@
       "series_id": "DFEDTARU",
       "source_url": "https://fred.stlouisfed.org/series/DFEDTARU",
       "value": 4.25,
-      "value_date": "2026-12-13",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
       "indicator_id": "fed_target_upper",
       "week_change_pct": 6.25,
-      "week_change_basis_date": "2026-12-06",
-      "date": "2026-12-13",
+      "week_change_basis_date": "2026-12-08",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "US_GOV",
       "lag_calendar_days": 1
@@ -207,16 +207,16 @@
       "series_id": "722Y001/D/0101000",
       "source_url": "https://ecos.bok.or.kr/",
       "value": 3.25,
-      "value_date": "2026-12-12",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value_date": "2026-12-13",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
       "indicator_id": "kr_base_rate",
       "week_change_pct": 0,
-      "week_change_basis_date": "2026-12-05",
-      "date": "2026-12-12",
-      "lag_days": 0,
+      "week_change_basis_date": "2026-12-06",
+      "date": "2026-12-13",
+      "lag_days": 2,
       "lag_calendar": "KR_BOND",
-      "lag_calendar_days": 2
+      "lag_calendar_days": 3
     },
     {
       "axis": "rates_fx",
@@ -226,17 +226,17 @@
       "source": "ECOS",
       "series_id": "817Y002/D/010200000",
       "source_url": "https://ecos.bok.or.kr/",
-      "value": 3.558,
-      "value_date": "2026-12-14",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 3.531,
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
       "indicator_id": "kr3y",
-      "week_change_pct": -3.9416846652267914,
-      "week_change_basis_date": "2026-12-07",
-      "date": "2026-12-14",
+      "week_change_pct": -4.101032047800103,
+      "week_change_basis_date": "2026-12-08",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "KR_BOND",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     },
     {
       "axis": "rates_fx",
@@ -246,17 +246,17 @@
       "source": "ECOS",
       "series_id": "817Y002/D/010210000",
       "source_url": "https://ecos.bok.or.kr/",
-      "value": 3.623,
-      "value_date": "2026-12-14",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 3.588,
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
       "indicator_id": "kr10y",
-      "week_change_pct": -6.575554409489424,
-      "week_change_basis_date": "2026-12-07",
-      "date": "2026-12-14",
+      "week_change_pct": -6.6354410616705675,
+      "week_change_basis_date": "2026-12-08",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "KR_BOND",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     },
     {
       "axis": "rates_fx",
@@ -266,17 +266,17 @@
       "source": "ECOS",
       "series_id": "817Y002/D/010300000",
       "source_url": "https://ecos.bok.or.kr/",
-      "value": 4.249,
-      "value_date": "2026-12-14",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 4.218,
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
       "indicator_id": "kr_corp_aa3y",
-      "week_change_pct": -2.968714318337518,
-      "week_change_basis_date": "2026-12-07",
-      "date": "2026-12-14",
+      "week_change_pct": -3.145809414466141,
+      "week_change_basis_date": "2026-12-08",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "KR_BOND",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     },
     {
       "axis": "commodities_energy",
@@ -287,12 +287,12 @@
       "source_url": "https://www.eia.gov/dnav/pet/hist/RWTCD.htm",
       "value": 84.21,
       "value_date": "2026-12-08",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
       "date": "2026-12-08",
-      "lag_days": 3,
+      "lag_days": 5,
       "lag_calendar": "US_GOV",
-      "lag_calendar_days": 6
+      "lag_calendar_days": 8
     },
     {
       "axis": "commodities_energy",
@@ -303,12 +303,12 @@
       "source_url": "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm",
       "value": 3.09,
       "value_date": "2026-12-08",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
       "date": "2026-12-08",
-      "lag_days": 3,
+      "lag_days": 5,
       "lag_calendar": "US_GOV",
-      "lag_calendar_days": 6
+      "lag_calendar_days": 8
     },
     {
       "axis": "market_signals",
@@ -317,14 +317,14 @@
       "source": "Yahoo Finance",
       "series_id": "000660.KS",
       "source_url": "https://finance.yahoo.com/quote/000660.KS",
-      "value": 1191000,
-      "value_date": "2026-12-14",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 1155000,
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "KRX",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -333,14 +333,14 @@
       "source": "Yahoo Finance",
       "series_id": "005930.KS",
       "source_url": "https://finance.yahoo.com/quote/005930.KS",
-      "value": 175500,
-      "value_date": "2026-12-14",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 171700,
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "KRX",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -349,14 +349,14 @@
       "source": "Yahoo Finance",
       "series_id": "MU",
       "source_url": "https://finance.yahoo.com/quote/MU",
-      "value": 756.75,
-      "value_date": "2026-12-11",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 770.415,
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "NYSE",
-      "lag_calendar_days": 3
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -365,14 +365,14 @@
       "source": "Yahoo Finance",
       "series_id": "285A.T",
       "source_url": "https://finance.yahoo.com/quote/285A.T",
-      "value": 8820,
-      "value_date": "2026-12-14",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 8702,
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "WEEKDAY",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -381,14 +381,14 @@
       "source": "Yahoo Finance",
       "series_id": "688825.SS",
       "source_url": "https://finance.yahoo.com/quote/688825.SS",
-      "value": 40.3,
-      "value_date": "2026-12-14",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 40.07,
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "WEEKDAY",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -397,14 +397,14 @@
       "source": "Yahoo Finance",
       "series_id": "AVGO",
       "source_url": "https://finance.yahoo.com/quote/AVGO",
-      "value": 350.8,
-      "value_date": "2026-12-11",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 352.71,
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "NYSE",
-      "lag_calendar_days": 3
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -413,14 +413,14 @@
       "source": "Yahoo Finance",
       "series_id": "MRVL",
       "source_url": "https://finance.yahoo.com/quote/MRVL",
-      "value": 148.86,
-      "value_date": "2026-12-11",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 152.605,
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "NYSE",
-      "lag_calendar_days": 3
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -429,14 +429,14 @@
       "source": "Yahoo Finance",
       "series_id": "2454.TW",
       "source_url": "https://finance.yahoo.com/quote/2454.TW",
-      "value": 3450,
-      "value_date": "2026-12-14",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 3355,
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "WEEKDAY",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -445,14 +445,14 @@
       "source": "Yahoo Finance",
       "series_id": "QCOM",
       "source_url": "https://finance.yahoo.com/quote/QCOM",
-      "value": 155.65,
-      "value_date": "2026-12-11",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 148.02,
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "NYSE",
-      "lag_calendar_days": 3
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -461,14 +461,14 @@
       "source": "Yahoo Finance",
       "series_id": "GOOGL",
       "source_url": "https://finance.yahoo.com/quote/GOOGL",
-      "value": 268.85,
-      "value_date": "2026-12-11",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 265.785,
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "NYSE",
-      "lag_calendar_days": 3
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -477,14 +477,14 @@
       "source": "Yahoo Finance",
       "series_id": "MSFT",
       "source_url": "https://finance.yahoo.com/quote/MSFT",
-      "value": 439.91,
-      "value_date": "2026-12-11",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 428.31,
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "NYSE",
-      "lag_calendar_days": 3
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -493,14 +493,14 @@
       "source": "Yahoo Finance",
       "series_id": "AMZN",
       "source_url": "https://finance.yahoo.com/quote/AMZN",
-      "value": 252.39,
-      "value_date": "2026-12-11",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 254.85,
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "NYSE",
-      "lag_calendar_days": 3
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -509,14 +509,14 @@
       "source": "Yahoo Finance",
       "series_id": "META",
       "source_url": "https://finance.yahoo.com/quote/META",
-      "value": 687.34,
-      "value_date": "2026-12-11",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 669.485,
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "NYSE",
-      "lag_calendar_days": 3
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -525,17 +525,17 @@
       "source": "Yahoo Finance",
       "series_id": "^KS11",
       "source_url": "https://finance.yahoo.com/quote/%5EKS11",
-      "value": 5131.24,
-      "value_date": "2026-12-14",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 5010.04,
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
       "indicator_id": "kospi",
-      "week_change_pct": -1.7745215765496722,
-      "week_change_basis_date": "2026-12-07",
-      "date": "2026-12-14",
+      "week_change_pct": -5.974955885792037,
+      "week_change_basis_date": "2026-12-08",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "KRX",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -544,17 +544,17 @@
       "source": "Yahoo Finance",
       "series_id": "EURUSD=X",
       "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX",
-      "value": 1.0765,
-      "value_date": "2026-12-14",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 1.075,
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
       "indicator_id": "eurusd",
-      "week_change_pct": -0.5227865712749143,
-      "week_change_basis_date": "2026-12-07",
-      "date": "2026-12-14",
+      "week_change_pct": -1.1171978536867404,
+      "week_change_basis_date": "2026-12-08",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "FX",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -563,17 +563,17 @@
       "source": "Yahoo Finance",
       "series_id": "JPY=X",
       "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
-      "value": 161.91,
-      "value_date": "2026-12-14",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 161.943,
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
       "indicator_id": "usdjpy",
-      "week_change_pct": 0.7278800963371197,
-      "week_change_basis_date": "2026-12-07",
-      "date": "2026-12-14",
+      "week_change_pct": 1.0047895992183957,
+      "week_change_basis_date": "2026-12-08",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "FX",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -582,17 +582,17 @@
       "source": "Yahoo Finance",
       "series_id": "KRW=X",
       "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
-      "value": 1326.91,
-      "value_date": "2026-12-14",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 1339.52,
+      "value_date": "2026-12-15",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
       "indicator_id": "usdkrw",
-      "week_change_pct": 0.8359208102831851,
-      "week_change_basis_date": "2026-12-07",
-      "date": "2026-12-14",
+      "week_change_pct": 2.120136302283144,
+      "week_change_basis_date": "2026-12-08",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "FX",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -602,17 +602,17 @@
       "source": "FRED",
       "series_id": "DGS10",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "value": 4.93,
-      "value_date": "2026-12-10",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 4.88,
+      "value_date": "2026-12-11",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
       "indicator_id": "us10y",
-      "week_change_pct": -2.9527559055118178,
-      "week_change_basis_date": "2026-12-03",
-      "date": "2026-12-10",
-      "lag_days": 1,
+      "week_change_pct": -2.594810379241515,
+      "week_change_basis_date": "2026-12-04",
+      "date": "2026-12-11",
+      "lag_days": 2,
       "lag_calendar": "US_GOV",
-      "lag_calendar_days": 4
+      "lag_calendar_days": 5
     },
     {
       "axis": "market_signals",
@@ -622,17 +622,17 @@
       "source": "FRED",
       "series_id": "DGS30",
       "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "value": 5.3,
-      "value_date": "2026-12-10",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 5.26,
+      "value_date": "2026-12-11",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
       "indicator_id": "us30y",
-      "week_change_pct": -2.214022140221404,
-      "week_change_basis_date": "2026-12-03",
-      "date": "2026-12-10",
-      "lag_days": 1,
+      "week_change_pct": -2.0484171322160205,
+      "week_change_basis_date": "2026-12-04",
+      "date": "2026-12-11",
+      "lag_days": 2,
       "lag_calendar": "US_GOV",
-      "lag_calendar_days": 4
+      "lag_calendar_days": 5
     },
     {
       "axis": "market_signals",
@@ -643,16 +643,16 @@
       "series_id": "T10Y2Y",
       "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
       "value": 0.14,
-      "value_date": "2026-12-11",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value_date": "2026-12-14",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
       "indicator_id": "t10y2y",
       "week_change_pct": -36.36363636363636,
-      "week_change_basis_date": "2026-12-04",
-      "date": "2026-12-11",
-      "lag_days": 0,
+      "week_change_basis_date": "2026-12-07",
+      "date": "2026-12-14",
+      "lag_days": 1,
       "lag_calendar": "US_GOV",
-      "lag_calendar_days": 3
+      "lag_calendar_days": 2
     },
     {
       "axis": "market_signals",
@@ -662,17 +662,17 @@
       "source": "FRED",
       "series_id": "DFII30",
       "source_url": "https://fred.stlouisfed.org/series/DFII30",
-      "value": 3.18,
-      "value_date": "2026-12-10",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 3.17,
+      "value_date": "2026-12-11",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
       "indicator_id": "us30y_tips_real",
-      "week_change_pct": -3.6363636363636265,
-      "week_change_basis_date": "2026-12-03",
-      "date": "2026-12-10",
-      "lag_days": 1,
+      "week_change_pct": -2.7607361963190145,
+      "week_change_basis_date": "2026-12-04",
+      "date": "2026-12-11",
+      "lag_days": 2,
       "lag_calendar": "US_GOV",
-      "lag_calendar_days": 4
+      "lag_calendar_days": 5
     },
     {
       "axis": "market_signals",
@@ -682,17 +682,17 @@
       "source": "FRED",
       "series_id": "T10YIE",
       "source_url": "https://fred.stlouisfed.org/series/T10YIE",
-      "value": 2.09,
-      "value_date": "2026-12-11",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "value": 2.08,
+      "value_date": "2026-12-14",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "frequency": "D",
       "indicator_id": "us10y_breakeven",
-      "week_change_pct": -0.9478672985782,
-      "week_change_basis_date": "2026-12-04",
-      "date": "2026-12-11",
-      "lag_days": 0,
+      "week_change_pct": -1.8867924528301903,
+      "week_change_basis_date": "2026-12-07",
+      "date": "2026-12-14",
+      "lag_days": 1,
       "lag_calendar": "US_GOV",
-      "lag_calendar_days": 3
+      "lag_calendar_days": 2
     },
     {
       "axis": "rates_fx",
@@ -702,26 +702,26 @@
       "source": "computed",
       "series_id": "KR_US_10Y_SPREAD",
       "source_url": null,
-      "value": -1.2,
-      "value_date": "2026-12-10",
-      "basis_date": "2026-12-10",
+      "value": -1.238,
+      "value_date": "2026-12-11",
+      "basis_date": "2026-12-11",
       "derived_from": [
         "kr10y",
         "us10y"
       ],
       "input_dates": {
-        "kr10y": "2026-12-14",
-        "us10y": "2026-12-10"
+        "kr10y": "2026-12-15",
+        "us10y": "2026-12-11"
       },
       "frequency": "D",
       "indicator_id": "kr_us_10y_spread",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
-      "week_change_pct": -6.761565836298917,
-      "week_change_basis_date": "2026-12-03",
-      "date": "2026-12-10",
-      "lag_days": 1,
+      "fetched_at": "2026-12-15T16:06:34.860Z",
+      "week_change_pct": -14.523589269195192,
+      "week_change_basis_date": "2026-12-04",
+      "date": "2026-12-11",
+      "lag_days": 2,
       "lag_calendar": "KR_BOND+US_GOV",
-      "lag_calendar_days": 4
+      "lag_calendar_days": 5
     },
     {
       "axis": "rates_fx",
@@ -732,25 +732,25 @@
       "series_id": "KR_US_POLICY_SPREAD",
       "source_url": null,
       "value": -1,
-      "value_date": "2026-12-12",
-      "basis_date": "2026-12-12",
+      "value_date": "2026-12-13",
+      "basis_date": "2026-12-13",
       "derived_from": [
         "kr_base_rate",
         "fed_target_upper"
       ],
       "input_dates": {
-        "kr_base_rate": "2026-12-12",
-        "fed_target_upper": "2026-12-13"
+        "kr_base_rate": "2026-12-13",
+        "fed_target_upper": "2026-12-15"
       },
       "frequency": "D",
       "indicator_id": "kr_us_policy_spread",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
       "week_change_pct": -33.33333333333333,
-      "week_change_basis_date": "2026-12-05",
-      "date": "2026-12-12",
-      "lag_days": 0,
+      "week_change_basis_date": "2026-12-06",
+      "date": "2026-12-13",
+      "lag_days": 2,
       "lag_calendar": "KR_BOND+US_GOV",
-      "lag_calendar_days": 2
+      "lag_calendar_days": 3
     },
     {
       "axis": "rates_fx",
@@ -760,26 +760,26 @@
       "source": "computed",
       "series_id": "KR_10Y3Y",
       "source_url": null,
-      "value": 0.065,
-      "value_date": "2026-12-14",
-      "basis_date": "2026-12-14",
+      "value": 0.057,
+      "value_date": "2026-12-15",
+      "basis_date": "2026-12-15",
       "derived_from": [
         "kr10y",
         "kr3y"
       ],
       "input_dates": {
-        "kr10y": "2026-12-14",
-        "kr3y": "2026-12-14"
+        "kr10y": "2026-12-15",
+        "kr3y": "2026-12-15"
       },
       "frequency": "D",
       "indicator_id": "kr_10y3y",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
-      "week_change_pct": -62.643678160919535,
-      "week_change_basis_date": "2026-12-07",
-      "date": "2026-12-14",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
+      "week_change_pct": -64.59627329192547,
+      "week_change_basis_date": "2026-12-08",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "KR_BOND",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     },
     {
       "axis": "rates_fx",
@@ -789,26 +789,26 @@
       "source": "computed",
       "series_id": "KR_CREDIT_AA3Y",
       "source_url": null,
-      "value": 0.691,
-      "value_date": "2026-12-14",
-      "basis_date": "2026-12-14",
+      "value": 0.687,
+      "value_date": "2026-12-15",
+      "basis_date": "2026-12-15",
       "derived_from": [
         "kr_corp_aa3y",
         "kr3y"
       ],
       "input_dates": {
-        "kr_corp_aa3y": "2026-12-14",
-        "kr3y": "2026-12-14"
+        "kr_corp_aa3y": "2026-12-15",
+        "kr3y": "2026-12-15"
       },
       "frequency": "D",
       "indicator_id": "kr_credit_aa3y",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
-      "week_change_pct": 2.370370370370356,
-      "week_change_basis_date": "2026-12-07",
-      "date": "2026-12-14",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
+      "week_change_pct": 2.080237741456168,
+      "week_change_basis_date": "2026-12-08",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "KR_BOND",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     },
     {
       "axis": "rates_fx",
@@ -818,26 +818,26 @@
       "source": "computed",
       "series_id": "US_10Y2Y",
       "source_url": null,
-      "value": 0.15,
-      "value_date": "2026-12-10",
-      "basis_date": "2026-12-10",
+      "value": 0.14,
+      "value_date": "2026-12-11",
+      "basis_date": "2026-12-11",
       "derived_from": [
         "us10y",
         "us2y"
       ],
       "input_dates": {
-        "us10y": "2026-12-10",
-        "us2y": "2026-12-10"
+        "us10y": "2026-12-11",
+        "us2y": "2026-12-11"
       },
       "frequency": "D",
       "indicator_id": "us_10y2y",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
-      "week_change_pct": -31.818181818181824,
-      "week_change_basis_date": "2026-12-03",
-      "date": "2026-12-10",
-      "lag_days": 1,
+      "fetched_at": "2026-12-15T16:06:34.860Z",
+      "week_change_pct": -36.36363636363636,
+      "week_change_basis_date": "2026-12-04",
+      "date": "2026-12-11",
+      "lag_days": 2,
       "lag_calendar": "US_GOV",
-      "lag_calendar_days": 4
+      "lag_calendar_days": 5
     },
     {
       "axis": "rates_fx",
@@ -846,26 +846,26 @@
       "source": "computed",
       "series_id": "JPYKRW",
       "source_url": null,
-      "value": 819.5355,
-      "value_date": "2026-12-14",
-      "basis_date": "2026-12-14",
+      "value": 827.1552,
+      "value_date": "2026-12-15",
+      "basis_date": "2026-12-15",
       "derived_from": [
         "usdkrw",
         "usdjpy"
       ],
       "input_dates": {
-        "usdkrw": "2026-12-14",
-        "usdjpy": "2026-12-14"
+        "usdkrw": "2026-12-15",
+        "usdjpy": "2026-12-15"
       },
       "frequency": "D",
       "indicator_id": "jpykrw",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
-      "week_change_pct": 0.10724875787492681,
-      "week_change_basis_date": "2026-12-07",
-      "date": "2026-12-14",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
+      "week_change_pct": 1.104249725376852,
+      "week_change_basis_date": "2026-12-08",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "FX",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -874,28 +874,28 @@
       "source": "computed",
       "series_id": "RETENTION_RATE",
       "source_url": null,
-      "value": 64.97023237722298,
-      "value_date": "2026-12-14",
-      "basis_date": "2026-12-14",
+      "value": 62.83846244755229,
+      "value_date": "2026-12-15",
+      "basis_date": "2026-12-15",
       "derived_from": [
         "kospi",
         "usdkrw"
       ],
       "input_dates": {
-        "kospi": "2026-12-14",
-        "usdkrw": "2026-12-14"
+        "kospi": "2026-12-15",
+        "usdkrw": "2026-12-15"
       },
       "frequency": "D",
       "indicator_id": "retention_rate",
       "formula": "kospi_div_usdkrw",
       "peak_date": "2026-06-22",
-      "fetched_at": "2026-12-14T10:03:52.982Z",
-      "week_change_pct": -2.588802051745278,
-      "week_change_basis_date": "2026-12-07",
-      "date": "2026-12-14",
+      "fetched_at": "2026-12-15T16:06:34.860Z",
+      "week_change_pct": -7.927028381663254,
+      "week_change_basis_date": "2026-12-08",
+      "date": "2026-12-15",
       "lag_days": 0,
       "lag_calendar": "FX+KRX",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     }
   ],
   "failed": []
