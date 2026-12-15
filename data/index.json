@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T15:47:28.880Z",
+  "generated_at": "2026-12-15T15:54:12.526Z",
   "counts": {
     "geopolitics": 459,
     "polarization": 355,
     "fed_policy": 88,
     "productivity_ai": 61,
-    "us_investment": 85,
+    "us_investment": 86,
     "rates_fx": 56,
     "commodities_energy": 69,
     "market_signals": 324
@@ -36,6 +36,32 @@
       ],
       "vault_pointer": "state.gov/releases/2026-12-15/landau-honduras",
       "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/deputy-secretary-landaus-travel-to-honduras/"
+    },
+    {
+      "id": "20261216_us_investment_01",
+      "date": "2026-12-14",
+      "axis": "us_investment",
+      "headline": "SEC, 2027년 PCAOB 예산 3억4천9백만 달러 승인 (전년 대비 3.4% 증액)",
+      "facts": [
+        "2027 PCAOB 예산: $349.9 million (SEC 공식 발표, 2026-12-14)",
+        "예산 증액: $12.2 million (전년 대비 3.4% 증가, SEC 발표 근거)"
+      ],
+      "keywords": [
+        "PCAOB 예산",
+        "회계감시",
+        "미국 투자규제",
+        "상장기업 감시비용",
+        "SEC 정책"
+      ],
+      "linked_axes": [
+        "fed_policy"
+      ],
+      "watchlist": [
+        "회계감시 강화에 따른 상장기업 컴플라이언스 비용 증가 추이",
+        "PCAOB 감시 범위 확대가 미국 자본시장 경쟁력에 미치는 영향"
+      ],
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+      "vault_pointer": null
     },
     {
       "id": "20261216_polarization_01",
