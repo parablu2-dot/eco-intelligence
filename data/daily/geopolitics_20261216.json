@@ -1,0 +1,105 @@
+[
+  {
+    "id": "20261216_geopolitics_01",
+    "date": "2026-12-15",
+    "axis": "geopolitics",
+    "headline": "미국 국무부 차관, 온두라스 방문으로 경제·안보 협력 강화 신호",
+    "facts": [
+      "2026년 12월 15-16일 Christopher Landau 국무부 차관이 온두라스 테구시갈파 방문 (미 국무부 공식 발표)",
+      "온두라스가 Millennium Challenge Corporation(MCC) 콤팩트 프로그램 개발 대상국 선정됨 (공식 발표)",
+      "차관이 온두라스 대통령 Nasry Asfura 및 하원의장 Tomás Zambrano와 회담 예정 (공식 발표)"
+    ],
+    "watchlist": [
+      "미국-온두라스 간 투자 환경 개선 추진의 구체적 성과 추적 필요",
+      "중미 지역 미국의 경제적 영향력 확대가 중국과의 지정학적 경쟁과 연계된 패턴 모니터링"
+    ],
+    "keywords": [
+      "온두라스",
+      "미국-중미 관계",
+      "경제협력",
+      "지정학적 영향력"
+    ],
+    "linked_axes": [
+      "us_investment"
+    ],
+    "vault_pointer": "state.gov/releases/2026-12-15/landau-honduras",
+    "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/deputy-secretary-landaus-travel-to-honduras/"
+  },
+  {
+    "id": "20261216_geopolitics_02",
+    "date": "2026-12-14",
+    "axis": "geopolitics",
+    "headline": "미국-케냐 전략대화 프레임워크 체결, 광물·지역안보 협력 강화",
+    "facts": [
+      "미 국무부 부장관 Christopher Landau가 2026년 12월 14일 플로리다 도랄에서 열린 G20 정상회담 기간 중 케냐 Musalia Mudavadi 총리 겸 외교·디아스포라 담당 내각서기와 회담",
+      "양국이 2026 U.S.-Kenya Bilateral Strategic Dialogue Framework에 서명",
+      "회담 의제: 미국-케냐 관계 강화, 경제협력 확대(특히 광물 자원), 동아프리카 및 아프리카의 뿔 지역 평화·안보 문제"
+    ],
+    "keywords": [
+      "미-케냐 전략 대화",
+      "중요 광물(critical minerals)",
+      "동아프리카 지역안보",
+      "G20 정상회담"
+    ],
+    "linked_axes": [
+      "us_investment",
+      "commodities_energy"
+    ],
+    "watchlist": [
+      "케냐의 광물 채굴 권리 협상 과정에서 중국과의 경합 가능성",
+      "East Africa 지역 안정화 역할 중 미국 영향력 대 중국 영향력 경쟁",
+      "케냐 경제 협력 프레임워크가 실제 투자로 전환되는 타이밍과 규모"
+    ],
+    "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/deputy-secretary-landaus-meeting-with-kenyan-prime-cabinet-secretary-mudavadi/"
+  },
+  {
+    "id": "20261216_geopolitics_03",
+    "date": "2026-12-14",
+    "axis": "geopolitics",
+    "headline": "미국, 중국 북부 지진 피해자에 조의 표시 및 국민 안전 권고",
+    "facts": [
+      "2026년 12월 14일 미국 국무부 대변인 Thomas Pigott가 중국 북부 지진 관련 공식 성명 발표",
+      "미국 국무부는 피해 가족 및 지역주민에게 심역의 조의 표시",
+      "미국은 피해 지역 주재 미국 국민에게 현지 뉴스 모니터링 및 현지 당국 지시 준수 권고"
+    ],
+    "watchlist": [
+      "중국 북부 지진의 규모, 사망자 수, 경제적 피해 규모 등 추가 정보 모니터링 필요",
+      "지진 이후 미·중 양국 간 인도적 협력 또는 외교적 상호작용 추이"
+    ],
+    "keywords": [
+      "미국-중국 관계",
+      "자연재해 외교",
+      "지진 피해",
+      "국무부 성명",
+      "인도적 조의"
+    ],
+    "linked_axes": [],
+    "vault_pointer": "us-state-dept/2026/12/14-earthquake-condolence-cn",
+    "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expresses-condolences-to-the-victims-of-the-earthquake-in-china/"
+  },
+  {
+    "id": "20261216_geopolitics_04",
+    "date": "2026-12-12",
+    "axis": "geopolitics",
+    "headline": "미국, 에티오피아-에리트레아 알제 협정 26주년 기념하며 국경 획정 이행 촉구",
+    "facts": [
+      "2000년 알제 협정은 1998-2000년 에티오피아-에리트레아 국경전쟁을 종료함 (미 국무부 공식 발표)",
+      "2026년 12월 12일 미국 국무부는 협정 26주년을 기념하며 양국에 완전한 이행 촉구 (공식 성명)",
+      "미국은 에티오피아-에리트레아 경계위원회(Eritrea-Ethiopia Boundary Commission)의 최종 이행을 요청 (공식 성명)"
+    ],
+    "keywords": [
+      "에티오피아-에리트레아",
+      "국경 획정",
+      "알제 협정",
+      "지정학적 분쟁",
+      "미국 중재"
+    ],
+    "watchlist": [
+      "국경 획정 지연에 따른 양국 긴장 재고조 위험",
+      "경계위원회 이행 지연의 구체적 원인 미상"
+    ],
+    "linked_axes": [],
+    "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/26th-anniversary-of-the-algiers-agreement-between-ethiopia-and-eritrea/",
+    "vault_pointer": null
+  }
+]
