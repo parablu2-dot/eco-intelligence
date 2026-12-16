@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:38:21.225Z",
+  "generated_at": "2026-12-16T09:41:31.130Z",
   "counts": {
     "geopolitics": 459,
     "polarization": 355,
@@ -122,6 +122,30 @@
       "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/bahrain-national-day-2/"
     },
     {
+      "id": "20261216_us_investment_01",
+      "date": "2026-12-15",
+      "axis": "us_investment",
+      "headline": "SEC, CFTC, FINRA, NFA 공동 감시 조화 정상회담 개최",
+      "facts": [
+        "2026년 12월 15일 SEC와 CFTC 고위 관계자들이 FINRA, NFA 관계자들과 정상회담 참석 (SEC 보도자료 2026-133)",
+        "금융감시 기관 간 '지속적인 조화 노력(ongoing harmonization efforts)'의 일환으로 진행됨"
+      ],
+      "keywords": [
+        "규제기관 협력",
+        "금융감시 조화",
+        "SEC-CFTC 조정"
+      ],
+      "linked_axes": [
+        "fed_policy"
+      ],
+      "watchlist": [
+        "규제 조화의 구체적 성과물 및 적용 일정 미공개",
+        "FINRA/NFA와의 정보 공유 범위 및 기준 불명확"
+      ],
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+      "vault_pointer": null
+    },
+    {
       "id": "20261216_polarization_01",
       "date": "2026-12-15",
       "axis": "polarization",
@@ -241,32 +265,6 @@
         "market_signals"
       ],
       "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubio-and-argentine-fm-pablo-quirno-at-joint-declaration-on-enhanced-space-cooperation-signing-ceremony/",
-      "vault_pointer": null
-    },
-    {
-      "id": "20261216_us_investment_01",
-      "date": "2026-12-14",
-      "axis": "us_investment",
-      "headline": "SEC, 2027년 PCAOB 예산 3억4천9백만 달러 승인 (전년 대비 3.4% 증액)",
-      "facts": [
-        "2027 PCAOB 예산: $349.9 million (SEC 공식 발표, 2026-12-14)",
-        "예산 증액: $12.2 million (전년 대비 3.4% 증가, SEC 발표 근거)"
-      ],
-      "keywords": [
-        "PCAOB 예산",
-        "회계감시",
-        "미국 투자규제",
-        "상장기업 감시비용",
-        "SEC 정책"
-      ],
-      "linked_axes": [
-        "fed_policy"
-      ],
-      "watchlist": [
-        "회계감시 강화에 따른 상장기업 컴플라이언스 비용 증가 추이",
-        "PCAOB 감시 범위 확대가 미국 자본시장 경쟁력에 미치는 영향"
-      ],
-      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
       "vault_pointer": null
     },
     {
