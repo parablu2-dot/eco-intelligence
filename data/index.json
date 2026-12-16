@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:51:32.743Z",
+  "generated_at": "2026-12-16T09:57:38.738Z",
   "counts": {
     "geopolitics": 459,
     "polarization": 355,
@@ -15,46 +15,54 @@
       "id": "20261216_market_signals_03",
       "date": "2026-12-16",
       "axis": "market_signals",
-      "headline": "MSFT, 12/15 기준 428.31달러로 전주 대비 -10.2%, 애저 연쇄 장애·EU 규제·오픈AI 성장 우려가 겹친 복합 급락",
+      "headline": "Microsoft(MSFT) 주가가 2026년 12월 둘째 주 한 주간 전주 대비 -11.4% 하락, 428달러대에서 422.28달러로 추가 하락",
       "facts": [
-        "Yahoo Finance 기준 MSFT는 2026-12-15 428.31달러로 전주 대비 -10.2% 하락했으며, 직전 거래일인 12/14에는 428.19달러로 마감(전일比 -2.66%, -11.72달러)해 2026년 7월 29일 이후 최저 종가를 기록했다 (source: Yahoo Finance / heygotrade, 247wallst).",
-        "12/13~12/14 사이 애저 스토리지 장애(17:20 UTC~04:30 UTC)에 이어 12/14~12/15 이틀 연속 두 번째 애저 장애(DNS 결함 조사 중)가 발생했고, 여기에 해킹 캠페인까지 겹쳐 주가를 압박했다 — 이는 Fundamental이라기보다 외부 충격(운영 사고) 성격이 강하다 (source: 247wallst, heygotrade).",
-        "12/9에는 유럽연합 집행위원회가 애저를 아마존웹서비스와 함께 디지털시장법(DMA)상 '게이트키퍼'로 지정해 6개월 내 규제 준수를 요구했고, 이 소식으로 시가총액 약 1,350억달러가 하루 만에 증발했다 — 이는 정책/규제 발표에 따른 Fundamental 충격으로 분류된다 (source: Financial News, StockAnalysis.com/MarketWatch).",
-        "12/10~12/11 사이 마이크로소프트는 실제 악용되고 있는 IIS 웹서버 취약점(CVE-2026-105519 포함, 한 주간 두 건째)에 대한 긴급 보안 패치를 발표했으며, 같은 시기 미국 정부가 애저·AWS 등 클라우드 업체가 중국 기업에 첨단 AI 기술 접근을 허용했는지 조사 중이라는 보도도 나와 지정학적 리스크가 추가됐다 — 이는 뉴스/지정학발 외부 충격으로 판단된다 (source: Invezz, thecoinrepublic, Benzinga).",
-        "12/4로 끝난 한 주간 MSFT는 8.7% 하락해 2020년 3월 이후 최악의 주간 낙폭을 기록했으며, 이는 11월 아웃룩/MS365 장애로 인한 클라우드 성장률 1~2%p 훼손 전망(상업 부문 책임자 Judson Althoff 발언)과 오픈AI 연매출 성장 정체(약 500억달러 선에서 정체) 보도가 맞물린 결과로, 이는 실적·사업 펀더멘털에 기반한 하락으로 분류된다 (source: 247wallst, stocktwits, finance.yahoo.com).",
-        "종합하면 이번 10%대 급락은 단일 원인이 아니라 (1) 애저 연쇄 기술장애·사이버보안 취약점·지정학적 수출통제 조사 등 펀더멘털과 무관한 외부 충격과 (2) EU 규제 지정, 오픈AI 성장 둔화, 클라우드 가이던스 하향 등 실적/정책에 기반한 펀더멘털 요인이 동시에 작용한 복합적 사건으로 확인된다."
+        "Yahoo Finance 기준 MSFT는 2026-12-15 422.28달러로 마감, 전주 대비 -11.4% 하락함(source: Yahoo Finance, series_id: MSFT)",
+        "이번 급락은 실적/펀더멘털 악화가 아니라 다수의 외부 충격(클라우드 장애, 규제, 보안 이슈, 지정학적 조사)이 중첩된 결과로, 단일 사건이 아닌 복합 악재 누적에 해당함",
+        "Microsoft는 2026년 12월 13일 일요일 Azure Storage 장애, 12월 14일 월요일 서유럽 Azure DNS 장애를 연이어 겪었고, 월요일 종가는 428.19달러로 11.72달러(2.66%) 하락함",
+        "유럽연합 집행위원회는 12월 8일 Azure를 Amazon Web Services와 함께 EU 디지털시장법(DMA)상 '게이트키퍼'로 지정하여 Microsoft에 6개월의 규제 준수 기한을 부여함, 이는 12월 9일 약 1,350억 달러의 시가총액 증발로 이어짐(source: Wisevoter, financial-news.co.uk)",
+        "Microsoft 경영진은 11월 Outlook 장애가 이번 분기 핵심 클라우드 성장 지표를 훼손할 것이라 밝혔고, OpenAI 매출 정체 보도도 주가에 부담을 줌(Microsoft는 OpenAI 지분 약 27% 보유)",
+        "CNBC는 AI가 암호화 보안에 위협이 된다는 美 NSA 경고와 관련해 Microsoft와 Meta 등 대형 기술주 하락을 연결지음(12월 3일)",
+        "Microsoft는 12월 10일 CVE-2026-105519로 식별된 활성 공격 취약점에 대응해 긴급 보안 패치를 발표함",
+        "12월 10일(수) 발표에 따르면 美 당국이 클라우드 제공업체가 중국 기업에 첨단 AI 기술 접근을 허용했는지 여부를 조사 중이라는 보도가 주가 하락 요인으로 작용함",
+        "이로써 Microsoft 주가는 1986년 상장 이후 15번째, 올해 들어 두 번째로 사상 최고가 대비 20% 이상 하락한 사례를 기록함"
       ],
       "keywords": [
-        "애저 장애",
+        "Microsoft",
+        "Azure 장애",
         "EU 디지털시장법",
-        "오픈AI 성장둔화",
+        "OpenAI",
         "사이버보안 취약점",
-        "클라우드 가이던스",
-        "지정학적 수출통제"
-      ],
-      "source_url": "https://finance.yahoo.com/quote/MSFT"
+        "AI 규제 리스크"
+      ]
     },
     {
       "id": "20261216_market_signals_02",
       "date": "2026-12-16",
       "axis": "market_signals",
-      "headline": "Broadcom(AVGO) 주가, 2026년 12월 9일 실적 발표 이후 1주일 만에 약 13% 급등 (352.71달러, 2026-12-15 기준)",
+      "headline": "Broadcom(AVGO), 2026-12-09~12-15 일주일새 약 11~12% 급등 ($322.66→$349.95)",
       "facts": [
-        "Broadcom은 2026년 12월 9일 장 마감 후 2026회계연도 4분기 실적을 발표했으며, 매출은 전년 대비 97% 증가한 354.4억 달러, 비GAAP 희석 주당순이익은 전년 대비 101% 증가한 3.91달러를 기록해 시장 예상치를 상회했다 (Yahoo Finance, GuruFocus, SEC 8-K 자료).",
-        "AI 반도체 매출은 전년 대비 245% 급증한 223억 달러로 기존 가이던스 217억 달러를 상회했으며, 회사는 2027회계연도 AI 반도체 매출 가이던스를 기존 1150억 달러에서 1250억 달러로 상향했다.",
-        "회사는 발표와 함께 2027년 말까지 최대 200억 달러 규모의 자사주 매입 프로그램을 승인했고, 분기 배당금을 11% 인상해 주당 0.72달러로 책정했다(기준일 12월 21일, 지급일 12월 31일).",
-        "이 실적 발표 결과 AVGO 주가는 2026년 12월 11일 전일 대비 8.7% 급등해 350.80달러로 마감했으며, 이는 직전 종가 322.66달러에서 28.14달러 상승한 수치다.",
-        "12월 12일에는 JPMorgan이 목표주가를 600달러로 상향하고 투자의견을 'overweight'로 올리면서 장중 추가로 약 9% 상승 폭을 보였고, 당일 거래량은 평소의 두 배가 넘는 5710만 주로 집계됐다.",
-        "다만 12월 10일에는 AI 관련 전반적 투매(선행적 밸류에이션 우려 및 데이터센터 자금조달 우려)로 필라델피아 반도체지수가 4.7% 하락했다가, 12월 11일 반도체주 전반이 약 4.2~4.24% 반등하는 섹터 전반의 되돌림(rebound) 흐름도 동반됐다.",
-        "이번 13% 변동은 실적/가이던스 상향이라는 펀더멘털 요인(Q4 어닝 서프라이즈, AI 매출 가이던스 상향, 자사주매입·배당 인상)이 1차 동력이며, 여기에 애널리스트 투자의견 상향(JPMorgan)과 전일 AI 섹터 전반의 투매 이후 반등이라는 시장 심리적·기술적 요인이 추가로 가세해 상승폭을 증폭시킨 것으로 확인된다."
+        "Fundamental 요인: 2026년 12월 9일(현지시각) 발표된 회계연도 2026 4분기 실적에서 매출이 전년 대비 97% 증가한 354억 달러를 기록하며 시장 예상치(349억 달러)를 상회했고, 조정 EPS는 3.91달러로 예상치 3.83달러를 상회함(Investing.com, 2026-12-09).",
+        "AI 반도체 매출이 전년 대비 245% 급증한 223억 달러를 기록했으며, 이는 회사 자체 가이던스였던 217억 달러를 상회함(CNBC, 2026-12-09).",
+        "Broadcom은 2027회계연도 AI 매출 가이던스를 기존 1,150억 달러에서 1,250억 달러로 상향 조정했고, 1분기 매출 전망치로 387억 달러(전년 대비 100% 성장)를 제시함(CNBC/stockanalysis.com, 2026-12-09).",
+        "이에 따라 주가는 2026년 12월 11일 하루 만에 8.7% 급등하며 종가 350.80달러를 기록(전일 322.66달러 대비 +28.14달러), 거래량은 평소의 2배가 넘는 5,713만 주를 기록함(wisevoter.com / news.jkn.co.kr, 2026-12-11~12).",
+        "이사회는 분기 배당을 11% 인상한 주당 0.72달러로 결정했고, 200억 달러 규모의 자사주 매입을 승인함(GuruFocus, 2026-12-11).",
+        "12월 12일에는 JPMorgan이 목표주가를 600달러로 상향하고 투자의견을 'overweight'로 올리면서 장중 9% 추가 상승을 촉발함(finexus.net, 2026-12-12).",
+        "12월 15일에는 Bernstein 애널리스트 Stacy Rasgon이 Broadcom을 최선호 반도체 종목으로 지목하며 OpenAI·Anthropic向 노출 확대를 근거로 들었고, 주가는 1.09% 추가 상승한 351.93달러를 기록함(stocksdownunder.com, 2026-12-15).",
+        "Nomura는 Broadcom이 일주일간 11% 상승해 353달러에 도달했다고 분석하며 커스텀 AI칩(XPU) 출하량이 거의 두 배로 늘어날 것으로 전망함(Yahoo Finance, 2026-12-15 무렵).",
+        "참고로 이번 상승 직전인 12월 4일에는 OpenAI의 AI 칩 수요 관련 우려 보도로 주가가 7.8% 하락했고, 11월 20일에는 Google이 Broadcom TPU 주문을 20% 축소했다는 소식에 12.2% 급락한 바 있어, 이번 반등은 실적 발표를 계기로 한 기존 우려의 되돌림 성격도 있음(GuruFocus, 2026-12-11)."
       ],
       "keywords": [
         "브로드컴",
-        "AI 반도체 실적",
-        "가이던스 상향",
+        "AI반도체",
+        "실적서프라이즈",
+        "커스텀칩",
         "자사주매입",
-        "JPMorgan 투자의견 상향",
-        "반도체 섹터 반등"
+        "애널리스트상향"
+      ],
+      "linked_axes": [
+        "productivity_ai",
+        "us_investment"
       ],
       "source_url": "https://finance.yahoo.com/quote/AVGO"
     },
@@ -62,32 +70,23 @@
       "id": "20261216_market_signals_01",
       "date": "2026-12-16",
       "axis": "market_signals",
-      "headline": "Micron(MU) 주가, 2026년 12월 둘째 주 한 주간 약 15.8% 급등해 770.415 기록 (2026-12-15 기준)",
+      "headline": "Micron(MU) 주가가 최근 1주일 새 11.7% 급등, 743.26달러로 마감(2026-12-15 기준, Yahoo Finance)",
       "facts": [
-        "Yahoo Finance 기준 Micron(MU) 주가는 2026-12-15 770.415로, 전주 대비 15.8% 상승함 (source: finance.yahoo.com/quote/MU).",
-        "이번 급등은 Fundamental 요인(기업 정책 변화 + AI 메모리 수요/실적 기대)에 의한 것으로, 무관한 외부 지정학적 충격은 아님.",
-        "2026-12-09, Micron의 CHIPS Act 자금 수령 조건이었던 2년간의 자사주 매입 제한이 만료되어 35.16억 달러(원문 표기상 $35.16 billion) 규모의 확대된 자사주 매입 프로그램이 가동 가능해졌고, 이 소식에 주가는 당일 11.1~11.13% 급등해 $739.08로 마감함.",
-        "Micron has a $35.16 billion buyback authorization and roughly $73 billion in cash and investments, but it bought back just $650 million of stock in fiscal 2026.",
-        "On December 9, Micron's CHIPS Act subsidy agreement with the US government officially reached its two-year mark, loosening restrictions that had limited large-scale stock buybacks. Regulatory filings show the company's board approved raising the stock repurchase authorization to $35.16 billion as early as October this year, effective from December 9.",
-        "The timing comes at an ideal moment, with Micron generating record free cash flow in 2026. Not only that, the company's supply of high-bandwidth memory chips, used in artificial intelligence systems, is nearly sold out for 2027 as prices are expected to increase beyond 2026 levels.",
-        "2026-12-11, 반도체 업종 전반 반등과 더불어 SK하이닉스 등 메모리 동종업체 주가 동반 상승 속에 Micron은 6.62% 상승해 $756.75로 마감함 (source: BigGo Finance). On December 11, US chip stocks rallied collectively, with the Philadelphia Semiconductor Index closing higher. Micron Technology closed at $756.75, up 6.62% on the day; SK Hynix rose 3.39%, while Seagate Technology and SanDisk also moved higher in tandem.",
-        "2026-12-14, 5개 투자은행이 목표주가를 하향했음에도 불구하고 주가는 2.65% 상승했으며, Bank of America의 하향 조정된 목표주가($950)조차 현재가 대비 약 23% 추가 상승 여력을 시사함. Five investment banks lowered price targets on Micron today. The most pessimistic still thinks Micron stock could gain 23%. The most optimistic predicts that Micron stock will more than double in a year.",
-        "Micron은 2026-12-17(현지시각 장 마감 후) 2027회계연도 1분기 실적 발표를 예정하고 있으며, 매출 가이던스는 615억 달러(±15억 달러), 비GAAP 주당순이익 가이던스는 38.15달러(±1달러)로 전년 동기 대비 각각 351%, 698% 성장을 시사함. Micron is forecasting revenue of $61.5 billion and adjusted earnings per share (EPS) of $38.15 for the first quarter. This represents growth of 351% and 698%, respectively, year over year.",
-        "2026-12-01 UBS Global Technology and AI Conference에서 Micron CEO Sanjay Mehrotra는 2027~2028년 메모리 공급-수요 상황이 2026년보다 더 타이트할 것으로 전망한다고 밝힘. At the UBS Global Technology and AI Conference on December 1, Micron CEO Sanjay Mehrotra said the company expects memory supply-demand conditions in 2027 and 2028 to be tighter than in 2026.",
-        "옵션 시장 데이터(Unusual Whales, 2026-12-11 기준)는 12월 17일 실적 발표 시 주가가 양방향으로 약 9.77% 변동할 것으로 내재하고 있음. Options data from Unusual Whales pointed to a move of about 9.77% in either direction, based on data as of 11 December 2026.",
-        "Micron 주가는 2026년 들어 10% 이상 일일 상승이 13차례 발생할 만큼 변동성이 매우 큰 종목으로 나타남. Micron stock has posted 13 daily gains of 10% or more in 2026."
+        "Micron(MU) 주가는 2026년 12월 9일 자사주 매입 제한이 해제된 첫 거래일에 11.1% 급등해 종가 739.08달러를 기록했다.",
+        "12월 11일에는 메모리 반도체주 전반의 동반 강세 속에 추가로 6.62% 상승해 756.75달러로 마감했다.",
+        "2026년 12월 17일 장 마감 후 발표 예정인 2027회계연도 1분기 실적에서 월가는 주당순이익 38.24달러(전년 동기 4.78달러), 매출 619.9억 달러(전년 동기 136.4억 달러)로 전년 대비 약 8배의 이익 증가를 예상하고 있다.",
+        "12월 9일 발효된 350억 1600만 달러 규모의 확대된 자사주 매입 승인이 주가 상승의 핵심 동력으로 지목됐다.",
+        "12월 15일 장중 Micron 주가는 756.18달러까지 상승했으며 Oracle 실적 발표로 AI 관련 거래 심리가 안정된 점도 동반 요인으로 거론됐다.",
+        "이번 변동은 펀더멘털(자사주 매입 제한 해제 및 AI 메모리 수요발 실적 기대라는 정책·실적 재료)에 의한 것으로, 외부 지정학적 충격이나 투기적 요인과는 직접적 연관성이 낮은 것으로 확인된다.",
+        "다만 같은 기간 Nvidia의 대중국 AI칩 수출 제한 관련 일부 출하 중단 소식이 있었음에도 Micron 주가는 영향받지 않고 상승세를 이어갔다.",
+        "Micron 주가는 2026년 6월 25일 기록한 사상 최고 종가 1,213.56달러 대비 여전히 약 39% 낮은 수준이다."
       ],
       "keywords": [
         "Micron",
         "자사주매입",
-        "CHIPS Act",
-        "HBM",
         "AI메모리수요",
-        "실적발표"
-      ],
-      "linked_axes": [
-        "us_investment",
-        "fed_policy"
+        "실적발표",
+        "반도체주"
       ],
       "source_url": "https://finance.yahoo.com/quote/MU"
     },
