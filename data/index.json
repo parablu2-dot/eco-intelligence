@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:13:33.052Z",
+  "generated_at": "2026-12-16T09:27:23.991Z",
   "counts": {
     "geopolitics": 459,
     "polarization": 355,
@@ -93,29 +93,127 @@
     },
     {
       "id": "20261216_geopolitics_01",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "axis": "geopolitics",
-      "headline": "미국 국무부 차관, 온두라스 방문으로 경제·안보 협력 강화 신호",
+      "headline": "미국-바레인 안보협력 강화, 중동 지역 안정화 협력 재확인",
       "facts": [
-        "2026년 12월 15-16일 Christopher Landau 국무부 차관이 온두라스 테구시갈파 방문 (미 국무부 공식 발표)",
-        "온두라스가 Millennium Challenge Corporation(MCC) 콤팩트 프로그램 개발 대상국 선정됨 (공식 발표)",
-        "차관이 온두라스 대통령 Nasry Asfura 및 하원의장 Tomás Zambrano와 회담 예정 (공식 발표)"
+        "2026년 12월 16일 미 국무장관 Marco Rubio가 바레인 국경일 축하 성명 발표",
+        "바레인-미국 간 '포괄적 안보통합 및 번영협정(Comprehensive Security Integration and Prosperity Agreement)' 운영 중",
+        "바레인의 'Board of Peace' 참여 확인",
+        "UN 안보리에서 미국-바레인 간 긴밀한 협력 진행 중"
       ],
       "watchlist": [
-        "미국-온두라스 간 투자 환경 개선 추진의 구체적 성과 추적 필요",
-        "중미 지역 미국의 경제적 영향력 확대가 중국과의 지정학적 경쟁과 연계된 패턴 모니터링"
+        "페르시아만 지역 보안 체계 변동 가능성",
+        "중동 평화협정 체계의 장기 지속성 평가",
+        "바레인 내 미군 주둔 규모 및 역할 변화 추이"
       ],
       "keywords": [
-        "온두라스",
-        "미국-중미 관계",
-        "경제협력",
-        "지정학적 영향력"
+        "바레인",
+        "미국 중동 안보",
+        "페르시아만",
+        "지역 안정화",
+        "다자 협력"
       ],
       "linked_axes": [
-        "us_investment"
+        "us_investment",
+        "market_signals"
       ],
-      "vault_pointer": "state.gov/releases/2026-12-15/landau-honduras",
-      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/deputy-secretary-landaus-travel-to-honduras/"
+      "vault_pointer": "state.gov/releases/2026-12-16-bahrain-national-day",
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/bahrain-national-day-2/"
+    },
+    {
+      "id": "20261216_geopolitics_04",
+      "date": "2026-12-15",
+      "axis": "geopolitics",
+      "headline": "미국, 동남아 사이버사기 센터 보호·운영 네트워크에 제재 단행",
+      "facts": [
+        "미 재무부, 캄보디아 보안회사 및 지도부에 제재 (일부 캄보디아 군부·경찰 연계)",
+        "라오스 기반 인터넷 제공업체가 버마 주요 사기 화합부 인터넷 연결 제공",
+        "해당 화합부, 미국 피해자 대상 디지털자산 투자 사기 운영",
+        "행정명령 14390 (2026) '미국 시민 대상 사이버범죄·사기·포식적 계획 퇴치' 에 따른 조치",
+        "FBI 샌디에이고 지부, 방콕 법무관, 법무부 사기센터 특무팀 조율"
+      ],
+      "keywords": [
+        "동남아 사이버사기",
+        "제재 (미국)",
+        "인신매매",
+        "캄보디아·라오스",
+        "지정학적 집행"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "market_signals"
+      ],
+      "vault_pointer": "state.gov/releases/2026-12-15/scam-networks-southeast-asia",
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/targeting-networks-that-protect-and-power-scam-centers-in-southeast-asia/",
+      "watchlist": [
+        "캄보디아·라오스 정부 대응 수위 (지정학적 긴장 가능성)",
+        "제재 대상 기관의 중국·러시아 자본 연결고리 추이",
+        "동남아 역외 금융·통신 인프라 재규제 움직임"
+      ]
+    },
+    {
+      "id": "20261216_geopolitics_03",
+      "date": "2026-12-15",
+      "axis": "geopolitics",
+      "headline": "미 국무부·상무부, 2026년 상업외교 우수사례 6개팀 인정 — 반도체·항공·에너지·인프라 분야에서 미국 이익 확보",
+      "facts": [
+        "2026년 12월 15일 미국 국무부·상무부 공동 주최로 Deal Team of the Year Award 시상식 개최 (David L. Fogel, Hugo Yon 등 주재)",
+        "U.S. Embassy Maputo: 모잠비크 발라마 흑연광산 6개월 채광 중단 후 재개 지원 — 미국 정부 재정 약 2억 5천만 달러 손실 회피",
+        "American Institute in Taiwan: TSMC 미국 투자 누적 2650억 달러 달성 (신규 투자 1,000억 달러 포함), 애리조나 반도체 허브 조성, 건설일자리 4만개 이상 창출 예상",
+        "U.S. Embassy Athens: 그리스 Revithoussa 액화천연가스 터미널 확장 및 Alexandroupoli 부유식 저장·재기화 설비 준공 지원 — EU 규제 장벽 완화 및 관세·수송비 인하 중재",
+        "U.S. Embassy Doha: 보잉 787 드림라이너·777X 항공기 최대 210대(총 750억 달러) 계약 중개 — 보잉 역대 최대 규모 광체 항공기 계약, 미국 일자리 연 15만 4천개 지원",
+        "U.S. Mission Kazakhstan: Wabtec 기관차 계약 42억 달러 낙찰 지원 — Wabtec 사상 최대 규모, 미국 일자리 1만 2천개 이상 지원",
+        "U.S. Embassy Tegucigalpa: SBA Communications의 중앙아메리카 통신사 인수 2억 2,700만 달러 중개 — 고성장 통신 분야 미국 경쟁력 강화 및 개방형 디지털 인프라 확대"
+      ],
+      "keywords": [
+        "상업외교",
+        "공급망 복원력",
+        "반도체·에너지·항공 산업",
+        "지정학적 경제전",
+        "미국 일자리 창출",
+        "인프라 투자"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "market_signals",
+        "commodities_energy"
+      ],
+      "watchlist": [
+        "대만 반도체 투자의 미·중 과학기술 경쟁 가중화 가능성",
+        "그리스 LNG 확충에 따른 에너지 지정학 재편 (러시아 에너지 의존도 감소 vs. 비용 경쟁력 우려)",
+        "중앙아메리카 통신 인프라 미국화에 따른 역내 중국 영향력 축소 추이 모니터링"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/deal-team-of-the-year-award-honors-outstanding-achievements-in-commercial-diplomacy/"
+    },
+    {
+      "id": "20261216_geopolitics_02",
+      "date": "2026-12-15",
+      "axis": "geopolitics",
+      "headline": "미국-아르헨티나 우주협력 강화 양해각서 서명, 러시아와의 외교적 접촉 언급",
+      "facts": [
+        "2026년 12월 15일 마르코 루비오 국무장관과 아르헨티나 외무장관 파블로 키르노가 플로리다 도랄의 트럼프 내셔널 도랄에서 우주협력 관련 양해각서에 서명함",
+        "루비오 장관은 러시아 외무장관 라브로프와의 전날 저녁 접촉이 '주로 사교적이고 비공식적'이었다고 명시함",
+        "루비오 장관은 우크라이나 전쟁 종료를 위해 '미국이 러시아와 우크라이나 양측 모두와 접촉하고 있는 유일한 국가'라고 주장함"
+      ],
+      "watchlist": [
+        "미국-러시아 고위급 외교 재개의 범위 및 실질적 협상 가능성",
+        "아르헨티나와의 우주협력 협정 구체적 내용 및 전략적 의도",
+        "우크라이나 평화협상을 위한 미국의 러시아 외교 활동의 대외 반발 양상"
+      ],
+      "keywords": [
+        "미국-아르헨티나 우주협력",
+        "러시아 외교 접촉",
+        "우크라이나 전쟁",
+        "국무장관 루비오",
+        "다자간 정상회담"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "market_signals"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubio-and-argentine-fm-pablo-quirno-at-joint-declaration-on-enhanced-space-cooperation-signing-ceremony/",
+      "vault_pointer": null
     },
     {
       "id": "20261216_us_investment_01",
@@ -168,58 +266,6 @@
       ],
       "vault_pointer": "cbo/20261214_hr8883_seniors_fraudsters",
       "source_url": "https://www.cbo.gov/publication/63018"
-    },
-    {
-      "id": "20261216_geopolitics_03",
-      "date": "2026-12-14",
-      "axis": "geopolitics",
-      "headline": "미국, 중국 북부 지진 피해자에 조의 표시 및 국민 안전 권고",
-      "facts": [
-        "2026년 12월 14일 미국 국무부 대변인 Thomas Pigott가 중국 북부 지진 관련 공식 성명 발표",
-        "미국 국무부는 피해 가족 및 지역주민에게 심역의 조의 표시",
-        "미국은 피해 지역 주재 미국 국민에게 현지 뉴스 모니터링 및 현지 당국 지시 준수 권고"
-      ],
-      "watchlist": [
-        "중국 북부 지진의 규모, 사망자 수, 경제적 피해 규모 등 추가 정보 모니터링 필요",
-        "지진 이후 미·중 양국 간 인도적 협력 또는 외교적 상호작용 추이"
-      ],
-      "keywords": [
-        "미국-중국 관계",
-        "자연재해 외교",
-        "지진 피해",
-        "국무부 성명",
-        "인도적 조의"
-      ],
-      "linked_axes": [],
-      "vault_pointer": "us-state-dept/2026/12/14-earthquake-condolence-cn",
-      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expresses-condolences-to-the-victims-of-the-earthquake-in-china/"
-    },
-    {
-      "id": "20261216_geopolitics_02",
-      "date": "2026-12-14",
-      "axis": "geopolitics",
-      "headline": "미국-케냐 전략대화 프레임워크 체결, 광물·지역안보 협력 강화",
-      "facts": [
-        "미 국무부 부장관 Christopher Landau가 2026년 12월 14일 플로리다 도랄에서 열린 G20 정상회담 기간 중 케냐 Musalia Mudavadi 총리 겸 외교·디아스포라 담당 내각서기와 회담",
-        "양국이 2026 U.S.-Kenya Bilateral Strategic Dialogue Framework에 서명",
-        "회담 의제: 미국-케냐 관계 강화, 경제협력 확대(특히 광물 자원), 동아프리카 및 아프리카의 뿔 지역 평화·안보 문제"
-      ],
-      "keywords": [
-        "미-케냐 전략 대화",
-        "중요 광물(critical minerals)",
-        "동아프리카 지역안보",
-        "G20 정상회담"
-      ],
-      "linked_axes": [
-        "us_investment",
-        "commodities_energy"
-      ],
-      "watchlist": [
-        "케냐의 광물 채굴 권리 협상 과정에서 중국과의 경합 가능성",
-        "East Africa 지역 안정화 역할 중 미국 영향력 대 중국 영향력 경쟁",
-        "케냐 경제 협력 프레임워크가 실제 투자로 전환되는 타이밍과 규모"
-      ],
-      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/deputy-secretary-landaus-meeting-with-kenyan-prime-cabinet-secretary-mudavadi/"
     },
     {
       "id": "20261214_market_signals_02",
@@ -380,31 +426,6 @@
         "마진매도"
       ],
       "source_url": "https://finance.yahoo.com/quote/285A.T"
-    },
-    {
-      "id": "20261216_geopolitics_04",
-      "date": "2026-12-12",
-      "axis": "geopolitics",
-      "headline": "미국, 에티오피아-에리트레아 알제 협정 26주년 기념하며 국경 획정 이행 촉구",
-      "facts": [
-        "2000년 알제 협정은 1998-2000년 에티오피아-에리트레아 국경전쟁을 종료함 (미 국무부 공식 발표)",
-        "2026년 12월 12일 미국 국무부는 협정 26주년을 기념하며 양국에 완전한 이행 촉구 (공식 성명)",
-        "미국은 에티오피아-에리트레아 경계위원회(Eritrea-Ethiopia Boundary Commission)의 최종 이행을 요청 (공식 성명)"
-      ],
-      "keywords": [
-        "에티오피아-에리트레아",
-        "국경 획정",
-        "알제 협정",
-        "지정학적 분쟁",
-        "미국 중재"
-      ],
-      "watchlist": [
-        "국경 획정 지연에 따른 양국 긴장 재고조 위험",
-        "경계위원회 이행 지연의 구체적 원인 미상"
-      ],
-      "linked_axes": [],
-      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/26th-anniversary-of-the-algiers-agreement-between-ethiopia-and-eritrea/",
-      "vault_pointer": null
     },
     {
       "id": "20261212_market_signals_02",
