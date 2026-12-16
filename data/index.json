@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:27:23.991Z",
+  "generated_at": "2026-12-16T09:36:46.103Z",
   "counts": {
     "geopolitics": 459,
     "polarization": 355,
@@ -122,6 +122,34 @@
       "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/bahrain-national-day-2/"
     },
     {
+      "id": "20261216_polarization_01",
+      "date": "2026-12-15",
+      "axis": "polarization",
+      "headline": "House Passes Health Care Extenders and Improvement Act on December 14, 2026",
+      "facts": [
+        "Health Care Extenders and Improvement Act passed by U.S. House of Representatives on December 14, 2026 (CBO Publication #63031)",
+        "CBO analysis published December 15, 2026"
+      ],
+      "keywords": [
+        "의료 확대법",
+        "보건정책",
+        "의료비 지출",
+        "소득양극화",
+        "건강보험 접근성"
+      ],
+      "linked_axes": [
+        "fed_policy",
+        "us_investment"
+      ],
+      "watchlist": [
+        "의료비 부담 증가에 따른 중산층-저소득층 간 격차 확대 가능성",
+        "건강보험 커버리지 편차로 인한 지역·소득별 불평등 심화",
+        "의료 제공자(provider) 비용 전가 메커니즘의 재정 영향"
+      ],
+      "vault_pointer": "cbo/2026/publication_63031_health_care_extenders_improvement_act",
+      "source_url": "https://www.cbo.gov/publication/63031"
+    },
+    {
       "id": "20261216_geopolitics_04",
       "date": "2026-12-15",
       "axis": "geopolitics",
@@ -240,32 +268,6 @@
       ],
       "source_url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
       "vault_pointer": null
-    },
-    {
-      "id": "20261216_polarization_01",
-      "date": "2026-12-14",
-      "axis": "polarization",
-      "headline": "H.R. 8883, 노인 보호 및 사기 방지법안 하원 본회의 상정 (2026년 5월 21일 하원 세입위원회 의결)",
-      "facts": [
-        "H.R. 8883 'Protecting Seniors and Stopping Fraudsters Act'가 하원 세입위원회(House Committee on Ways and Means)에서 2026년 5월 21일 의결됨 (CBO 공식 발간, 2026년 12월 14일)",
-        "미국 의회예산국(CBO)이 본 법안에 대한 공식 분석 발간"
-      ],
-      "keywords": [
-        "노인보호법안",
-        "사기방지",
-        "세입정책",
-        "의회예산분석",
-        "양극화"
-      ],
-      "linked_axes": [
-        "fed_policy"
-      ],
-      "watchlist": [
-        "법안의 고령층 대상 사기 방지 조항이 저소득 노인층과 중산층 노인층 간 보호 수준 격차 초래 가능성",
-        "세입위원회 의결 이후 본회의 통과 여부 및 상원 처리 일정 미정"
-      ],
-      "vault_pointer": "cbo/20261214_hr8883_seniors_fraudsters",
-      "source_url": "https://www.cbo.gov/publication/63018"
     },
     {
       "id": "20261214_market_signals_02",
