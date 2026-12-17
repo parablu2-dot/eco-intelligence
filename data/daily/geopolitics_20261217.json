@@ -1,0 +1,88 @@
+[
+  {
+    "id": "20261217_geopolitics_01",
+    "date": "2026-12-16",
+    "axis": "geopolitics",
+    "headline": "미국, 부탄 국경일 축하 성명 발표 - 양국 우호관계 및 경제협력 강조",
+    "facts": [
+      "미 국무장관 Marco Rubio가 2026년 12월 16일 부탄 국경일(12월 17일) 축하 성명 발표",
+      "성명에서 미국과 부탄 간 '긴밀한 우호관계' 및 '경제적 번영 강화' 의지 표명"
+    ],
+    "keywords": [
+      "부탄-미국 관계",
+      "쌍무 외교",
+      "경제협력",
+      "남아시아 지정학",
+      "국가 간 우호 증진"
+    ],
+    "watchlist": [
+      "미국의 남아시아 외교 전략 변화 모니터링 필요",
+      "부탄-중국 국경 분쟁과 미국의 역할 가능성"
+    ],
+    "linked_axes": [],
+    "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/bhutan-national-day-2/"
+  },
+  {
+    "id": "20261217_geopolitics_02",
+    "date": "2026-12-16",
+    "axis": "geopolitics",
+    "headline": "미국, 베트남과 법집행 협력 강화 — 20억 달러 규모 해양·마약 대응 지원",
+    "facts": [
+      "미국 국무부 INL 보좌관 F. Cartwright Weiland는 2026년 12월 6-10일 베트남 방문",
+      "2026년 12월 8일 하노이에서 제3차 연례 미-베트남 법집행·보안 대화 개최",
+      "미국이 베트남에 2,000만 달러 규모 INL 지원 공표 (IUU 어업·해상 마약 대응용 미국 제조 장비 1,000만 달러 포함)",
+      "Metal Shark와 1,400만 달러 계약으로 베트남 해양 법집행기관에 19척의 소형 경비정 인도 예정",
+      "미국-베트남 마약단속 양해각서 체결 — 마약 선구물질 불법 거래 차단",
+      "2025년 국무장관 Rubio가 발표한 역내 해양 훈련·장비 지원 규모 5,500만 달러 이상",
+      "13개국(미국, 베트남 포함)이 동남아·동아시아·태평양 온라인 사기 대응 연락그룹 가동 중"
+    ],
+    "keywords": [
+      "미-베트남 협력",
+      "남중국해 전략",
+      "해양법집행",
+      "마약 대응",
+      "지정학적 경쟁"
+    ],
+    "linked_axes": [
+      "us_investment",
+      "market_signals"
+    ],
+    "watchlist": [
+      "중국의 베트남 영토를 통한 마약·전구물질 불법 거래 확대 가능성",
+      "온라인 사기 네트워크의 조직적 재편 및 역내 확산",
+      "미국의 남중국해 영향력 강화가 중국과의 군사적 긴장 초래 위험"
+    ],
+    "vault_pointer": "state.gov/releases/2026-12-16-vietnam-law-enforcement",
+    "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-deepens-law-enforcement-cooperation-with-vietnam/"
+  },
+  {
+    "id": "20261217_geopolitics_03",
+    "date": "2026-12-16",
+    "axis": "geopolitics",
+    "headline": "미국, 바하마 최대 마약밀매조직 17명·6개 단체에 제재 (남미 코카인 유입 차단)",
+    "facts": [
+      "2026년 12월 16일 미국 국무부 발표: 바하마 소재 최대 마약밀매조직 17명, 6개 단체에 OFAC 제재 (Executive Order 14059 준거)",
+      "제재 대상 네트워크: 남미 코카인을 미국으로 유입, 바하마 공항·항만 경유, 정부 계약을 통한 자금세탁",
+      "공급처 확인: 콜롬비아 테러지정조직 Clan del Golfo, 베네수엘라 국제범죄조직, 독립 행위자",
+      "추가 조치: 20명의 바하마 가족·사업 연관자에 비자 제한 (Section 212(a)(3)(C) INA)"
+    ],
+    "keywords": [
+      "마약밀매",
+      "미국 제재",
+      "바하마",
+      "코카인",
+      "부패 관료",
+      "지역 안보"
+    ],
+    "linked_axes": [
+      "us_investment",
+      "market_signals"
+    ],
+    "watchlist": [
+      "바하마 정부 관료 부패 심화 추이",
+      "콜롬비아·베네수엘라 범죄조직 미국 공급망 대체 경로 개발",
+      "지역 금융제도(세탁) 취약점 추가 노출"
+    ],
+    "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/dismantling-the-largest-drug-trafficking-organization-in-the-bahamas/"
+  }
+]
