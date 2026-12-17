@@ -1,16 +1,44 @@
 {
-  "generated_at": "2026-12-17T01:56:29.921Z",
+  "generated_at": "2026-12-17T02:01:07.806Z",
   "counts": {
     "geopolitics": 462,
     "polarization": 355,
     "fed_policy": 88,
     "productivity_ai": 61,
-    "us_investment": 86,
+    "us_investment": 87,
     "rates_fx": 56,
     "commodities_energy": 69,
     "market_signals": 327
   },
   "notes": [
+    {
+      "id": "20261217_us_investment_01",
+      "date": "2026-12-16",
+      "axis": "us_investment",
+      "headline": "SEC, RTW Investments LP를 Masimo Corporation 주식 beneficial ownership 보고 위반으로 제재",
+      "facts": [
+        "SEC는 등록된 투자조언사 RTW Investments LP를 상대로 Masimo Corporation의 significant beneficial ownership position 미공시 관련 repeat violation 혐의로 조치 개시 (2026-12-16)",
+        "위반 행위는 contested director election 기간 중 발생 (구체적 기간 및 지분율은 원문 미공개)"
+      ],
+      "watchlist": [
+        "RTW의 Masimo 주식 집중도 및 의결권 행사 의도 모니터링",
+        "투자조언사의 beneficial ownership 보고 의무 불이행 사례 증가 추이",
+        "대규모 지분 취득 시 적시 공시 메커니즘 실효성"
+      ],
+      "keywords": [
+        "투자조언사 규제",
+        "주식 소유권 보고",
+        "지배구조 개입",
+        "SEC 제재",
+        "공시 의무"
+      ],
+      "linked_axes": [
+        "fed_policy",
+        "market_signals"
+      ],
+      "vault_pointer": "sec-press-releases/2026-134-rtw-beneficial-ownership-violations",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested"
+    },
     {
       "id": "20261217_geopolitics_03",
       "date": "2026-12-16",
