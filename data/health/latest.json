@@ -1,20 +1,7 @@
 {
-  "generated_at": "2026-12-17T02:48:10.613Z",
-  "status": "fail",
-  "fail_count": 1,
-  "warn_count": 1,
-  "checks": [
-    {
-      "level": "warn",
-      "area": "notes",
-      "target": "productivity_ai",
-      "message": "7일째 새 노트 0건 (마지막 20261210, fail 기준 21일)"
-    },
-    {
-      "level": "fail",
-      "area": "notes",
-      "target": "commodities_energy",
-      "message": "7일째 새 노트 0건 (마지막 20261210, 기준 7일)"
-    }
-  ]
+  "generated_at": "2026-12-18T01:45:20.519Z",
+  "status": "ok",
+  "fail_count": 0,
+  "warn_count": 0,
+  "checks": []
 }

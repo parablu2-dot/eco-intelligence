@@ -1,16 +1,16 @@
 {
   "type": "daily",
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T02:48:28.746Z",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T01:45:35.937Z",
   "axis_counts": {
-    "geopolitics": 3,
-    "polarization": 0,
-    "fed_policy": 0,
-    "productivity_ai": 0,
-    "us_investment": 1,
+    "geopolitics": 1,
+    "polarization": 1,
+    "fed_policy": 3,
+    "productivity_ai": 1,
+    "us_investment": 0,
     "rates_fx": 0,
-    "commodities_energy": 0,
-    "market_signals": 2
+    "commodities_energy": 1,
+    "market_signals": 5
   },
   "key_indicators": [
     {
@@ -20,25 +20,25 @@
       "source": "computed",
       "series_id": "RETENTION_RATE",
       "source_url": null,
-      "value": 64.13921887384416,
-      "value_date": "2026-12-17",
-      "basis_date": "2026-12-17",
+      "value": 64.97858193926392,
+      "value_date": "2026-12-18",
+      "basis_date": "2026-12-18",
       "derived_from": [
         "kospi",
         "usdkrw"
       ],
       "input_dates": {
-        "kospi": "2026-12-17",
-        "usdkrw": "2026-12-17"
+        "kospi": "2026-12-18",
+        "usdkrw": "2026-12-18"
       },
       "frequency": "D",
       "indicator_id": "retention_rate",
       "formula": "kospi_div_usdkrw",
       "peak_date": "2026-06-22",
-      "fetched_at": "2026-12-17T02:37:32.069Z",
-      "week_change_pct": -6.034894351800202,
-      "week_change_basis_date": "2026-12-10",
-      "date": "2026-12-17",
+      "fetched_at": "2026-12-18T01:36:32.989Z",
+      "week_change_pct": 1.2580600764405647,
+      "week_change_basis_date": "2026-12-11",
+      "date": "2026-12-18",
       "lag_days": 0,
       "lag_calendar": "FX+KRX",
       "lag_calendar_days": 0
@@ -50,14 +50,14 @@
       "source": "Yahoo Finance",
       "series_id": "KRW=X",
       "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
-      "value": 1348.28,
-      "value_date": "2026-12-17",
-      "fetched_at": "2026-12-17T02:37:32.069Z",
+      "value": 1341.78,
+      "value_date": "2026-12-18",
+      "fetched_at": "2026-12-18T01:36:32.989Z",
       "frequency": "D",
       "indicator_id": "usdkrw",
-      "week_change_pct": 2.367324044645239,
-      "week_change_basis_date": "2026-12-10",
-      "date": "2026-12-17",
+      "week_change_pct": 1.196911208996988,
+      "week_change_basis_date": "2026-12-11",
+      "date": "2026-12-18",
       "lag_days": 0,
       "lag_calendar": "FX",
       "lag_calendar_days": 0
@@ -69,14 +69,14 @@
       "source": "Yahoo Finance",
       "series_id": "^KS11",
       "source_url": "https://finance.yahoo.com/quote/%5EKS11",
-      "value": 5147.19,
-      "value_date": "2026-12-17",
-      "fetched_at": "2026-12-17T02:37:32.069Z",
+      "value": 5189.41,
+      "value_date": "2026-12-18",
+      "fetched_at": "2026-12-18T01:36:32.989Z",
       "frequency": "D",
       "indicator_id": "kospi",
-      "week_change_pct": -3.8104358122140787,
-      "week_change_basis_date": "2026-12-10",
-      "date": "2026-12-17",
+      "week_change_pct": 2.470029147508411,
+      "week_change_basis_date": "2026-12-11",
+      "date": "2026-12-18",
       "lag_days": 0,
       "lag_calendar": "KRX",
       "lag_calendar_days": 0
@@ -89,14 +89,14 @@
       "source": "FRED",
       "series_id": "DGS30",
       "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "value": 5.24,
-      "value_date": "2026-12-15",
-      "fetched_at": "2026-12-17T02:37:32.069Z",
+      "value": 5.3,
+      "value_date": "2026-12-16",
+      "fetched_at": "2026-12-18T01:36:32.989Z",
       "frequency": "D",
       "indicator_id": "us30y",
-      "week_change_pct": -2.6022304832713696,
-      "week_change_basis_date": "2026-12-08",
-      "date": "2026-12-15",
+      "week_change_pct": -0.18832391713747246,
+      "week_change_basis_date": "2026-12-09",
+      "date": "2026-12-16",
       "lag_days": 1,
       "lag_calendar": "US_GOV",
       "lag_calendar_days": 2
@@ -108,14 +108,14 @@
       "source": "Yahoo Finance",
       "series_id": "JPY=X",
       "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
-      "value": 162.121,
-      "value_date": "2026-12-17",
-      "fetched_at": "2026-12-17T02:37:32.069Z",
+      "value": 161.297,
+      "value_date": "2026-12-18",
+      "fetched_at": "2026-12-18T01:36:32.989Z",
       "frequency": "D",
       "indicator_id": "usdjpy",
-      "week_change_pct": 0.6375196448841521,
-      "week_change_basis_date": "2026-12-10",
-      "date": "2026-12-17",
+      "week_change_pct": -0.1627863100817208,
+      "week_change_basis_date": "2026-12-11",
+      "date": "2026-12-18",
       "lag_days": 0,
       "lag_calendar": "FX",
       "lag_calendar_days": 0
@@ -123,26 +123,28 @@
   ],
   "points": [
     {
-      "title": "AI·반도체발 투기적 랠리가 키오시아·브로드컴을 동반 견인",
-      "body": "브로드컴은 AI칩 매출 급증(전년比 245%)과 2027 회계연도 AI칩 매출 가이던스 상향(1,150→1,250억 달러), JPMorgan·Bernstein·BofA의 연이은 목표가 상향으로 1주일 새 14~17% 급등했다. 이 흐름이 일본 증시로 파급되며 키오시아도 12월17일 하루 만에 10.3% 급등했는데, 이는 자체 실적이 아닌 마이크론 실적 기대감과 미국發 반도체 강세의 투기적 동조화로 분석된다. 두 종목 모두 펀더멘털과 외부 모멘텀이 뒤섞인 전형적 AI 랠리 패턴을 보여준다.",
+      "title": "AI 반도체 랠리, 실적·자사주매입 펀더멘털과 지정학 훈풍이 공명",
+      "body": "Micron(+21.1%), Broadcom(+20.6%), Marvell(+21.7%), Qualcomm(+10.6%) 등 반도체주가 일제히 급등했다. Micron·Broadcom은 어닝 서프라이즈와 자사주 매입 확대(각각 190억달러, 200억달러 승인)라는 펀더멘털이 주도했지만, Marvell·Qualcomm 급등은 개별 공시 없이 섹터 전반의 투기적 동반 상승과 트럼프의 대중 반도체 수출 확대 시사 발언(지정학 뉴스)에 더 기댄 모습이다. NIST의 딥페이크 포렌식 역량 강화 움직임도 AI 확산에 따른 신뢰성 이슈 대응이라는 점에서 같은 흐름 위에 있다.",
       "axes": [
-        "market_signals",
         "productivity_ai",
-        "us_investment"
-      ]
-    },
-    {
-      "title": "미국, 아시아·중남미에서 '우호-안보-제재' 삼중 외교 전략 가동",
-      "body": "미국은 부탄에 국경일 축하 성명으로 우호 관계를 강조하는 동시에, 베트남과는 2,000만 달러 규모 해양·마약 단속 지원 및 경비정 19척 인도 계약(1,400만 달러)으로 안보 협력을 강화했다. 같은 시기 바하마에서는 콜롬비아·베네수엘라발 코카인 유입 네트워크 17명·6개 단체에 OFAC 제재를 가하며 강경 대응도 병행, 지역별로 연성·경성 외교 수단을 동시 구사하는 패턴이 뚜렷하다.",
-      "axes": [
+        "market_signals",
         "geopolitics"
       ]
     },
     {
-      "title": "SEC, RTW Investments 제재로 기관투자자 공시 규율 재확인",
-      "body": "SEC는 Masimo Corporation 지분 보유 사실을 반복적으로 미공시한 혐의로 RTW Investments LP에 대해 조치를 개시했으며, 위반이 경영권 분쟁(contested director election) 기간 중 발생했다는 점에서 지배구조 투명성 이슈로 주목된다. 구체적 지분율과 기간은 비공개 상태지만, 이는 최근 AI·반도체주 급등으로 기관 자금 이동이 활발한 가운데 공시 규율 강화 신호로 해석될 수 있다.",
+      "title": "연준, 미시적 규제 정비 속에 장기 재정 리스크는 그대로 노출",
+      "body": "연준은 20개 이상 은행규제 고정 달러 기준값 현실화 제안, Heritage State Bank 전직 직원 제재, Peoples-Marion Bancorp 조치 종료 등 통상적 감독 업무를 처리하며 금융시스템 안정성을 다지고 있다. 반면 CBO는 Social Security 신탁기금 고갈 시 급여세만으로는 현행 급여 지급이 불가능한 구조적 적자가 발생한다고 경고해, 연준의 미시 규제 안정성과 별개로 연방 재정의 거시적 지속가능성 문제가 부각되고 있다. 두 축 모두 '안정적 운영'과 '구조적 리스크'가 공존하는 대비를 보여준다.",
       "axes": [
-        "us_investment"
+        "fed_policy",
+        "polarization"
+      ]
+    },
+    {
+      "title": "디젤 수출, 중동·러시아發 공급 차질 딛고 10~11월 회복세",
+      "body": "EIA에 따르면 글로벌 해상 디젤 수출은 3~9월 중동·러시아 정제설비 차질로 전년 대비 11% 낮은 수준(6월 최저치)을 기록했으나, 10~11월 들어 회복세로 전환됐다. 이는 지정학적 공급 충격이 완화되면서 에너지 시장이 정상화 국면에 진입하고 있음을 시사한다.",
+      "axes": [
+        "commodities_energy",
+        "geopolitics"
       ]
     }
   ]
