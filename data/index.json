@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:27:50.525Z",
+  "generated_at": "2026-12-18T01:30:11.217Z",
   "counts": {
     "geopolitics": 463,
     "polarization": 356,
@@ -7,7 +7,7 @@
     "productivity_ai": 62,
     "us_investment": 87,
     "rates_fx": 56,
-    "commodities_energy": 69,
+    "commodities_energy": 70,
     "market_signals": 329
   },
   "notes": [
@@ -161,6 +161,34 @@
       ],
       "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
       "vault_pointer": "fed_policy/20261217_threshold_update_proposal"
+    },
+    {
+      "id": "20261218_commodities_energy_01",
+      "date": "2026-12-17",
+      "axis": "commodities_energy",
+      "headline": "Global seaborne diesel exports recovered in October after March-September disruptions kept flows 11% below 2025 levels",
+      "facts": [
+        "Global seaborne diesel exports increased in October and November 2026 (EIA, Dec 17, 2026)",
+        "Diesel flows were 11% lower from March to September 2026 compared with the same period in 2025 due to disruptions in the Middle East and Russia (EIA)",
+        "Global diesel exports reached their lowest level in June 2026 caused by reductions in refinery output of diesel in the Middle East and Russia (EIA)"
+      ],
+      "watchlist": [
+        "Sustainability of October-November recovery trend into Q1 2027",
+        "Geopolitical risk recurrence in Middle East and Russia affecting refinery operations",
+        "Structural refinery capacity constraints in key diesel-producing regions"
+      ],
+      "keywords": [
+        "디젤 수출",
+        "해운 물동량",
+        "중동/러시아 정제시설",
+        "에너지 공급망",
+        "원유 시장"
+      ],
+      "linked_axes": [
+        "geopolitics"
+      ],
+      "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+      "vault_pointer": null
     },
     {
       "id": "20261217_market_signals_02",
