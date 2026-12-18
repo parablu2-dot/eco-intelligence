@@ -1,0 +1,29 @@
+[
+  {
+    "id": "20261218_geopolitics_01",
+    "date": "2026-12-17",
+    "axis": "geopolitics",
+    "headline": "미국, 도미니카 스케릿 총리 재선 축하 및 에너지·인프라·무역 협력 강화 의지 표명",
+    "facts": [
+      "Roosevelt Skerrit 도미니카 총리가 2026년 12월 17일 선거에서 재선 (U.S. Department of State 공식 발표)",
+      "Marco Rubio 국무장관이 미국-도미니카 간 에너지, 인프라, 무역, 투자 협력 심화 의향 공식화"
+    ],
+    "keywords": [
+      "도미니카",
+      "미국-도미니카 관계",
+      "에너지 협력",
+      "인프라 투자",
+      "카리브해 지정학"
+    ],
+    "linked_axes": [
+      "us_investment",
+      "market_signals"
+    ],
+    "watchlist": [
+      "도미니카의 에너지 정책 방향 (재정재원 출처 모니터링)",
+      "중국·베네수엘라 등 경쟁국 카리브해 영향력 확대 추이",
+      "미국-도미니카 무역협정 협상 시간표 미상"
+    ],
+    "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/congratulating-dominicas-prime-minister-skerrit-of-dominica/"
+  }
+]
