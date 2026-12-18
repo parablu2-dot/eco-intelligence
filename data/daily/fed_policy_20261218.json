@@ -1,0 +1,71 @@
+[
+  {
+    "id": "20261218_fed_policy_01",
+    "date": "2026-12-17",
+    "axis": "fed_policy",
+    "headline": "연준, 은행규제 20개 이상 고정 달러 기준값 현실화 제안 관련 의견 수렴",
+    "facts": [
+      "연방준비제도이사회(Federal Reserve Board)가 20개 이상의 고정 달러 기준값을 업데이트하는 제안에 대해 대중 의견 수렴 개시 (2026년 12월 17일 발표)",
+      "해당 기준값들은 은행규제 전반에 걸쳐 적용됨",
+      "업데이트 목적: 경제 변화를 반영하기 위함"
+    ],
+    "keywords": [
+      "은행규제",
+      "기준값 현실화",
+      "통화정책",
+      "규제개혁",
+      "의견수렴",
+      "고정기준"
+    ],
+    "linked_axes": [
+      "us_investment",
+      "market_signals"
+    ],
+    "watchlist": [
+      "규제 기준값 조정이 소규모 은행 대 대형 은행에 미치는 불균등한 영향",
+      "기준값 현실화 범위 및 시행 일정 불명확성",
+      "규제 완화 vs 금융안정성 간의 긴장관계"
+    ],
+    "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+    "vault_pointer": "fed_policy/20261217_threshold_update_proposal"
+  },
+  {
+    "id": "20261218_fed_policy_02",
+    "date": "2026-12-17",
+    "axis": "fed_policy",
+    "headline": "연방준비제도, Heritage State Bank 전직 직원에 대한 집행조치 발표",
+    "facts": [
+      "연방준비제도 이사회가 2026년 12월 17일 Heritage State Bank의 전직 직원에 대한 집행조치를 공식 발표함 (source: Federal Reserve Press Release)"
+    ],
+    "keywords": [
+      "연방준비제도",
+      "집행조치",
+      "은행감독",
+      "규정준수",
+      "Heritage State Bank",
+      "직원위반"
+    ],
+    "linked_axes": [],
+    "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm"
+  },
+  {
+    "id": "20261218_fed_policy_03",
+    "date": "2026-12-17",
+    "axis": "fed_policy",
+    "headline": "연준, Peoples-Marion Bancorp과 The Peoples Bank에 대한 집행조치 종료",
+    "facts": [
+      "연방준비제도이사회가 2026년 12월 17일 Peoples-Marion Bancorp, Inc.과 The Peoples Bank에 대한 집행조치를 종료함을 발표 (출처: Federal Reserve Press Release)"
+    ],
+    "keywords": [
+      "연준 집행조치",
+      "은행 감시 해제",
+      "Peoples-Marion Bancorp",
+      "규제 완화",
+      "은행감독"
+    ],
+    "linked_axes": [],
+    "watchlist": [],
+    "vault_pointer": "fed_policy/enforcement/20261217_peoples_marion",
+    "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
+  }
+]
