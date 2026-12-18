@@ -1,16 +1,43 @@
 {
-  "generated_at": "2026-12-18T00:57:46.297Z",
+  "generated_at": "2026-12-18T01:01:55.656Z",
   "counts": {
     "geopolitics": 463,
     "polarization": 356,
     "fed_policy": 91,
-    "productivity_ai": 61,
+    "productivity_ai": 62,
     "us_investment": 87,
     "rates_fx": 56,
     "commodities_energy": 69,
     "market_signals": 329
   },
   "notes": [
+    {
+      "id": "20261218_productivity_ai_01",
+      "date": "2026-12-17",
+      "axis": "productivity_ai",
+      "headline": "NIST, 딥페이크 적발 방법론 수집으로 포렌식 역량 강화 추진",
+      "facts": [
+        "NIST가 포렌식 검사자들로부터 딥페이크 이미지·영상·오디오 적발 방법 수집 중 (2026년 12월 17일 발표, NIST 공식 뉴스)"
+      ],
+      "keywords": [
+        "딥페이크 탐지",
+        "포렌식 기술",
+        "AI 위조 콘텐츠",
+        "증거 검증",
+        "NIST",
+        "오디오-비디오 위변조"
+      ],
+      "linked_axes": [
+        "market_signals",
+        "us_investment"
+      ],
+      "watchlist": [
+        "딥페이크 적발 기술의 편향성 및 오탐율 위험",
+        "법적 증거 채택 기준 미정립",
+        "국제 간 포렌식 표준 불일치"
+      ],
+      "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-from-real-evidence"
+    },
     {
       "id": "20261218_polarization_01",
       "date": "2026-12-17",
