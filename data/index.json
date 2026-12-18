@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T00:56:26.128Z",
+  "generated_at": "2026-12-18T00:57:46.297Z",
   "counts": {
     "geopolitics": 463,
-    "polarization": 355,
+    "polarization": 356,
     "fed_policy": 91,
     "productivity_ai": 61,
     "us_investment": 87,
@@ -11,6 +11,34 @@
     "market_signals": 329
   },
   "notes": [
+    {
+      "id": "20261218_polarization_01",
+      "date": "2026-12-17",
+      "axis": "polarization",
+      "headline": "Social Security 신탁기금 고갈 시나리오와 재정 전망: 연방예산 내 위상 재조명",
+      "facts": [
+        "CBO 발간물(2026-12-17): Social Security 신탁기금 고갈 시 연방 지출 구조 변화 분석 제시",
+        "Social Security는 연방예산 내 의무지출(mandatory spending) 항목으로 분류되며, 프로그램 재정은 급여세(payroll tax)와 신탁기금 적립으로 구성",
+        "신탁기금 고갈 시 급여세 수입만으로는 현행 급여 지급 불가능한 구조적 적자 발생"
+      ],
+      "keywords": [
+        "사회보장",
+        "신탁기금 고갈",
+        "재정 양극화",
+        "연방예산",
+        "세대 간 부담"
+      ],
+      "linked_axes": [
+        "fed_policy",
+        "us_investment"
+      ],
+      "watchlist": [
+        "신탁기금 고갈 시점의 정확한 연도 추정 및 의회 대응 지연 가능성",
+        "저출산·고령화에 따른 수급자 대 납부자 비율 악화 추이",
+        "소득 양극화(고소득층 상한선 초과)로 인한 급여세 진행성 약화"
+      ],
+      "source_url": "https://www.cbo.gov/publication/62890"
+    },
     {
       "id": "20261218_geopolitics_01",
       "date": "2026-12-17",
