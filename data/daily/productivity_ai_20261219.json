@@ -1,0 +1,25 @@
+[
+  {
+    "id": "20261219_productivity_ai_01",
+    "date": "2026-12-18",
+    "axis": "productivity_ai",
+    "headline": "NIST, 허리케인 이안의 풍해 평가 보고서 발표—건축 규정 개선을 위한 풍속 측정 및 건자재 성능 평가 필요",
+    "facts": [
+      "NIST가 2026년 12월 18일 허리케인 이안의 플로리다 상륙으로 인한 풍해 평가 보고서 발표",
+      "보고서는 허리케인 풍속 측정의 정확도 개선, 빗물 침투 현상의 유병률 평가, 아스팔트 싱글의 실제 성능 평가 필요성 식별"
+    ],
+    "keywords": [
+      "풍해 평가",
+      "건축 규정",
+      "재해 취약성 분석",
+      "건자재 성능"
+    ],
+    "linked_axes": [],
+    "watchlist": [
+      "건축 규정 개정 지연에 따른 재해 대응력 격차",
+      "기후 변화로 인한 극한 기후 이벤트 증가에 대응한 표준화 미흡"
+    ],
+    "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida",
+    "vault_pointer": null
+  }
+]
