@@ -1,0 +1,29 @@
+[
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "Speaking Engagements Through the End of My Term",
+    "summary_raw": "CBO's Director, Phillip Swagel, discusses his recent speaking engagements, at which he discussed CBO's work and the nation's fiscal and economic outlook with investors, economists, tax professionals, state leaders, and students.",
+    "published": "Fri, 18 Dec 2026 14:55:00 -0500",
+    "url": "https://www.cbo.gov/publication/63019"
+  },
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "The Accuracy of CBO's Budget Projections for Fiscal Year 2026",
+    "summary_raw": "In its January 2025 budget projections for fiscal year 2026, CBO underestimated revenues by 5 percent and outlays by 1 percent. CBO's projection of the federal budget deficit for 2026 exceeded the actual amount by 0.7 percent of GDP.",
+    "published": "Fri, 18 Dec 2026 12:07:00 -0500",
+    "url": "https://www.cbo.gov/publication/62933"
+  },
+  {
+    "axis": "polarization",
+    "source_name": "Congressional Budget Office - All Publications",
+    "source_tier": "primary",
+    "title": "CBO's Current View of the Economy From 2027 to 2029",
+    "summary_raw": "CBO provides details about its latest projections of the economy through 2029. Those projections were finalized on December 7, 2026.",
+    "published": "Fri, 18 Dec 2026 11:00:00 -0500",
+    "url": "https://www.cbo.gov/publication/62934"
+  }
+]

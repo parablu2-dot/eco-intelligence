@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T00:50:54.491Z",
+  "generated_at": "2026-12-19T00:52:43.065Z",
   "counts": {
     "geopolitics": 472,
-    "polarization": 356,
+    "polarization": 359,
     "fed_policy": 91,
     "productivity_ai": 62,
     "us_investment": 87,
@@ -11,6 +11,86 @@
     "market_signals": 334
   },
   "notes": [
+    {
+      "id": "20261219_polarization_03",
+      "date": "2026-12-18",
+      "axis": "polarization",
+      "headline": "CBO, 2027~2029 경제 전망 최종 확정 (12월 7일 기준)",
+      "facts": [
+        "미국 의회예산국(CBO)이 2026년 12월 7일 2027~2029년 경제 전망을 최종 확정함",
+        "CBO의 최신 경제 전망이 2029년까지의 기간을 포함함"
+      ],
+      "keywords": [
+        "경제전망",
+        "CBO",
+        "양극화",
+        "중기전망",
+        "의회예산국"
+      ],
+      "linked_axes": [
+        "fed_policy",
+        "us_investment",
+        "market_signals"
+      ],
+      "watchlist": [
+        "2027~2029년 소득불평등 추이",
+        "지역별·산업별 경제성장률 격차",
+        "금리 경로가 양극화에 미치는 영향"
+      ],
+      "vault_pointer": "cbo/2026/publication_62934_economy_2027_2029",
+      "source_url": "https://www.cbo.gov/publication/62934"
+    },
+    {
+      "id": "20261219_polarization_02",
+      "date": "2026-12-18",
+      "axis": "polarization",
+      "headline": "CBO 2026 예산 전망 오차: 세수 5% 과소추정, 적자 GDP 대비 0.7%p 오버",
+      "facts": [
+        "CBO는 2025년 1월 발표한 2026 회계연도 예산 전망에서 세수를 5% 과소추정 (CBO 보고서 62933)",
+        "CBO는 같은 전망에서 지출(outlays)을 1% 과소추정 (CBO 보고서 62933)",
+        "CBO의 2026 연방 예산 적자 전망이 실제값을 GDP 대비 0.7%p 초과 (CBO 보고서 62933)"
+      ],
+      "keywords": [
+        "예산 전망 오차",
+        "세수 과소추정",
+        "재정 적자",
+        "GDP 비율",
+        "CBO 신뢰도",
+        "거시경제 불확실성"
+      ],
+      "linked_axes": [
+        "fed_policy",
+        "rates_fx"
+      ],
+      "source_url": "https://www.cbo.gov/publication/62933"
+    },
+    {
+      "id": "20261219_polarization_01",
+      "date": "2026-12-18",
+      "axis": "polarization",
+      "headline": "CBO 국장, 재정·경제 전망을 투자자·경제학자·주(州) 지도자에게 직접 소통",
+      "facts": [
+        "CBO 국장 Phillip Swagel이 2026년 말까지 복수의 speaking engagement 진행 (출처: CBO 공식 발표, 2026-12-18)",
+        "청중층: 투자자, 경제학자, 세무 전문가, 주(州) 지도자, 학생 (출처: CBO All Publications)"
+      ],
+      "keywords": [
+        "재정 전망",
+        "경제 아웃룩",
+        "이해관계자 소통",
+        "정책 투명성",
+        "양극화 담론"
+      ],
+      "linked_axes": [
+        "fed_policy",
+        "us_investment"
+      ],
+      "watchlist": [
+        "주정부 재정 압박 심화 신호 여부",
+        "투자자와 정책 담당자 간 경제 전망 괴리도",
+        "지역별 양극화 인식 수렴/발산 추이"
+      ],
+      "source_url": "https://www.cbo.gov/publication/63019"
+    },
     {
       "id": "20261219_geopolitics_09",
       "date": "2026-12-18",
