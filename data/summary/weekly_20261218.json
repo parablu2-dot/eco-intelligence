@@ -1,0 +1,169 @@
+{
+  "type": "weekly",
+  "week_start": "2026-12-12",
+  "week_end": "2026-12-18",
+  "generated_at": "2026-12-19T01:04:54.906Z",
+  "axis_counts": {
+    "geopolitics": 12,
+    "polarization": 4,
+    "fed_policy": 4,
+    "productivity_ai": 1,
+    "us_investment": 6,
+    "rates_fx": 0,
+    "commodities_energy": 1,
+    "market_signals": 16
+  },
+  "note_count": 44,
+  "key_indicators": [
+    {
+      "axis": "market_signals",
+      "label": "잔존율 (KOSPI÷USD/KRW, 달러기준 피크 대비)",
+      "unit": "%",
+      "source": "computed",
+      "series_id": "RETENTION_RATE",
+      "source_url": null,
+      "value": 64.97858193926392,
+      "value_date": "2026-12-18",
+      "basis_date": "2026-12-18",
+      "derived_from": [
+        "kospi",
+        "usdkrw"
+      ],
+      "input_dates": {
+        "kospi": "2026-12-18",
+        "usdkrw": "2026-12-18"
+      },
+      "frequency": "D",
+      "indicator_id": "retention_rate",
+      "formula": "kospi_div_usdkrw",
+      "peak_date": "2026-06-22",
+      "fetched_at": "2026-12-18T01:36:32.989Z",
+      "week_change_pct": 1.2580600764405647,
+      "week_change_basis_date": "2026-12-11",
+      "date": "2026-12-18",
+      "lag_days": 0,
+      "lag_calendar": "FX+KRX",
+      "lag_calendar_days": 0
+    },
+    {
+      "axis": "market_signals",
+      "label": "원/달러 환율",
+      "unit": "KRW",
+      "source": "Yahoo Finance",
+      "series_id": "KRW=X",
+      "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
+      "value": 1341.78,
+      "value_date": "2026-12-18",
+      "fetched_at": "2026-12-18T01:36:32.989Z",
+      "frequency": "D",
+      "indicator_id": "usdkrw",
+      "week_change_pct": 1.196911208996988,
+      "week_change_basis_date": "2026-12-11",
+      "date": "2026-12-18",
+      "lag_days": 0,
+      "lag_calendar": "FX",
+      "lag_calendar_days": 0
+    },
+    {
+      "axis": "market_signals",
+      "label": "코스피",
+      "unit": "index",
+      "source": "Yahoo Finance",
+      "series_id": "^KS11",
+      "source_url": "https://finance.yahoo.com/quote/%5EKS11",
+      "value": 5189.41,
+      "value_date": "2026-12-18",
+      "fetched_at": "2026-12-18T01:36:32.989Z",
+      "frequency": "D",
+      "indicator_id": "kospi",
+      "week_change_pct": 2.470029147508411,
+      "week_change_basis_date": "2026-12-11",
+      "date": "2026-12-18",
+      "lag_days": 0,
+      "lag_calendar": "KRX",
+      "lag_calendar_days": 0
+    },
+    {
+      "axis": "market_signals",
+      "group": "bond",
+      "label": "미국 30년물 국채금리",
+      "unit": "%",
+      "source": "FRED",
+      "series_id": "DGS30",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "value": 5.3,
+      "value_date": "2026-12-16",
+      "fetched_at": "2026-12-18T01:36:32.989Z",
+      "frequency": "D",
+      "indicator_id": "us30y",
+      "week_change_pct": -0.18832391713747246,
+      "week_change_basis_date": "2026-12-09",
+      "date": "2026-12-16",
+      "lag_days": 1,
+      "lag_calendar": "US_GOV",
+      "lag_calendar_days": 2
+    },
+    {
+      "axis": "market_signals",
+      "label": "엔/달러 환율",
+      "unit": "JPY",
+      "source": "Yahoo Finance",
+      "series_id": "JPY=X",
+      "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
+      "value": 161.297,
+      "value_date": "2026-12-18",
+      "fetched_at": "2026-12-18T01:36:32.989Z",
+      "frequency": "D",
+      "indicator_id": "usdjpy",
+      "week_change_pct": -0.1627863100817208,
+      "week_change_basis_date": "2026-12-11",
+      "date": "2026-12-18",
+      "lag_days": 0,
+      "lag_calendar": "FX",
+      "lag_calendar_days": 0
+    }
+  ],
+  "points": [
+    {
+      "title": "AI 반도체 섹터 전반에 걸친 급등 랠리, 펀더멘털과 섹터 모멘텀이 혼재",
+      "body": "Micron(+21%), Broadcom(+20%), Marvell(+22%), Qualcomm(+11%)이 한 주간 동반 급등했다. Micron과 Broadcom은 실적 서프라이즈와 AI 매출 가이던스 상향(Broadcom 2027년 AI매출 전망 1,150억→1,250억 달러)이라는 명확한 펀더멘털 동인이 있었던 반면, Marvell과 Qualcomm의 상승은 자체 공시 없이 반도체 지수(+8.4%) 동반 상승과 Anthropic-Nvidia 자금조달 기대감 등 섹터 전반의 투기적 쏠림에 가까웠다. JPMorgan·BofA 등 투자은행의 연쇄적 목표주가 상향과 선호 종목 교체(NVIDIA→Broadcom)가 가속 요인으로 작용하며 AI 트레이드에 대한 쏠림이 재확인됐다.",
+      "axes": [
+        "market_signals",
+        "productivity_ai",
+        "us_investment"
+      ]
+    },
+    {
+      "title": "메모리 사이클 '피크아웃' 논쟁 속 Kioxia 극단적 변동성 지속",
+      "body": "Kioxia는 2조2천억엔 규모 사상 최대 자사주매입 발표(12/4)에도 불구하고 NAND 현물가 급락(1주일 -20.46%)과 Bernstein·JPMorgan의 목표주가 대폭 하향(16,333엔→8,300엔, 43,334엔→21,000엔)이 겹치며 10거래일 연속 평균 5%p 이상의 등락을 반복했다. 12/11 저점(8,750엔) 이후 12/17~18 재차 +10.3%, -10.6%의 급변동을 보이며 펀더멘털 호재가 가격을 방어하지 못하는 단기 미스매치가 뚜렷했다. 이는 AI 메모리 수요 기대와 공급 사이클 우려가 동시에 시장을 지배하고 있음을 시사한다.",
+      "axes": [
+        "market_signals",
+        "productivity_ai"
+      ]
+    },
+    {
+      "title": "Microsoft, 규제·보안·클라우드 장애 복합 악재로 주간 -11.4% 급락",
+      "body": "Microsoft는 EU가 Azure를 DMA 게이트키퍼로 지정(12/8, 시총 1,350억달러 증발)한 데 이어 Azure Storage·DNS 연쇄 장애(12/13~14), 활성 공격 취약점(CVE-2026-105519) 긴급 패치, 미 당국의 대중국 AI기술 접근 허용 여부 조사 등 다수의 외부발 악재가 한 주 동안 중첩됐다. 단일 실적 이슈가 아닌 규제·보안·지정학 리스크의 동시다발적 누적이라는 점에서, 빅테크에 대한 규제·안보 압력이 구조적으로 높아지고 있음을 보여준다.",
+      "axes": [
+        "market_signals",
+        "geopolitics"
+      ]
+    },
+    {
+      "title": "연준, 은행 집행조치 지속과 규제 기준값 현실화 추진 병행",
+      "body": "연준은 한 주간 Heritage State Bank 전직 직원 제재, BancFirst·Bank of Hawaii·Frost Bank 전직 임직원 제재, Peoples-Marion Bancorp 집행조치 종료 등 다수의 은행 감독 조치를 발표했다. 동시에 20개 이상의 고정 달러 기준값을 경제 변화에 맞춰 업데이트하는 규제 현실화 제안에 대한 의견 수렴을 개시해, 개별 기관 제재와 구조적 규제 정비를 병행하는 기조를 유지했다.",
+      "axes": [
+        "fed_policy"
+      ]
+    },
+    {
+      "title": "미국, 전방위 양자외교·제재 확대와 재정건전성 경고가 동시 진행",
+      "body": "국무부는 도미니카·부탄·바레인·케냐 등 축전 외교부터 베트남(2,000만달러 법집행 지원)·카자흐스탄·우즈베키스탄과의 전략산업 협력, 바하마 마약조직 17명 제재, 동남아 사이버사기 네트워크 제재까지 광범위한 양자 협력·제재를 동시다발적으로 전개했으며, TSMC(2,650억달러 누적투자)·보잉(750억달러 계약) 등 상업외교 성과도 부각됐다. 한편 CBO는 Social Security 신탁기금 고갈 시 구조적 재정적자가 불가피하다는 분석을 내놓아, 대외 영향력 확대 행보와 대조적으로 국내 재정건전성에 대한 경고음이 이어졌다.",
+      "axes": [
+        "geopolitics",
+        "us_investment",
+        "polarization"
+      ]
+    }
+  ]
+}
