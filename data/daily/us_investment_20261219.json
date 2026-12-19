@@ -1,0 +1,58 @@
+[
+  {
+    "id": "20261219_us_investment_01",
+    "date": "2026-12-18",
+    "axis": "us_investment",
+    "headline": "SEC rescinds Regulation NMS Rules 611 and 610(e), eliminating trade-through and locked market restrictions",
+    "facts": [
+      "SEC adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS on December 18, 2026",
+      "Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks",
+      "Rule 610(e) contains restrictions on locking and crossing quotes"
+    ],
+    "keywords": [
+      "규제완화",
+      "주식거래규칙",
+      "NMS",
+      "시장구조",
+      "미국증권거래위원회"
+    ],
+    "watchlist": [
+      "Market fragmentation risk following trade-through restriction removal",
+      "Impact on retail investor price protection",
+      "Potential increase in market volatility from eliminated quote-locking rules"
+    ],
+    "linked_axes": [
+      "market_signals",
+      "rates_fx"
+    ],
+    "source_url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+    "vault_pointer": null
+  },
+  {
+    "id": "20261219_us_investment_02",
+    "date": "2026-12-18",
+    "axis": "us_investment",
+    "headline": "SEC, IPO 및 후속공모 수익 증가 반영한 자본시장 통계 갱신 발표",
+    "facts": [
+      "SEC 경제·위험분석부(DERA)가 2026년 12월 18일 미국 자본시장 주요 부문별 갱신 통계 및 데이터 시각화 공표 (source: SEC Press Release 2026-135)",
+      "IPO 및 후속공모(follow-on offerings)를 통한 자금 조달 규모 증가 기록 (구체적 수치는 원문 발췌 부족)"
+    ],
+    "keywords": [
+      "IPO 자금조달",
+      "자본시장 통계",
+      "미국 투자시장",
+      "증권공모",
+      "DERA"
+    ],
+    "linked_axes": [
+      "market_signals",
+      "rates_fx"
+    ],
+    "watchlist": [
+      "IPO 증가가 기업 펀더멘털 개선 vs. 단순 유동성 반영인지 추적 필요",
+      "후속공모 증가가 기존 상장사 자본조달 수요 압력 신호인지 확인"
+    ],
+    "vault_pointer": "sec/press-releases/2026-135",
+    "source_url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings"
+  }
+]
