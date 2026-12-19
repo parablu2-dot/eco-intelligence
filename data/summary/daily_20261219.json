@@ -1,0 +1,150 @@
+{
+  "type": "daily",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T01:41:02.515Z",
+  "axis_counts": {
+    "geopolitics": 9,
+    "polarization": 3,
+    "fed_policy": 0,
+    "productivity_ai": 1,
+    "us_investment": 2,
+    "rates_fx": 0,
+    "commodities_energy": 0,
+    "market_signals": 0
+  },
+  "key_indicators": [
+    {
+      "axis": "market_signals",
+      "label": "잔존율 (KOSPI÷USD/KRW, 달러기준 피크 대비)",
+      "unit": "%",
+      "source": "computed",
+      "series_id": "RETENTION_RATE",
+      "source_url": null,
+      "value": 64.97858193926392,
+      "value_date": "2026-12-18",
+      "basis_date": "2026-12-18",
+      "derived_from": [
+        "kospi",
+        "usdkrw"
+      ],
+      "input_dates": {
+        "kospi": "2026-12-18",
+        "usdkrw": "2026-12-18"
+      },
+      "frequency": "D",
+      "indicator_id": "retention_rate",
+      "formula": "kospi_div_usdkrw",
+      "peak_date": "2026-06-22",
+      "fetched_at": "2026-12-18T01:36:32.989Z",
+      "week_change_pct": 1.2580600764405647,
+      "week_change_basis_date": "2026-12-11",
+      "date": "2026-12-18",
+      "lag_days": 0,
+      "lag_calendar": "FX+KRX",
+      "lag_calendar_days": 0
+    },
+    {
+      "axis": "market_signals",
+      "label": "원/달러 환율",
+      "unit": "KRW",
+      "source": "Yahoo Finance",
+      "series_id": "KRW=X",
+      "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
+      "value": 1341.78,
+      "value_date": "2026-12-18",
+      "fetched_at": "2026-12-18T01:36:32.989Z",
+      "frequency": "D",
+      "indicator_id": "usdkrw",
+      "week_change_pct": 1.196911208996988,
+      "week_change_basis_date": "2026-12-11",
+      "date": "2026-12-18",
+      "lag_days": 0,
+      "lag_calendar": "FX",
+      "lag_calendar_days": 0
+    },
+    {
+      "axis": "market_signals",
+      "label": "코스피",
+      "unit": "index",
+      "source": "Yahoo Finance",
+      "series_id": "^KS11",
+      "source_url": "https://finance.yahoo.com/quote/%5EKS11",
+      "value": 5189.41,
+      "value_date": "2026-12-18",
+      "fetched_at": "2026-12-18T01:36:32.989Z",
+      "frequency": "D",
+      "indicator_id": "kospi",
+      "week_change_pct": 2.470029147508411,
+      "week_change_basis_date": "2026-12-11",
+      "date": "2026-12-18",
+      "lag_days": 0,
+      "lag_calendar": "KRX",
+      "lag_calendar_days": 0
+    },
+    {
+      "axis": "market_signals",
+      "group": "bond",
+      "label": "미국 30년물 국채금리",
+      "unit": "%",
+      "source": "FRED",
+      "series_id": "DGS30",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "value": 5.3,
+      "value_date": "2026-12-16",
+      "fetched_at": "2026-12-18T01:36:32.989Z",
+      "frequency": "D",
+      "indicator_id": "us30y",
+      "week_change_pct": -0.18832391713747246,
+      "week_change_basis_date": "2026-12-09",
+      "date": "2026-12-16",
+      "lag_days": 1,
+      "lag_calendar": "US_GOV",
+      "lag_calendar_days": 2
+    },
+    {
+      "axis": "market_signals",
+      "label": "엔/달러 환율",
+      "unit": "JPY",
+      "source": "Yahoo Finance",
+      "series_id": "JPY=X",
+      "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
+      "value": 161.297,
+      "value_date": "2026-12-18",
+      "fetched_at": "2026-12-18T01:36:32.989Z",
+      "frequency": "D",
+      "indicator_id": "usdjpy",
+      "week_change_pct": -0.1627863100817208,
+      "week_change_basis_date": "2026-12-11",
+      "date": "2026-12-18",
+      "lag_days": 0,
+      "lag_calendar": "FX",
+      "lag_calendar_days": 0
+    }
+  ],
+  "points": [
+    {
+      "title": "미국, 쿠바·이란 제재망 동시 강화 — 에너지·금융 네트워크 정조준",
+      "body": "국무부는 E.O.14404에 근거해 쿠바 중앙은행 소유 HAVIN BANK 등 16개 금융·제조·에너지 개체를 제재했고, 그중 EPEP OCCIDENTE는 러시아 Zarubezhneft와의 유전 공동개발로 지목됐다. 동시에 'Operation Economic Outcast' 캠페인 하에 이란 석유·석화 거래 관련 11개+8개 개체도 제재돼, 적대국 에너지 수익원 차단이라는 공통 전략이 뚜렷하다. 외국 금융기관 대상 2차 제재 경고는 글로벌 금융권에 파급 리스크를 더한다.",
+      "axes": [
+        "geopolitics",
+        "commodities_energy"
+      ]
+    },
+    {
+      "title": "미국의 아프리카·중동 경제외교 공세 — 투자·항공·자원 패키지 동시 전개",
+      "body": "모리셔스 US-Africa Business Summit에서 전년 대비 19억 달러 증가한 59억 달러 규모 투자·거래가 체결됐고, 해저케이블·LNG터미널·구리코발트 정제소 등 에너지·자원 인프라에 집중됐다. 동시에 에스와티니·짐바브웨와 오픈스카이즈 협정(140·141번째 파트너)을 체결하고 니제르·카타르와도 에너지·광물·안정성 협력을 강조, 아프리카·중동을 향한 다층적 경제외교가 동시다발적으로 전개되고 있다.",
+      "axes": [
+        "geopolitics",
+        "us_investment"
+      ]
+    },
+    {
+      "title": "미 규제기관 엇갈린 시그널 — SEC 시장완화 vs CBO 예측오차 노출",
+      "body": "SEC는 Reg NMS Rule 611·610(e)를 폐지해 trade-through 및 locked market 규제를 철폐, 시장구조 완화와 IPO·후속공모 자금조달 증가 통계를 동시에 발표하며 자본시장 활성화 신호를 보냈다. 반면 CBO는 2026 회계연도 전망에서 세수를 5% 과소추정하고 적자를 GDP대비 0.7%p 과대전망했음을 자인, 재정정책 신뢰성에 대한 의문이 투자환경 평가에 변수로 작용할 수 있다.",
+      "axes": [
+        "us_investment",
+        "polarization"
+      ]
+    }
+  ]
+}
