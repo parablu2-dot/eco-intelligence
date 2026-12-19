@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T01:44:29.831Z",
+  "generated_at": "2026-12-19T00:10:53.306Z",
   "counts": {
-    "geopolitics": 463,
+    "geopolitics": 472,
     "polarization": 356,
     "fed_policy": 91,
     "productivity_ai": 62,
@@ -11,6 +11,288 @@
     "market_signals": 334
   },
   "notes": [
+    {
+      "id": "20261219_geopolitics_09",
+      "date": "2026-12-18",
+      "axis": "geopolitics",
+      "headline": "미국, 니제르 공화국 68주년 기념식에서 경제·에너지·광물 협력 강조",
+      "facts": [
+        "니제르 공화국 68주년 기념일: 2026년 12월 18일 (미 국무부 발표)",
+        "마르코 루비오 국무장관 발표 (2026년 12월 18일)",
+        "미국이 강조한 협력 분야: 무역·투자, 에너지, 중요 광물(critical minerals), 테러 대응"
+      ],
+      "watchlist": [
+        "니제르의 중요 광물 채광 권리 경쟁 (중국·러시아 등과의 지정학적 경합)",
+        "사헬 지역 테러 조직 대응의 미 군사 개입 확대 가능성",
+        "니제르 에너지 인프라 투자의 구체적 규모 및 타이밍 미정"
+      ],
+      "keywords": [
+        "니제르",
+        "광물 자원",
+        "에너지 협력",
+        "테러 대응",
+        "미국 무역 정책"
+      ],
+      "linked_axes": [
+        "commodities_energy",
+        "us_investment"
+      ],
+      "vault_pointer": "state.gov/releases/2026-12-18/niger-national-day",
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/niger-national-day/"
+    },
+    {
+      "id": "20261219_geopolitics_08",
+      "date": "2026-12-18",
+      "axis": "geopolitics",
+      "headline": "미국-카타르 55년 협력 관계 강화 선언, 중동 안정성 협력 확대 의지",
+      "facts": [
+        "미국과 카타르 간 상업적 관계 역사 55년 (Secretary of State Marco Rubio 발표, 2026-12-18)",
+        "카타르 국경일 기념 미 국무부 공식 성명 발표 (2026-12-18)",
+        "협력 분야: 에너지, 기술, 투자, 중동 안정성 (Secretary Rubio 성명)"
+      ],
+      "keywords": [
+        "미국-카타르 관계",
+        "중동 외교",
+        "에너지 협력",
+        "방위 동맹",
+        "지역 안정성"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "commodities_energy"
+      ],
+      "watchlist": [
+        "카타르 에너지 협력 범위 확대 가능성 (LNG, 신재생에너지)",
+        "미-카타르 방위 협력 심화 추이 모니터링",
+        "중동 지역 긴장 상황이 양국 관계에 미치는 영향"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/qatar-national-day-2/",
+      "vault_pointer": null
+    },
+    {
+      "id": "20261219_geopolitics_07",
+      "date": "2026-12-18",
+      "axis": "geopolitics",
+      "headline": "미국, 쿠바 정권의 금융·제조·에너지 네트워크 11개 기업·5명 추가 제재",
+      "facts": [
+        "2026년 12월 18일 미 국무부, 쿠바 정권 관련 11개 기업·5명 추가 제재 발표 (Executive Order 14404 근거)",
+        "HAVIN BANK: 영국 기반 쿠바중앙은행 다수 소유 금융기관, 1989년 4월 10일 최초 지정 이후 재지정",
+        "HAVIN BANK 임직원 4명 추가 제재: Gustavo Renan Roca Sanchez(회장, 2000년 11월부터 보직), Yuri Corona Chavez(2020년부터 이사), Roy Luis Recio Carbajal(최소 2018년부터 CEO 겸 이사), Iltaph Khaliq(런던 거주, 2024년 3월부터 독립 이사)",
+        "쿠바 금융서비스 기업 5개 제재: MULTISERF(채무추심 등 금융자문), MULTISERF TRADE SA(파나마 자회사, 2026년 3월 설립), INTERAUDIT SA, CONSULTORIA ECONOMICA CANEC SA, CENTRO INTERNACIONAL DE LA HABANA SA",
+        "쿠바 제조 기업 2개 제재: EMPRESA MECANICA DE TRANSFORMADO DEL ACERO(EMTA·산업설비 제조), EMPRESA DE PRODUCCIONES MECANICAS FABRIC AGUILAR NORIEGA(중부 쿠바 대형 중공업 플랜트 운영)",
+        "쿠바 에너지 기업 3개 제재: ALBUS SA(중국산 태양광패널 수입 도매), SUMAI SA(2025년 중국 합작사, 하바나·올긴·카마구에이 매장 운영), EPEP OCCIDENTE(CUPET 자회사, 쿠바 석유 채굴의 60% 이상 운영, 러시아 Zarubezhneft와 Boca de Jaruco 유전 공동개발)",
+        "제재 위반 시 미국 거주 개인·기업 및 외국 개인에 민사·형사 처벌; 외국 금융기관에 2차 제재 가능",
+        "OFAC 고발자 프로그램: 100만 달러 이상 과태료로 귀결되는 위반 정보 제공 시 보상 대상"
+      ],
+      "keywords": [
+        "쿠바 제재",
+        "금융 네트워크 제재",
+        "중국-쿠바 에너지",
+        "러시아-쿠바 석유",
+        "OFAC 지정",
+        "Executive Order 14404"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "commodities_energy"
+      ],
+      "vault_pointer": "us-state-dept/releases/2026-12-18_cuba-sanctions-factsheet.txt",
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers-fact-sheet/",
+      "watchlist": [
+        "중국산 태양광패널을 통한 쿠바 에너지 제재 우회 경로 확대 여부 모니터링",
+        "러시아 국영 석유회사 Zarubezhneft와의 쿠바 석유 개발 협력 심화 추이",
+        "파나마·영국 등 제3국 금융허브를 통한 쿠바 자산 은폐 메커니즘 추적",
+        "OFAC 2차 제재 발동 대상 외국 금융기관 리스트 확대 가능성"
+      ]
+    },
+    {
+      "id": "20261219_geopolitics_06",
+      "date": "2026-12-18",
+      "axis": "geopolitics",
+      "headline": "미국, U.S.-Africa 비즈니스 서밋에서 59억 달러 규모 상업 거래 및 투자 약정 발표",
+      "facts": [
+        "2026년 12월 6~9일 모리셔스 포트루이에서 18차 U.S.-Africa Business Summit 개최",
+        "2,600명 이상의 미국·아프리카 공공·민간 부문 지도자 참석 (미국 기업 101개, 아프리카 기업 500개)",
+        "30개 아프리카 국가에서 47명의 장관 참석, 4명의 국가 원수 참석",
+        "총 59억 달러 규모의 신규 거래·투자·금융 약정 확보 (전년도 대비 19억 달러 증가)",
+        "Google·Emtel·Mauritius Telecom, 모리셔스 아프리카-아시아 해저 케이블에 2억 달러 투자 발표",
+        "Weldy Lamont-기니 정부, EXIM 10억 달러 관심 표명을 통해 송배전선 및 변전소 개발 계약 체결",
+        "Nant Power·시에라리온 정부, 3억 달러 규모 LNG 수입 터미널 개발 협약 체결 (20년 특허권, 예상 미국 LNG 수출 90억 달러)",
+        "Anzana Electric Group-Absa Bank, 잠비아 수력발전 프로젝트에 최대 8,000만 달러 금융 약정 (First Quantum Minerals 구리 광산 전력 공급)",
+        "DFC·USTDA, 콩고민주공화국 Buenassa Resources 구리·코발트 정제소에 830만 달러 이상 투자 약정 (DFC 500만 달러, USTDA 330만 달러 이상)"
+      ],
+      "keywords": [
+        "미-아프리카 경제 협력",
+        "상업 외교",
+        "에너지·광물 인프라",
+        "디지털 연결성",
+        "지정학적 경쟁"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "commodities_energy"
+      ],
+      "watchlist": [
+        "중국·러시아의 아프리카 경제 영향력 확대에 대한 미국의 견제 전략 강도",
+        "LNG·코발트 등 전략적 광물 공급망 확보 경쟁 심화",
+        "서아프리카 정치 불안정성(쿠데타·분쟁)이 인프라 투자 완성도에 미치는 위험"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-announces-5-9-billion-in-commercial-deals-and-commitments-at-the-u-s-africa-business-summit/",
+      "vault_pointer": null
+    },
+    {
+      "id": "20261219_geopolitics_05",
+      "date": "2026-12-18",
+      "axis": "geopolitics",
+      "headline": "미 국무부, 온라인 기반 폭력극단주의 조직 MMC를 테러조직으로 지정",
+      "facts": [
+        "2026년 12월 18일 미 국무부가 Maniac Murder Cult(MMC)를 Foreign Terrorist Organization(FTO) 및 Specially Designated Global Terrorist(SDGT)로 지정 (Secretary of State Marco Rubio 발표)",
+        "MMC 지도자가 2026년 5월 뉴욕시 새해 전야 대량 살상 테러 계획(독 묻힌 사탕 배포)으로 15년 징역형 선고",
+        "2025년 MMC가 17세 소년을 선동하여 테네시주 내슈빌 학교 총격 사건 발생",
+        "지정은 Immigration and Nationality Act 219조와 Executive Order 13224에 근거하며 Federal Register 발표 시점부터 효력 발생"
+      ],
+      "keywords": [
+        "테러조직 지정",
+        "온라인 극단주의",
+        "미국 홈랜드 보안",
+        "니힐리즘 폭력",
+        "아동 선동",
+        "디지털 테러"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "polarization"
+      ],
+      "watchlist": [
+        "온라인 플랫폼의 NVE 모집/선동 메커니즘의 확대 가능성",
+        "미성년자 표적화 극단화 추세의 국제적 확산",
+        "정부의 온라인 테러 콘텐츠 규제 강화에 따른 言論自由 갈등"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/terrorist-designation-of-maniac-murder-cult/"
+    },
+    {
+      "id": "20261219_geopolitics_04",
+      "date": "2026-12-18",
+      "axis": "geopolitics",
+      "headline": "미국, 아프리카 항공협약 확대 추진 — 에스와티니·짐바브웨와 오픈 스카이즈 협정 체결",
+      "facts": [
+        "2026년 12월 7-11일 적도기니 말라보에서 ICAO 항공서비스협상회의(ICAN2026) 개최, 65개국(아프리카 36개국 포함) 참석",
+        "미국 대표단이 에스와티니, 짐바브웨와 오픈 스카이즈 협정 서명 (각각 미국의 140번째, 141번째 파트너)",
+        "에스와티니, 짐바브웨가 아프리카 내 미국 오픈 스카이즈 파트너 중 각각 32번째, 33번째 국가로 위상",
+        "콩고민주공화국, 나이지리아와 협의록(Record of Discussion) 체결",
+        "미국 대표단장: 국무부 국제항공담당관 Mary Brett Rogers-Springs (국무부·교통부·상무부 대표 포함)"
+      ],
+      "keywords": [
+        "오픈 스카이즈",
+        "항공협정",
+        "아프리카 시장 개방",
+        "미국 항공외교",
+        "지역 연결성"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "market_signals"
+      ],
+      "watchlist": [
+        "아프리카 항공시장 자유화에 따른 중국 항공사 진출 경쟁 심화 가능성",
+        "협정 체결국의 국내 항공사 보호 압력 및 이행 지연 리스크",
+        "서아프리카(나이지리아) 대형 시장 협상의 진행 속도 불확실성"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/strengthening-u-s-open-skies-civil-aviation-partnerships-in-africa/"
+    },
+    {
+      "id": "20261219_geopolitics_03",
+      "date": "2026-12-18",
+      "axis": "geopolitics",
+      "headline": "미 국무부, 우주 관련 수출통제 현대화: USML 카테고리 IV·XV 개정으로 상용우주산업 규제 완화",
+      "facts": [
+        "2026년 12월 18일 미 국무부가 ITAR(국제무기거래규정) 개정 최종규칙 발표 (국방부·상무부 공동)",
+        "위성 분리·방출 메커니즘, 자율 충돌회피, 협력 도킹, 궤도상 검사·수리 등 7개 항목 USML에서 제거",
+        "NASA 프로젝트 5개(루나 게이트웨이, 화성표본반환, Nancy Grace Roman Telescope, Orion, Space Reactor-1 Freedom) 허가 불필요 대상 지정",
+        "상무부 상업통제목록(CCL)으로 이관된 항목들은 더 제한적 통제 적용 가능성",
+        "트럼프 행정부 행정명령 14268(Foreign Defense Sales 개혁) 지원 정책으로 명시"
+      ],
+      "keywords": [
+        "우주 수출통제",
+        "ITAR 개정",
+        "상용우주산업",
+        "지정학적 경쟁",
+        "군사기술 완화"
+      ],
+      "linked_axes": [
+        "fed_policy",
+        "us_investment"
+      ],
+      "watchlist": [
+        "중국·러시아의 미국 우주기술 접근 경로 변화 모니터링 필요",
+        "상무부 CCL 편입 항목의 재수출 통제 실제 집행 수준 불명확",
+        "동맹국(한·일·유럽)의 우주산업 협력 조건 변화에 따른 대응 전략 필요"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/modernizing-u-s-space-related-export-controls-updates-to-categories-iv-and-xv-of-the-u-s-munitions-list-usml/"
+    },
+    {
+      "id": "20261219_geopolitics_02",
+      "date": "2026-12-18",
+      "axis": "geopolitics",
+      "headline": "미국, 이란 석유·석화 제품 거래 관련 개인·기업 11개 대상 제재 단행",
+      "facts": [
+        "2026년 12월 18일 미국 국무부, 이란 석유 및 석화 제품 거래 관련 행위자 대상 제재 실시 (State Department Spokesman Thomas Pigott 발표)",
+        "제재 대상: 세관중개인 1명, 해운 에이전트 1명, 선박 관리회사 2개, 개인 3명, 차단 자산 지정 선박 1척 (State Department)",
+        "추가 제재: 이란산 석유 및 석화 제품 거래 연관 기업 8개, 개인 1명 (State Department)",
+        "법적 근거: 행정명령(Executive Order) 13846에 따른 이란 제재 재개",
+        "제재 캠페인명: 'Operation Economic Outcast' (이란 정권의 경제적 생명선 단절을 목표로 하는 정부 차원의 종합 캠프)"
+      ],
+      "keywords": [
+        "이란 제재",
+        "석유 금수",
+        "지정학적 경제 압박",
+        "Operation Economic Outcast",
+        "테러 자금 차단"
+      ],
+      "linked_axes": [
+        "commodities_energy",
+        "market_signals"
+      ],
+      "watchlist": [
+        "이란 석유 거래 네트워크의 우회 경로 발굴 및 대체 중개자 등장 가능성",
+        "한국 등 대이란 에너지 거래 기업의 간접 제재 연쇄 리스크",
+        "중국·러시아의 대이란 경제 지원 확대 여부"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/"
+    },
+    {
+      "id": "20261219_geopolitics_01",
+      "date": "2026-12-18",
+      "axis": "geopolitics",
+      "headline": "미국, 쿠바 정권의 금융·산업·에너지 부문 촉진자 16개 개체 제재 (Executive Order 14404)",
+      "facts": [
+        "2026년 12월 18일 국무장관 Marco Rubio, Executive Order 14404에 따라 쿠바 관련 제재 발표",
+        "제재 대상: 개인 5명, 기업/기관 11개 (합계 16개 타겟)",
+        "금융서비스 부문 11개 타겟 포함 — UK 기반 중앙은행 소유 은행 및 경영진",
+        "산업 제조 부문 국영 기업 2개",
+        "에너지 부문 기업 3개 — 그 중 1개는 러시아의 쿠바 에너지 투자 중개 역할",
+        "법적 근거: E.O. 14404 (쿠바 억압 책임자 및 미국 국가안보 위협자 제재), E.O. 14380 (쿠바 정부 위협 대응), National Security Presidential Memorandum 5"
+      ],
+      "keywords": [
+        "쿠바 제재",
+        "금융 채널 차단",
+        "미국-쿠바 관계",
+        "러시아-쿠바 협력",
+        "트럼프 행정부",
+        "지정학적 압박"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "rates_fx",
+        "polarization"
+      ],
+      "watchlist": [
+        "러시아의 쿠바 에너지 부문 투자 규모 및 추이 추적 필요",
+        "UK 기반 은행의 제재 이행 메커니즘 및 글로벌 금융망 파급 효과",
+        "쿠바 정권의 대체 금융 채널 모색 가능성 (중국, 베네수엘라 등)"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/"
+    },
     {
       "id": "20261218_market_signals_05",
       "date": "2026-12-18",
