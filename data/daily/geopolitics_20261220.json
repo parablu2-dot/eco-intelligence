@@ -1,0 +1,60 @@
+[
+  {
+    "id": "20261220_geopolitics_01",
+    "date": "2026-12-19",
+    "axis": "geopolitics",
+    "headline": "미국, 일본의 개정된 3대 전략문서 채택 환영 — 인도태평양 안보 강화",
+    "facts": [
+      "일본이 국가안보전략, 국방전략, 방위력정비계획의 3대 전략문서를 개정 채택 (2026년 12월 19일, 미국무부 발표)",
+      "미국은 일본의 국방력 강화를 '지역 안보 책임 증대'로 평가",
+      "도미니크 피곳(Thomas \"Tommy\" Pigott) 미국무부 대변인이 성명 발표"
+    ],
+    "keywords": [
+      "미-일 동맹",
+      "국방력 증강",
+      "인도태평양 전략",
+      "지역 억지력",
+      "고이시 다카이치 총리"
+    ],
+    "linked_axes": [
+      "us_investment",
+      "market_signals"
+    ],
+    "watchlist": [
+      "일본의 방위비 증액 규모 및 구체적 군사 현대화 내용 미공개",
+      "중국·러시아의 대응 입장 모니터링 필요",
+      "트럼프 행정부의 동맹국 방위비 부담 요구와의 연계 가능성"
+    ],
+    "vault_pointer": "geopolitics/2026/12/us-japan-alliance-strategic-documents.md",
+    "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/"
+  },
+  {
+    "id": "20261220_geopolitics_02",
+    "date": "2026-12-19",
+    "axis": "geopolitics",
+    "headline": "트럼프 행정부, 소말리아 난민 수천 명 추방 결정 — 테러 위협·복지 사기 이유",
+    "facts": [
+      "2026년 12월 18일 Secretary Marco Rubio가 Immigration and Nationality Act 권한을 사용하여 미국 입국 소말리아 난민 중 lawful permanent resident status를 획득하지 못한 자들의 추방을 결정 (source: U.S. Department of State)",
+      "Proclamation 10949 (2025년)에서 소말리아 영토에서 발생하는 지속적 테러 위협 명시 (source: 동 성명)",
+      "소말리아 난민이 연방 복지를 과도하게 수령하고 있으며, 소말리아 거주 사기 혐의자들이 취득한 공공혜택 수익이 소말리아로 송금되는 패턴 적시 (source: 동 성명, 구체 수치 미제시)"
+    ],
+    "keywords": [
+      "소말리아 난민 추방",
+      "테러 위협",
+      "복지 사기",
+      "트럼프 행정부",
+      "국가안보",
+      "이민정책"
+    ],
+    "linked_axes": [
+      "us_investment",
+      "polarization"
+    ],
+    "watchlist": [
+      "추방 규모 및 실행 일정 미상 — DHS 운영 세부사항 미공개",
+      "소말리아 정부와의 협력 가능성 — 대량 추방 수용 외교적 조건 불명",
+      "국내 이민 정책 갈등 심화 추적 필요"
+    ],
+    "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/"
+  }
+]
