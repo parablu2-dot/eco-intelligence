@@ -1,6 +1,6 @@
 {
   "axis": "commodities_energy",
-  "last_run_at": "2026-12-19T01:19:39.668Z",
+  "last_run_at": "2026-12-20T01:00:05.362Z",
   "sources": [
     {
       "name": "EIA - Today in Energy",
@@ -8,7 +8,7 @@
       "items": null,
       "fresh": 0,
       "error": "HTTP 403",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_ok_at": "2026-12-18T01:30:06.221Z",
       "last_fresh_at": "2026-12-18T01:30:06.221Z"
     }
