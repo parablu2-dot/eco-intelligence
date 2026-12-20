@@ -1,15 +1,15 @@
 {
   "axis": "productivity_ai",
-  "last_run_at": "2026-12-19T00:55:06.401Z",
+  "last_run_at": "2026-12-20T00:09:30.142Z",
   "sources": [
     {
       "name": "NIST - News",
       "ok": true,
       "items": 40,
-      "fresh": 1,
+      "fresh": 0,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-19T00:55:06.401Z",
+      "last_ok_at": "2026-12-20T00:09:30.142Z",
       "last_fresh_at": "2026-12-19T00:55:06.401Z"
     }
   ]
