@@ -1,14 +1,26 @@
 {
-  "generated_at": "2026-12-19T01:40:44.073Z",
+  "generated_at": "2026-12-20T01:25:38.823Z",
   "status": "warn",
   "fail_count": 0,
-  "warn_count": 1,
+  "warn_count": 3,
   "checks": [
     {
       "level": "warn",
       "area": "crawl",
       "target": "commodities_energy",
-      "message": "EIA - Today in Energy 연속 1회 실패: HTTP 403"
+      "message": "EIA - Today in Energy 연속 2회 실패: HTTP 403"
+    },
+    {
+      "level": "warn",
+      "area": "indicators",
+      "target": "commodities_energy:WTI 원유 현물가",
+      "message": "WTI 원유 현물가 수집 실패 (EIA)"
+    },
+    {
+      "level": "warn",
+      "area": "indicators",
+      "target": "commodities_energy:헨리허브 천연가스 현물가",
+      "message": "헨리허브 천연가스 현물가 수집 실패 (EIA)"
     }
   ]
 }

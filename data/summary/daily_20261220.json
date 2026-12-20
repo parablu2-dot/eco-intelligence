@@ -1,0 +1,148 @@
+{
+  "type": "daily",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T01:25:53.994Z",
+  "axis_counts": {
+    "geopolitics": 2,
+    "polarization": 0,
+    "fed_policy": 0,
+    "productivity_ai": 0,
+    "us_investment": 0,
+    "rates_fx": 0,
+    "commodities_energy": 0,
+    "market_signals": 2
+  },
+  "key_indicators": [
+    {
+      "axis": "market_signals",
+      "label": "잔존율 (KOSPI÷USD/KRW, 달러기준 피크 대비)",
+      "unit": "%",
+      "source": "computed",
+      "series_id": "RETENTION_RATE",
+      "source_url": null,
+      "value": 64.6346713154061,
+      "value_date": "2026-12-18",
+      "basis_date": "2026-12-18",
+      "derived_from": [
+        "kospi",
+        "usdkrw"
+      ],
+      "input_dates": {
+        "kospi": "2026-12-18",
+        "usdkrw": "2026-12-19"
+      },
+      "frequency": "D",
+      "indicator_id": "retention_rate",
+      "formula": "kospi_div_usdkrw",
+      "peak_date": "2026-06-22",
+      "fetched_at": "2026-12-20T01:14:19.212Z",
+      "week_change_pct": 0.7221339055051681,
+      "week_change_basis_date": "2026-12-11",
+      "date": "2026-12-18",
+      "lag_days": 0,
+      "lag_calendar": "FX+KRX",
+      "lag_calendar_days": 2
+    },
+    {
+      "axis": "market_signals",
+      "label": "원/달러 환율",
+      "unit": "KRW",
+      "source": "Yahoo Finance",
+      "series_id": "KRW=X",
+      "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
+      "value": 1347,
+      "value_date": "2026-12-19",
+      "fetched_at": "2026-12-20T01:14:19.212Z",
+      "frequency": "D",
+      "indicator_id": "usdkrw",
+      "week_change_pct": 1.5906030783876237,
+      "week_change_basis_date": "2026-12-11",
+      "date": "2026-12-19",
+      "lag_days": 0,
+      "lag_calendar": "FX",
+      "lag_calendar_days": 1
+    },
+    {
+      "axis": "market_signals",
+      "label": "코스피",
+      "unit": "index",
+      "source": "Yahoo Finance",
+      "series_id": "^KS11",
+      "source_url": "https://finance.yahoo.com/quote/%5EKS11",
+      "value": 5150.48,
+      "value_date": "2026-12-18",
+      "fetched_at": "2026-12-20T01:14:19.212Z",
+      "frequency": "D",
+      "indicator_id": "kospi",
+      "week_change_pct": 1.701317822962358,
+      "week_change_basis_date": "2026-12-11",
+      "date": "2026-12-18",
+      "lag_days": 0,
+      "lag_calendar": "KRX",
+      "lag_calendar_days": 2
+    },
+    {
+      "axis": "market_signals",
+      "group": "bond",
+      "label": "미국 30년물 국채금리",
+      "unit": "%",
+      "source": "FRED",
+      "series_id": "DGS30",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "value": 5.38,
+      "value_date": "2026-12-17",
+      "fetched_at": "2026-12-20T01:14:19.212Z",
+      "frequency": "D",
+      "indicator_id": "us30y",
+      "week_change_pct": 1.5094339622641524,
+      "week_change_basis_date": "2026-12-10",
+      "date": "2026-12-17",
+      "lag_days": 1,
+      "lag_calendar": "US_GOV",
+      "lag_calendar_days": 3
+    },
+    {
+      "axis": "market_signals",
+      "label": "엔/달러 환율",
+      "unit": "JPY",
+      "source": "Yahoo Finance",
+      "series_id": "JPY=X",
+      "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
+      "value": 161.779,
+      "value_date": "2026-12-18",
+      "fetched_at": "2026-12-20T01:14:19.212Z",
+      "frequency": "D",
+      "indicator_id": "usdjpy",
+      "week_change_pct": 0.13555486798445865,
+      "week_change_basis_date": "2026-12-11",
+      "date": "2026-12-18",
+      "lag_days": 0,
+      "lag_calendar": "FX",
+      "lag_calendar_days": 2
+    }
+  ],
+  "points": [
+    {
+      "title": "AI 반도체주 동반 급등 — 실적 호조에 미중 수출완화 기대까지 가세",
+      "body": "브로드컴은 12/9 실적에서 AI 반도체 매출이 전년比 245% 급증했고 AI 매출 전망을 1250억 달러로 상향하며 6거래일 만에 20% 급등했고, 마벨 역시 AWS 광커넥티비티 계약과 BofA·모건스탠리의 투자의견 상향으로 전주 대비 17.7% 뛰었다. 두 종목 모두 12/17 반도체 섹터 전반(33개 중 32개 상승)의 동반 랠리에 올라탔는데, 이는 미국의 대중국 반도체 수출 완화 가능성 보도가 촉발한 것으로 펀더멘털과 지정학적 기대가 뒤섞인 복합 동인이다.",
+      "axes": [
+        "market_signals",
+        "geopolitics"
+      ]
+    },
+    {
+      "title": "미국, 일본 군사력 강화 문서 환영 — 인도태평양 안보축 재확인",
+      "body": "미국무부는 일본의 국가안보전략·국방전략·방위력정비계획 개정 채택을 '지역 안보 책임 증대'로 평가하며 공식 환영 성명을 냈다. 이는 미중 기술·반도체 공급망 긴장이 이어지는 가운데 아시아태평양 동맹 구조를 재확인하는 신호로 읽힌다.",
+      "axes": [
+        "geopolitics"
+      ]
+    },
+    {
+      "title": "소말리아 난민 대량 추방 결정 — 테러·복지사기 명분",
+      "body": "루비오 국무장관은 영주권을 취득하지 못한 소말리아 난민 수천 명에 대해 이민국적법 권한으로 추방을 결정했으며, 근거로 2025년 선언문상의 테러 위협과 복지 과다수령·해외송금 의혹을 명시했다. 구체적 수치는 제시되지 않아 정책의 실질 규모와 근거는 추가 확인이 필요하다.",
+      "axes": [
+        "geopolitics"
+      ]
+    }
+  ]
+}
