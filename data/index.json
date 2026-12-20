@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:00:05.661Z",
+  "generated_at": "2026-12-20T01:24:29.506Z",
   "counts": {
     "geopolitics": 474,
     "polarization": 359,
@@ -8,9 +8,66 @@
     "us_investment": 89,
     "rates_fx": 56,
     "commodities_energy": 70,
-    "market_signals": 334
+    "market_signals": 336
   },
   "notes": [
+    {
+      "id": "20261220_market_signals_02",
+      "date": "2026-12-20",
+      "axis": "market_signals",
+      "headline": "Marvell(MRVL) 주가, 2026-12-18 기준 전주 대비 17.7% 급등 (종가 $175.20)",
+      "facts": [
+        "Marvell Technology(MRVL)는 2026년 12월 18일 기준 전주 대비 17.69% 상승해 종가 $175.20을 기록했다 (출처: Longbridge Weekly Recap, longbridge.com).",
+        "2026년 12월 16일 Bank of America가 MRVL을 Buy로 업그레이드하며 목표주가 $200을 제시했고, 이는 Lumentum 인수 발표 후 약 40% 급락을 과잉반응으로 평가한 데 따른 것이다 (출처: Kalkine, kalkine.com).",
+        "같은 날 Morgan Stanley도 Marvell의 확장되는 커스텀 AI 실리콘 파이프라인을 근거로 투자의견을 상향했다 (출처: finexus.net, 'Marvell's AI‑Silicon Upgrade Sparks a Justified Surge').",
+        "2026년 12월 17일 Marvell은 Amazon Web Services(AWS)와의 대형 광(optical) 커넥티비티 계약 소식에 시간외 거래에서 11% 급등해 $176.69를 기록했다 (출처: finexus.net, 'Marvell's AWS Win Fuels a 12% Surge').",
+        "2026년 12월 17일 CNBC가 보도한 신화통신(Xinhua) 발 미국의 대중국 반도체 수출 완화 가능성 뉴스로 반도체 섹터 전반이 랠리했고 Marvell은 8.52% 상승해 $172.71을 기록했다 (출처: pivotnews.ai).",
+        "2026년 12월 2일 발표된 3분기 실적에서 매출 $3.155billion(전년비 +52%)으로 기록을 세웠고, 2028회계연도 매출 전망은 $22billion 이상(+80%)으로 상향됐다 (출처: kalkine.com).",
+        "Marvell은 2026년 11월 Lumentum을 $115billion 규모 올스톡 딜로 인수하기로 발표했으며, CEO Matt Murphy는 AI 수요와 $11billion 매출 시너지를 근거로 거래를 방어했다 (출처: Benzinga, benzinga.com).",
+        "이번 급등은 ①실적/기업 펀더멘털(3분기 어닝 서프라이즈, AWS 신규 계약, 애널리스트 업그레이드)과 ②외부 충격성 뉴스(미중 반도체 수출완화 보도에 따른 섹터 전반의 투기적 랠리)가 혼재된 복합적 원인으로, 순수 무관한 외부 충격만으로 보기 어렵다."
+      ],
+      "keywords": [
+        "Marvell",
+        "AI반도체랠리",
+        "Lumentum인수",
+        "BofA업그레이드",
+        "AWS광커넥티비티",
+        "미중반도체수출"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "geopolitics"
+      ],
+      "source_url": "https://finance.yahoo.com/quote/MRVL"
+    },
+    {
+      "id": "20261220_market_signals_01",
+      "date": "2026-12-20",
+      "axis": "market_signals",
+      "headline": "브로드컴(AVGO) 주가가 2026년 12월 9일 실적 발표 이후 6거래일 만에 약 20% 급등, 직전 1주일 대비 11.5% 상승(391.05달러, 12/18 기준)",
+      "facts": [
+        "2026년 12월 9일 브로드컴은 4분기(FY2026) 매출이 전년 대비 97% 증가한 354억 달러를 기록했고, GAAP 희석 EPS 3.22달러·비GAAP 희석 EPS 3.91달러를 발표했다 — 이는 Fundamental(실적) 요인에 해당함.",
+        "AI 반도체 매출이 전년 대비 245% 급증했고, 회사는 2027회계연도 AI 매출 전망을 1150억 달러에서 1250억 달러로 상향했다.",
+        "분기 배당금은 전분기 대비 11% 인상된 주당 0.72달러로 결정되었다.",
+        "실적 발표 다음 거래일인 12월 11일 주가는 전일 322.66달러에서 350.80달러로 8.7% 급등했다.",
+        "12월 12일 JP모건이 목표주가를 600달러로 상향하고 투자의견을 overweight로 올리면서 장중 9% 추가 급등을 촉발했다 — 애널리스트 의견 변화라는 외부 촉매 요인.",
+        "12월 16일에는 뱅크오브아메리카가 엔비디아 대신 브로드컴을 최선호 반도체 종목으로 교체 지정하면서 주가가 4% 추가 상승, 1주일 누적 17% 랠리로 이어졌다.",
+        "12월 17일에는 주가가 7.9% 오른 389.05달러로 마감했는데, 이는 반도체 섹터 전반(33개 동종기업 중 32개 상승, 중간값 8%)과 동반 상승한 것으로 개별 기업 뉴스가 아닌 섹터 전체의 움직임이었다 — Fundamental과 무관한 섹터 전반의 외부 모멘텀/투자심리 요인이 일부 가세함.",
+        "결과적으로 브로드컴 주가는 12월 9일 실적 발표 이후 6거래일간 총 20% 상승했다.",
+        "종합하면 이번 변동의 핵심 동인은 실적 서프라이즈와 AI 매출 가이던스 상향이라는 Fundamental 요인이며, 이후 애널리스트 등급 상향과 반도체 섹터 전반의 동반 랠리가 추가 상승분을 증폭시킨 복합적 성격을 띤다."
+      ],
+      "keywords": [
+        "AI반도체",
+        "실적서프라이즈",
+        "자사주매입",
+        "애널리스트상향",
+        "반도체섹터랠리"
+      ],
+      "linked_axes": [
+        "productivity_ai"
+      ],
+      "source_url": "https://finance.yahoo.com/quote/AVGO"
+    },
     {
       "id": "20261220_geopolitics_02",
       "date": "2026-12-19",
