@@ -1,0 +1,57 @@
+[
+  {
+    "id": "20261221_market_signals_01",
+    "date": "2026-12-21",
+    "axis": "market_signals",
+    "headline": "Broadcom(AVGO) 주가, 2026-12-11 $350.80 → 12-18 $391.05로 전주 대비 11.5% 상승",
+    "facts": [
+      "Broadcom은 2026-12-09(현지시간) 발표한 FY2026 4분기 실적에서 매출 $35.4B(전년比 97% 증가)과 조정 EPS $3.91(예상 $3.83 상회)을 기록했다 (Yahoo Finance, Investing.com, 2026-12-09).",
+      "이 실적 발표에서 AI 반도체 매출이 전년比 245% 증가한 $22.3B를 기록해 기존 가이던스($21.7B)를 상회했고, FY2027 AI 매출 목표를 $125B로 상향했다 (news.jkn.co.kr, 2026-12-12).",
+      "Broadcom 이사회는 2027년 말까지 최대 $20B 규모의 자사주 매입 프로그램을 승인했고, 분기 배당을 11% 인상해 주당 $0.72로 책정했다(지급일 12-31) (Yahoo Finance/Investing.com; news.jkn.co.kr, 2026-12-09~11).",
+      "실적 발표 직후인 2026-12-11 주가는 전일比 8.7~8.72% 급등해 $350.80에 마감했다 (news.jkn.co.kr; Investing.com 히스토리 데이터, 2026-12-11).",
+      "2026-12-16 Bank of America가 Nvidia 대신 Broadcom을 반도체 업종 최선호주(Top Pick)로 교체했다는 보도가 나오며 추가 상승 동력이 됐고, 당시 주가는 1주일간 17% 랠리 중이었다 (247wallst.com, 2026-12-16).",
+      "2026-12-17에는 Broadcom이 SEC에 연례보고서(10-K)를 제출한 전후로 반도체 업종 전반이 동반 상승했으며, 시총 $2B 이상 반도체 기업 33곳 중 32곳이 상승(중간값 +8%)하는 가운데 Broadcom도 +7.9~7.87% 올라 업종과 동조화된 움직임을 보였다 (Trefis.com, 2026-12-18).",
+      "2026-12-18 종가는 $391.05(+0.51%)였고, Investing.com 일별 데이터 기준 12-11 종가 $350.80 대비 12-18 종가 $391.05는 약 +11.47% 상승에 해당한다 (Investing.com 히스토리; Yahoo Finance, 2026-12-18).",
+      "원인 구분: 이번 11.5% 주간 변동은 핵심적으로 Fundamental 요인(12/9 실적 서프라이즈, AI 매출 가이던스 상향, 자사주 매입·배당 확대)에서 촉발됐으며, 12/16~17일의 추가 상승분 일부는 BofA의 종목 교체 코멘트와 반도체 업종 전반의 동반 랠리(SEC 연례보고서 제출 계기)라는 외부·업종 모멘텀 성격의 보강 요인이 겹친 복합적 상승이다."
+    ],
+    "keywords": [
+      "브로드컴",
+      "AI반도체",
+      "실적서프라이즈",
+      "자사주매입",
+      "반도체업종랠리",
+      "BofA탑픽"
+    ],
+    "source_url": "https://finance.yahoo.com/quote/AVGO"
+  },
+  {
+    "id": "20261221_market_signals_02",
+    "date": "2026-12-21",
+    "axis": "market_signals",
+    "headline": "Marvell(MRVL) 주가, 2026-12-18 기준 전주 대비 17.7% 급등하며 175.20달러 마감",
+    "facts": [
+      "Yahoo Finance 기준 MRVL은 2026-12-18 종가 175.20달러를 기록했다(출처: https://finance.yahoo.com/quote/MRVL).",
+      "Marvell Technology posted a strong October quarter and great guidance that included raises to fiscal 2028 targets, now guiding fiscal 2028 sales of more than $22 billion, up 10% from October's target, while management also raised its expected synergy targets under the pending Lumentum acquisition (2026-12-02 실적 발표, Fundamental 요인).",
+      "Marvell stock is rising on Monday after Bank of America upgraded it to buy from neutral and raised its price target to $200 from $180(2026-12-14) — 외부(투자은행 투자의견 변경) 촉발 요인.",
+      "The move was part of a wider rally in semiconductors; the technology sector ETF XLK climbed nearly 3% and QQQ gained almost 2%, while peers AMD, Micron (MU), and Arista Networks (ANET) each advanced between 6% and 9%, making Marvell's gain less about a company-specific catalyst and more about renewed investor appetite for AI-linked chip names(2026-12-16) — 섹터 전반의 투기적/센티먼트성 랠리, Fundamental과 무관한 외부 충격 요인.",
+      "Marvell shares jumped about 11% to close at $176.74 on December 17, 2026, with more than 30 million shares changing hands, capping a two-day run of about 18.5%, 이는 BofA 업그레이드와 칩 섹터 전반의 랠리가 겹친 결과로 분석됨.",
+      "Lumentum Soars 20% in a Week, Marvell Up 18%, as China Says Trump Is \"Willing to Export More Chips\" — 미중 반도체 수출 관련 지정학적 뉴스가 랠리에 추가 기여(외부 뉴스/지정학 요인).",
+      "Marvell expects the FTC or DOJ to issue a second request for information on its planned Lumentum merger before the initial Hart-Scott-Rodino waiting period expires on Monday, December 21, 2026 — 규제 리스크는 남아있으나 주가 상승 흐름을 꺾지 않음.",
+      "On December 16, 2026, Marvell Technology Inc MRVL shares rose 6.7% to $159.15, and the stock is up 87.6% year to date and 89.6% over one year, but remains about 52% below its 52-week high of $329.88.",
+      "결론: 이번 17.7% 급등은 12월 2일 실적발표(Fundamental, 매출 52%↑·FY28 가이던스 상향)가 기반을 마련했고, 이후 12월 14~17일 BofA 투자의견 상향·반도체 섹터 전반 랠리·미중 반도체 수출 완화 기대라는 외부 뉴스/센티먼트 요인이 결합되어 단기 급등을 증폭시킨 복합적 사례로, 순수 펀더멘털보다는 외부 촉매(투자의견·섹터 랠리·지정학 뉴스)의 기여도가 더 큰 것으로 판단됨."
+    ],
+    "keywords": [
+      "마벨",
+      "반도체랠리",
+      "뱅크오브아메리카업그레이드",
+      "AI데이터센터수요",
+      "루멘텀인수",
+      "미중반도체수출"
+    ],
+    "linked_axes": [
+      "geopolitics",
+      "productivity_ai"
+    ],
+    "source_url": "https://finance.yahoo.com/quote/MRVL"
+  }
+]
