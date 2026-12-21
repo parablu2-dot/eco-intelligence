@@ -1,6 +1,6 @@
 {
   "axis": "us_investment",
-  "last_run_at": "2026-12-20T00:24:19.907Z",
+  "last_run_at": "2026-12-21T00:53:37.071Z",
   "sources": [
     {
       "name": "SEC - Press Releases",
@@ -9,7 +9,7 @@
       "fresh": 0,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-20T00:24:19.907Z",
+      "last_ok_at": "2026-12-21T00:53:37.071Z",
       "last_fresh_at": "2026-12-19T00:59:39.296Z"
     }
   ]
