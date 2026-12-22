@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T02:34:48.634Z",
+  "generated_at": "2026-12-22T02:50:06.329Z",
   "counts": {
     "geopolitics": 478,
     "polarization": 359,
-    "fed_policy": 91,
+    "fed_policy": 92,
     "productivity_ai": 63,
     "us_investment": 89,
     "rates_fx": 56,
@@ -73,6 +73,30 @@
         "중국 조직범죄 네트워크의 중남미 확산"
       ],
       "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/"
+    },
+    {
+      "id": "20261222_fed_policy_01",
+      "date": "2026-12-21",
+      "axis": "fed_policy",
+      "headline": "연준, 대형 은행 추가 자본요건을 2027년 12월 31일까지 2026년 수준 유지",
+      "facts": [
+        "연준이 가장 규모가 크고 복잡한 은행들을 대상으로 한 추가 자본요건(additional capital requirement)을 2026년 수준에서 유지하기로 결정 (발표일: 2026년 12월 21일)",
+        "유지 기간: 2026년 12월 21일 발표일부터 2027년 12월 31일까지",
+        "최종 규칙(final rule)이 발효될 때까지 현행 요건이 유효 상태 지속"
+      ],
+      "keywords": [
+        "자본요건",
+        "대형은행",
+        "규제",
+        "연준",
+        "건전성"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "market_signals"
+      ],
+      "vault_pointer": "fed_policy/2026-12-21/additional_capital_requirement_maintenance",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
     },
     {
       "id": "20261221_market_signals_02",
