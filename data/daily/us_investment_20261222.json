@@ -1,0 +1,29 @@
+[
+  {
+    "id": "20261222_us_investment_01",
+    "date": "2026-12-21",
+    "axis": "us_investment",
+    "headline": "SEC, 광범위 투자사기 혐의로 Broad Street Capital Markets CEO와 SRN Advisors 공동창립자 등 고소 (6,800만 달러)",
+    "facts": [
+      "SEC가 2026년 12월 21일 Broad Street Capital Markets LLC(뉴저지 Holmdel 소재), CEO Andrew Adderly, 등록 투자자문사 SRN Advisors LLC(펜실베이니아 Huntingdon Valley 소재)와 공동창립자들을 $68 million 규모 사기 혐의로 고소 (SEC 보도자료 2026-137)"
+    ],
+    "keywords": [
+      "투자사기",
+      "SEC 고소",
+      "자산운용사",
+      "규제위반",
+      "미국 금융감시"
+    ],
+    "linked_axes": [
+      "market_signals",
+      "polarization"
+    ],
+    "watchlist": [
+      "Broad Street Capital Markets 연쇄 고객 손실 규모 추이",
+      "SRN Advisors 관계사 및 연관 펀드 추가 적발 가능성",
+      "유사 중개/자문사 적격성 재심사 동향"
+    ],
+    "vault_pointer": "sec_press_releases/2026/2026-137_broad_street_srn_fraud.txt",
+    "source_url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-and-srn-advisors-its-co-founders-68-million"
+  }
+]
