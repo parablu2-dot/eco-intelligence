@@ -1,0 +1,65 @@
+[
+  {
+    "id": "20261222_geopolitics_01",
+    "date": "2026-12-21",
+    "axis": "geopolitics",
+    "headline": "미국, 중국 공산당의 반구 영향력 확대에 대응해 4개국 국민 비자 취소",
+    "facts": [
+      "2026년 12월 21일 미국 국무부가 벨리즈, 자메이카, 파나마, 트리니다드토바고 국민 6명의 비자 취소 발표",
+      "벨리즈: Godfrey Philip Smith 비자 취소 (중국 선전 활동 혐의)",
+      "자메이카: Ziping Chen 비자 취소 (자메이카 관료와 중국 기업 간 불법 연계 조성)",
+      "파나마: Juan Manuel Urriola Tam(전 정부 관리), Noriel Antonio Arauz Villarreal(전 파나마 해운청 청장), Xiong Tong Tony Jiang Lau, Wei Wen Huang Chia, Junhui David Wu Yi(민간부문 3인) 비자 취소 (기반시설·통신·에너지 분야 중국 영향력 확대 시도)",
+      "트리니다드토바고: Fitzgerald Ethelbert Hinds(전 국가안보부 장관), Brian Dabideen(현직 판사보) 비자 취소 (중국 조직범죄 조직으로부터 뇌물 수수)",
+      "법적 근거: 이민국법(INA) 212(a)(3)(C)조 (미국 외교정책에 심각한 부작용 초래 가능성)"
+    ],
+    "keywords": [
+      "미중 경쟁",
+      "반구 영향력",
+      "비자 제재",
+      "CCP 부패",
+      "기반시설 보안",
+      "지정학적 리스크"
+    ],
+    "linked_axes": [
+      "us_investment",
+      "market_signals"
+    ],
+    "watchlist": [
+      "파나마 운하 통제권 관련 미중 갈등 심화 가능성",
+      "카리브해 국가들의 중국 차입 의존도 증가에 따른 채무함정 리스크",
+      "중국 조직범죄 네트워크의 중남미 확산"
+    ],
+    "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/"
+  },
+  {
+    "id": "20261222_geopolitics_02",
+    "date": "2026-12-21",
+    "axis": "geopolitics",
+    "headline": "미 국무부, 팔레스타인액션 영국 회원 4명에 비자 제한 조치 (테러 지정 근거)",
+    "facts": [
+      "2024년 영국 Elbit Systems 공장 손괴 사건 연루 (Palestine Action 회원 4명)",
+      "2026년 8월 26일 미 재무부, Palestine Action을 대통령령 13224에 따라 특별지정 글로벌 테러단체(SDGT)로 지정",
+      "2026년 12월 21일 미 국무부, INA 212(a)(3)(C) 조항에 따라 4명에 비자 제한 정책 시행",
+      "정책명: 'Targeting Far-Left Terrorist and Other Aligned Groups'"
+    ],
+    "keywords": [
+      "팔레스타인액션",
+      "테러지정",
+      "비자제한",
+      "극좌 폭력",
+      "경제적 파괴",
+      "영미 협력"
+    ],
+    "linked_axes": [
+      "polarization",
+      "us_investment"
+    ],
+    "watchlist": [
+      "극좌 테러단체 연쇄 지정의 선례화 가능성",
+      "영국 내 Palestine Action 추가 활동 여부 모니터링",
+      "미국 내 연동 세포 활동 가능성",
+      "민간 방위산업체(Elbit Systems) 보안 취약점 국제화"
+    ],
+    "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/announcement-of-3c-visa-restrictions-on-four-uk-members-of-palestine-action/"
+  }
+]
