@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T03:28:52.169Z",
+  "generated_at": "2026-12-23T01:07:44.768Z",
   "counts": {
-    "geopolitics": 478,
+    "geopolitics": 479,
     "polarization": 359,
     "fed_policy": 92,
     "productivity_ai": 63,
@@ -11,6 +11,32 @@
     "market_signals": 338
   },
   "notes": [
+    {
+      "id": "20261223_geopolitics_01",
+      "date": "2026-12-22",
+      "axis": "geopolitics",
+      "headline": "미국-브라질 양국, 대사 비자 상호 복원 및 통상·안보 협력 강화",
+      "facts": [
+        "2026년 12월 22일 마르코 루비오 미 국무장관과 마우로 비에이라 브라질 외교부장관이 통화",
+        "브라질이 미국 대사 지명자에 대한 agrément 승인 및 비자 발급 동의",
+        "미국이 브라질 주미 대사의 비자 복원 동의",
+        "양국이 통상 관계 심화, 초국적 범죄 대응 협력, 외교 비자 문제 해결에 합의"
+      ],
+      "keywords": [
+        "미-브라질 관계",
+        "대사 비자",
+        "통상 협력",
+        "초국적 범죄"
+      ],
+      "linked_axes": [
+        "us_investment"
+      ],
+      "watchlist": [
+        "브라질 대사관 기능 복원 시 양국 간 외교적 긴장 완화 수준",
+        "농산물·제조업 중심 통상 협력 구체화 타이밍"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-brazilian-foreign-minister-vieira-2/"
+    },
     {
       "id": "20261222_us_investment_01",
       "date": "2026-12-21",
