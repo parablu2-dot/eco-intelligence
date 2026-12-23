@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:24:43.146Z",
+  "generated_at": "2026-12-23T02:53:12.368Z",
   "counts": {
     "geopolitics": 479,
     "polarization": 359,
@@ -8,9 +8,108 @@
     "us_investment": 90,
     "rates_fx": 56,
     "commodities_energy": 70,
-    "market_signals": 338
+    "market_signals": 342
   },
   "notes": [
+    {
+      "id": "20261223_market_signals_04",
+      "date": "2026-12-23",
+      "axis": "market_signals",
+      "headline": "Meta(META) 주가, 전주 대비 11.3% 급등(2026-12-22 종가 732.04달러) — Muse AI 확장과 AI 섹터 랠리가 주도",
+      "facts": [
+        "Yahoo Finance 기준 META는 2026-12-22 732.04달러를 기록, 전주 대비 11.3% 상승했다(source: Yahoo Finance, https://finance.yahoo.com/quote/META).",
+        "Meta is up about 11% over the past week and about 30% over the past month, after sinking to around $560 on Nov. 20. It closed Monday at $722.49, about 7% below its 52-week high of $779.82 set on Sept. 24.",
+        "Meta launched its Muse artificial intelligence agent in India, the largest WhatsApp market globally with approximately 500 million users, with an iOS rollout underway and an Android version to follow.",
+        "RBC named the company a top \"Best Idea\" for 2027, highlighting the adoption of its Muse AI products ahead of full monetization, additional commercial opportunities, and improving computing efficiency — a designation that came just one week after JPMorgan similarly selected Meta as one of only two Magnificent Seven stocks among its top 2027 picks.",
+        "META jumped 5.85% after JPMorgan named it a top 2027 pick on 2026-12-11.",
+        "Meta Platforms META stock gained 1.6% on Tuesday even as KeyBanc Capital Markets lowered its price target on the company, citing higher-than-expected costs associated with its artificial intelligence ambitions. KeyBanc cut its price target to $880 from $905 while maintaining an Overweight rating on the stock.",
+        "Momentum came from a sweeping rally in artificial intelligence and mega-cap technology names, along with the company's confirmation that it had met its annual data center compute capacity targets ahead of schedule.",
+        "이번 급등은 단일 외부 충격(지정학/투기)이 아니라, Muse AI 제품 확장(인도 출시)·주요 투자은행(JPMorgan·RBC)의 긍정적 애널리스트 평가·컴퓨트 목표 조기 달성 발표 등 펀더멘털 성격의 뉴스 흐름과 AI 섹터 전반의 랠리가 복합적으로 작용한 결과로 판단된다."
+      ],
+      "keywords": [
+        "메타",
+        "Muse AI",
+        "AI 트레이드 랠리",
+        "애널리스트 상향",
+        "주가 급등",
+        "데이터센터 컴퓨트"
+      ],
+      "source_url": "https://finance.yahoo.com/quote/META"
+    },
+    {
+      "id": "20261223_market_signals_03",
+      "date": "2026-12-23",
+      "axis": "market_signals",
+      "headline": "Alphabet(GOOGL) 주가가 2026-12-15~12-21 4거래일간 약 10.5% 급등, 전주 대비 10.4% 상승",
+      "facts": [
+        "Alphabet(GOOGL)은 2026년 12월 21일 290.16달러로 마감했으며, 이는 2026년 최저 종가였던 12월 15일 262.57달러 대비 4거래일간 10.5% 상승한 것이다.",
+        "12월 17일에는 S&P500이 3.2% 오르고 반도체주가 동반 랠리하는 가운데 GOOGL이 5.23% 상승했으며, 이는 구글의 신규 AI 모델 'Gemini Helium' 공식 출시(12월 18~19일)보다 먼저 나타난 움직임이었다.",
+        "12월 18일 출시된 저비용 AI 모델 'Gemini Helium'은 경쟁 모델 대비 작업당 비용이 3.80달러로, Claude Opus 5.5의 11.99달러보다 저렴한 것으로 테스트돼 수익성 우려를 완화시켰다.",
+        "같은 주 미 육군의 Google Cloud 계약이 3억 9,590만 달러 규모로 확장되는 등 정부 부문 수주도 랠리에 보탬이 됐다.",
+        "해당 주가 랠리는 10월 발표된 3분기 실적(매출 25% 증가한 1,276억 달러, Google Cloud 매출 103% 급증)에 대한 과도한 매도 반응(실적 발표 후 10~13% 하락)이 되돌려지는 성격도 포함한다.",
+        "다만 매체들은 4거래일 상승분의 상당 부분이 Helium 출시 이전, 즉 기술주 전반의 광범위한 랠리(브로드 테크 랠리) 국면에서 발생했다고 지적했다.",
+        "변동 성격 분류: 이번 급등은 신제품 출시(Gemini Helium)와 정부 클라우드 계약 확장이라는 펀더멘털 요인과, 출시 이전부터 나타난 기술주 전반의 투기적·섹터 로테이션 성격의 외부 충격(브로드 테크 랠리)이 혼재된 사례로, 순수 실적 발표에 의한 변동이라기보다 'AI 제품 모멘텀 + 시장 전반 리스크온 심리'가 복합적으로 작용한 것으로 확인된다."
+      ],
+      "keywords": [
+        "Alphabet",
+        "Gemini Helium",
+        "AI모델",
+        "테크랠리",
+        "구글클라우드",
+        "실적반등"
+      ],
+      "source_url": "https://finance.yahoo.com/quote/GOOGL"
+    },
+    {
+      "id": "20261223_market_signals_02",
+      "date": "2026-12-23",
+      "axis": "market_signals",
+      "headline": "Qualcomm(QCOM) 주가가 2026-12-16~12-22 한 주간 약 10.8% 급등, 161.79달러 마감(Yahoo Finance)",
+      "facts": [
+        "Yahoo Finance 기준 QCOM은 2026-12-22 161.79달러로 마감, 전주 대비 10.8% 상승했다(source_url 제공).",
+        "2026-12-16 QCOM은 전일 145.98달러에서 7.69% 급등해 157.21달러로 마감했으며, 이는 필라델피아 반도체지수가 5.99% 오르고 구성 종목 30개가 전원 상승한 섹터 전반의 반등과 함께 나타났다.",
+        "해당 섹터 랠리의 직접적 트리거는 기업 실적이 아니라 지정학적 뉴스였다: \"Reported US Openness to More China Chip Exports Is the Trigger\"이며, 트럼프 대통령이 시진핑 주석에게 중국에 대한 반도체 수출 확대 의향을 전달했다는 보도가 확산되었다.",
+        "2026-12-17에는 Qualcomm이 Stellantis로부터 자율주행 소프트웨어 업체 aiMotive 인수를 완료했다는 소식과 자동차·AI 전략에 대한 관심 증가가 추가 상승(4.96%, 165.01달러 마감)의 요인으로 보도되었다.",
+        "이번 급등은 Fundamental(실적 발표/정책) 요인과 외부 충격(지정학적 뉴스·섹터 전반의 투기적 반등)이 혼재된 사례로, 개별 실적 발표는 없었고 주로 반도체 섹터 전체의 급락 후 기술적 반등과 미중 반도체 수출 완화 기대라는 외부 뉴스가 1차 동인이었던 반면, aiMotive 인수 완료와 AI 데이터센터 매출 목표(2027년 50억 달러) 같은 기업 고유 호재도 일부 기여했다.",
+        "동시에 상승 흐름 이면에는 부정적 펀더멘털 요인도 존재했다: Counterpoint Research는 메모리 가격 상승으로 2026년 스마트폰 칩 출하량이 전년 대비 약 20% 감소할 수 있다고 경고했고, Qualcomm은 Alphawave 인력의 약 5%를 포함한 전사적 구조조정을 확인했다.",
+        "2026-12-22에는 미 하원의 AI 반도체 수출 통제 법안(AI OVERWATCH Act, Chip Security Act, MATCH Act) 표결과 임원(EVP Akash Palkhiwala)의 주식 매도 소식으로 주가가 장중 162.11달러까지 밀리며 일부 상승분을 반납했다."
+      ],
+      "keywords": [
+        "퀄컴",
+        "반도체 랠리",
+        "중국 수출 완화 기대",
+        "aiMotive 인수",
+        "스마트폰 칩 수요",
+        "AI 데이터센터"
+      ],
+      "source_url": "https://finance.yahoo.com/quote/QCOM"
+    },
+    {
+      "id": "20261223_market_signals_01",
+      "date": "2026-12-23",
+      "axis": "market_signals",
+      "headline": "브로드컴(AVGO) 주가, 전주 대비 11.1% 상승해 2026-12-22 기준 388.94달러 기록 — 반도체 대중(對中) 수출 기대감과 애널리스트 등급 상향이 겹친 외부 뉴스發 랠리",
+      "facts": [
+        "Yahoo Finance 기준 AVGO는 2026-12-22 388.94달러로 마감, 전주 대비 11.1% 상승했다(출처: https://finance.yahoo.com/quote/AVGO).",
+        "Broadcom (AVGO:NASDAQ) stock rose 15% in the week through Monday, Dec. 21, after China said President Trump was willing to send it more chips, with Nvidia gaining 14% and Advanced Micro Devices 24% — 이는 개별 기업 실적보다 중국 수출 완화 기대라는 '외부 뉴스/지정학적 이벤트'에 의한 섹터 전반의 투기적 반등으로 평가된다.",
+        "다만 a bill Congress has since passed to tighten those exports puts that hope in doubt, 즉 수출 완화 기대의 근거가 된 정치적 신호는 이후 입법으로 불확실해졌다.",
+        "Broadcom stock rose 7.9% on Thursday, December 17, after the company had filed its annual report with the SEC, and nearly every chip stock rose with it, with 32 of 33 other semiconductor peers rising by a median of 8% — 즉 12/17 상승분은 브로드컴 고유 재료가 아닌 반도체 섹터 전반의 동반 상승이었다.",
+        "Bank of America just dethroned NVIDIA as its favorite chip stock, and Broadcom is the one wearing the crown는 식의 애널리스트 등급 상향(12/16 블룸버그 보도)도 추가 상승 동력으로 작용했다.",
+        "이번 급등의 펀더멘털 기반은 12월 9일 발표된 2026 회계연도 4분기 실적으로, sales of AI chips soared 245% from a year earlier to $22.3 billion, beating the $21.3 billion average estimate했고, Tan said on the earnings call that for fiscal 2027, the company is raising its AI revenue guidance to $125 billion up from prior guidance of $115 billion.",
+        "실적 발표 직후 Broadcom (AVGO) shares surged approximately 20% in the six trading days following its fiscal fourth-quarter earnings report on December 9, 2026로, 이는 명확한 Fundamental(실적·가이던스) 촉발 랠리였다.",
+        "반면 가장 최근 1주(12/15~12/22)의 11% 안팎 추가 상승은 중국 수출 완화 기대, 반도체 섹터 동반 랠리, 애널리스트 등급 상향 등 '실적 이후 뉴스·지정학·투자심리'성 외부 충격에 가까우며, 펀더멘털 자체의 추가 변화(신규 실적·정책 발표)는 확인되지 않았다 — 즉 이번 11.1%는 Fundamental이 아닌 외부 뉴스·투기적 재료 주도로 판단된다.",
+        "한편 리스크 요인으로 reports that Broadcom has agreed to backstop billions in funding for OpenAI's Jalapeño chip have spooked investors, after Broadcom disclosed guarantees on AI equipment leases with liability caps totaling $72 billion, 이는 향후 변동성 확대 요인으로 지목된다."
+      ],
+      "keywords": [
+        "브로드컴",
+        "AI반도체",
+        "대중국수출기대",
+        "반도체섹터랠리",
+        "실적가이던스상향",
+        "OpenAI파이낸싱"
+      ],
+      "source_url": "https://finance.yahoo.com/quote/AVGO"
+    },
     {
       "id": "20261223_geopolitics_01",
       "date": "2026-12-22",
