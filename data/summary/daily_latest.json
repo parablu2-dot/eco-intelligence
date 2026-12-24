@@ -1,16 +1,16 @@
 {
   "type": "daily",
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T03:30:18.136Z",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T02:55:07.320Z",
   "axis_counts": {
-    "geopolitics": 2,
+    "geopolitics": 4,
     "polarization": 0,
-    "fed_policy": 1,
+    "fed_policy": 0,
     "productivity_ai": 0,
-    "us_investment": 1,
+    "us_investment": 0,
     "rates_fx": 0,
     "commodities_energy": 0,
-    "market_signals": 0
+    "market_signals": 1
   },
   "key_indicators": [
     {
@@ -20,25 +20,25 @@
       "source": "computed",
       "series_id": "RETENTION_RATE",
       "source_url": null,
-      "value": 65.19061761618352,
-      "value_date": "2026-12-22",
-      "basis_date": "2026-12-22",
+      "value": 66.23383250109993,
+      "value_date": "2026-12-24",
+      "basis_date": "2026-12-24",
       "derived_from": [
         "kospi",
         "usdkrw"
       ],
       "input_dates": {
-        "kospi": "2026-12-22",
-        "usdkrw": "2026-12-22"
+        "kospi": "2026-12-24",
+        "usdkrw": "2026-12-24"
       },
       "frequency": "D",
       "indicator_id": "retention_rate",
       "formula": "kospi_div_usdkrw",
       "peak_date": "2026-06-22",
-      "fetched_at": "2026-12-22T03:24:54.697Z",
-      "week_change_pct": 2.4823220792048373,
-      "week_change_basis_date": "2026-12-15",
-      "date": "2026-12-22",
+      "fetched_at": "2026-12-24T02:49:56.475Z",
+      "week_change_pct": 3.512434533528943,
+      "week_change_basis_date": "2026-12-17",
+      "date": "2026-12-24",
       "lag_days": 0,
       "lag_calendar": "FX+KRX",
       "lag_calendar_days": 0
@@ -50,14 +50,14 @@
       "source": "Yahoo Finance",
       "series_id": "KRW=X",
       "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
-      "value": 1337.89,
-      "value_date": "2026-12-22",
-      "fetched_at": "2026-12-22T03:24:54.697Z",
+      "value": 1334.48,
+      "value_date": "2026-12-24",
+      "fetched_at": "2026-12-24T02:49:56.475Z",
       "frequency": "D",
       "indicator_id": "usdkrw",
-      "week_change_pct": 1.1071317277095185,
-      "week_change_basis_date": "2026-12-15",
-      "date": "2026-12-22",
+      "week_change_pct": -1.3833839674368484,
+      "week_change_basis_date": "2026-12-17",
+      "date": "2026-12-24",
       "lag_days": 0,
       "lag_calendar": "FX",
       "lag_calendar_days": 0
@@ -69,14 +69,14 @@
       "source": "Yahoo Finance",
       "series_id": "^KS11",
       "source_url": "https://finance.yahoo.com/quote/%5EKS11",
-      "value": 5191.25,
-      "value_date": "2026-12-22",
-      "fetched_at": "2026-12-22T03:24:54.697Z",
+      "value": 5260.88,
+      "value_date": "2026-12-24",
+      "fetched_at": "2026-12-24T02:49:56.475Z",
       "frequency": "D",
       "indicator_id": "kospi",
-      "week_change_pct": 3.616936382237152,
-      "week_change_basis_date": "2026-12-15",
-      "date": "2026-12-22",
+      "week_change_pct": 2.0804601098885294,
+      "week_change_basis_date": "2026-12-17",
+      "date": "2026-12-24",
       "lag_days": 0,
       "lag_calendar": "KRX",
       "lag_calendar_days": 0
@@ -89,17 +89,17 @@
       "source": "FRED",
       "series_id": "DGS30",
       "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "value": 5.37,
-      "value_date": "2026-12-18",
-      "fetched_at": "2026-12-22T03:24:54.697Z",
+      "value": 5.41,
+      "value_date": "2026-12-22",
+      "fetched_at": "2026-12-24T02:49:56.475Z",
       "frequency": "D",
       "indicator_id": "us30y",
-      "week_change_pct": 2.091254752851717,
-      "week_change_basis_date": "2026-12-11",
-      "date": "2026-12-18",
+      "week_change_pct": 3.244274809160304,
+      "week_change_basis_date": "2026-12-15",
+      "date": "2026-12-22",
       "lag_days": 1,
       "lag_calendar": "US_GOV",
-      "lag_calendar_days": 4
+      "lag_calendar_days": 2
     },
     {
       "axis": "market_signals",
@@ -108,14 +108,14 @@
       "source": "Yahoo Finance",
       "series_id": "JPY=X",
       "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
-      "value": 161.72,
-      "value_date": "2026-12-22",
-      "fetched_at": "2026-12-22T03:24:54.697Z",
+      "value": 161.769,
+      "value_date": "2026-12-24",
+      "fetched_at": "2026-12-24T02:49:56.475Z",
       "frequency": "D",
       "indicator_id": "usdjpy",
-      "week_change_pct": -0.025959996732456567,
-      "week_change_basis_date": "2026-12-15",
-      "date": "2026-12-22",
+      "week_change_pct": -0.23127417534790098,
+      "week_change_basis_date": "2026-12-17",
+      "date": "2026-12-24",
       "lag_days": 0,
       "lag_calendar": "FX",
       "lag_calendar_days": 0
@@ -123,24 +123,11 @@
   ],
   "points": [
     {
-      "title": "미 국무부, 이민법 비자 조항을 외교정책 무기로 적극 활용",
-      "body": "12월 21일 미 국무부는 INA 212(a)(3)(C) 조항을 근거로 두 갈래 비자 제재를 동시에 발표했다. 벨리즈·자메이카·파나마·트리니다드토바고 등 4개국 관료 및 민간인 6명에 대해 중국의 반구 영향력 확대(기반시설·통신·에너지 분야 침투, 뇌물수수) 연루 혐의로 비자를 취소했고, 별도로 영국 Palestine Action 조직원 4명에게도 테러 연계(SDGT 지정)를 이유로 비자 제한을 가했다. 같은 법 조항을 반중 견제와 테러단체 대응이라는 서로 다른 목적에 병행 적용하며 이민통제를 외교·안보 정책 도구로 공식화하는 흐름이 뚜렷하다.",
+      "title": "미 국무부, 중남미·AI반도체 전방위 '무관용' 압박 — 과테말라 나르코 정치 및 수출통제 동시 강화",
+      "body": "국무부는 과테말라 나르코 연루 정치인 20명의 비자를 취소하며 선거 개입 차단에 나섰고, 같은 시점 하원은 첨단 AI 칩 수출통제 강화 법안을 만장일치로 통과시켰다. 지정학 축의 강경 기조가 반도체 공급망 통제로 확산되며 시장 변동성에도 직접 영향을 미쳤다.",
       "axes": [
-        "geopolitics"
-      ]
-    },
-    {
-      "title": "연준, 대형은행 추가자본요건 동결로 규제 불확실성 완화",
-      "body": "연준은 12월 21일 가장 크고 복잡한 은행들에 적용되는 추가 자본요건을 2026년 수준에서 2027년 12월 31일까지 유지하기로 했다. 최종 규칙 발효 전까지 현행 기준이 그대로 적용되면서 은행권은 단기적으로 자본계획 측면의 예측가능성을 확보하게 됐다.",
-      "axes": [
-        "fed_policy"
-      ]
-    },
-    {
-      "title": "SEC, 6,800만 달러 규모 투자사기 적발로 시장 감시 강도 유지",
-      "body": "SEC는 12월 21일 뉴저지 소재 Broad Street Capital Markets와 CEO Andrew Adderly, 펜실베이니아 소재 등록투자자문사 SRN Advisors 및 공동창립자들을 6,800만 달러 규모 사기 혐의로 고소했다. 연준의 완화적 규제 기조와 대비되게, SEC는 개별 투자자문·자본시장 참여자에 대한 집행 활동을 지속하며 투자자 보호 기능을 이어가고 있다.",
-      "axes": [
-        "us_investment"
+        "geopolitics",
+        "market_signals"
       ]
     }
   ]
