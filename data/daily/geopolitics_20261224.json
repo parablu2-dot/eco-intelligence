@@ -1,0 +1,127 @@
+[
+  {
+    "id": "20261224_geopolitics_01",
+    "date": "2026-12-23",
+    "axis": "geopolitics",
+    "headline": "미국, 과테말라 마약테러 대응 지원 및 나르코 연루 정치인 20명 비자 취소",
+    "facts": [
+      "2026년 12월 23일 미국 국무부 대외차관(Deputy Secretary Landau)이 과테말라 마약테러 대응 성명 발표",
+      "미국이 비자 취소 및 거부 조치를 취한 과테말라 개인 20명 명단 공개: Edilma Elizabeth Navarijo de León, Miguel Augusto Jordan Canales, Luis Fernando Aguirre Estrada, Carlos Pineda, Roderico Eleazar Ramos Aguilar, Carlos Roberto Marroquín Fuentes, Sandra Torres, Nery Ramos, Roberto Arzu García-Granados, Esduin Javier 'Tres Kiebres', José Inés Castillo Martinez, Rudy Berner Pereira, Sandra Carolina Orellana Cruz, Sofía Jeanetth Hernández Herrera, Karen Xiomara Ovalle Madrid, Isel Aneli Súñiga Morfín, Juan José Paredes Guzmán, Filomeno Hernández Herrera, Leopoldo Salazar Samayoa, Sergio David Arana Roca",
+      "미국 정책: 나르코 연루 정치인 및 나르코 자금 조성 캠페인에 대한 무관용(zero tolerance) 원칙 명시",
+      "미국이 비자 제한 등 모든 가용 도구를 사용하여 과테말라 선거의 나르코 영향 제거 추진 중"
+    ],
+    "keywords": [
+      "과테말라",
+      "마약테러",
+      "비자 취소",
+      "부정부패",
+      "민주주의",
+      "미국 개입"
+    ],
+    "linked_axes": [
+      "us_investment",
+      "polarization"
+    ],
+    "watchlist": [
+      "과테말라 선거 체계 내 조직범죄 침투 심화 추이",
+      "중국·러시아 등 적대국 행위자의 과테말라 민주 제도 개입 시도",
+      "미국 비자 제한 조치에 대한 과테말라 정부 협력도 및 반발 가능성"
+    ],
+    "vault_pointer": "state.gov/releases/2026-12-23/landau-guatemala-narcoterrorism",
+    "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-deputy-secretary-landau-on-combatting-narcoterrorism-in-guatemala/"
+  },
+  {
+    "id": "20261224_geopolitics_02",
+    "date": "2026-12-23",
+    "axis": "geopolitics",
+    "headline": "미국, 제네바 생물무기협약 회의에서 바이오안보 5대 기둥 제시, 영국과 국방·AUKUS 협력 강화",
+    "facts": [
+      "2026년 12월 12-19일 미 국무부 군축·국제안보 담당 차관 토마스 G. 디난노가 제네바·런던 방문 (출처: State Department Press Release)",
+      "제네바 생물무기협약(BWC) 당사국 회의에서 NIH 국장 제이 바타차리아 동반, 미국 대표단 주도 (출처: State Department Press Release)",
+      "미국 제시 바이오안보 정책 3개: 고위험 기능증강 연구 중단, 핵산 주문 스크리닝, 실험실 생물안전 기준 업데이트 (출처: State Department Press Release)",
+      "미국 제시 바이오안보 원칙 2개: 부적절한 보안의 고격리 실험실 제한, 생물제 식별·출처 추적 도구에 투자 증대 (출처: State Department Press Release)",
+      "미 국무부 미션 고위급 패널에 약 60개국 100명 이상 참석 (출처: State Department Press Release)",
+      "런던에서 영국 외교부·홈오피스·내각부·국방부·AUKUS 담당관과 회동, 반테러·국방 통합·AUKUS 협력 논의 (출처: State Department Press Release)"
+    ],
+    "keywords": [
+      "생물무기협약",
+      "바이오안보",
+      "미영 국방협력",
+      "AUKUS",
+      "기능증강 연구",
+      "생물 위협"
+    ],
+    "linked_axes": [
+      "us_investment",
+      "market_signals"
+    ],
+    "watchlist": [
+      "합성생물학 규제 국제 표준화 시간 (2027년 메커니즘 도입 목표의 현실성)",
+      "영국·AUKUS 국가들의 바이오안보 정책 채택 속도 (실행 편차 가능성)",
+      "고위험 연구 중단 선언의 산업·학계 영향 (제약/백신 개발 일정 변동 리스크)"
+    ],
+    "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-state-department-advances-biological-security-in-geneva-deepens-u-s-uk-industrial-defense-cooperation-in-london/"
+  },
+  {
+    "id": "20261224_geopolitics_03",
+    "date": "2026-12-23",
+    "axis": "geopolitics",
+    "headline": "미국 국무부, 탈레반 억류 중 사망한 미국인 Mahmood Habibi 사건 공식 확인",
+    "facts": [
+      "Mahmood Habibi는 4년 이상 전 탈레반에 의해 억류됨 (2022년경부터)",
+      "2026년 12월 23일 미국 국무부가 Habibi의 사망을 공식 확인",
+      "사망 확인은 '이번 주 초'(week of December 16-22, 2026)에 이루어짐",
+      "발표자: Thomas 'Tommy' Pigott, 국무부 대변인실 대변인"
+    ],
+    "watchlist": [
+      "탈레반 억류 미국인에 대한 추가 사망자 가능성",
+      "유해 송환 협상 과정에서의 외교적 복잡성",
+      "미국-탈레반 관계의 인도주의적 갈등 심화"
+    ],
+    "keywords": [
+      "탈레반",
+      "미국인 억류",
+      "인질",
+      "유해 송환",
+      "아프가니스탄",
+      "국무부"
+    ],
+    "linked_axes": [
+      "us_investment"
+    ],
+    "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/on-the-death-of-mahmood-habibi/"
+  },
+  {
+    "id": "20261224_geopolitics_04",
+    "date": "2026-12-23",
+    "axis": "geopolitics",
+    "headline": "미국, 베스 베크돌을 FAO 사무총장 후보로 지명 — 70년 만의 미국인 리더십 복귀",
+    "facts": [
+      "2026년 12월 23일, 마르코 루비오 국무장관 발표 (출처: U.S. Department of State Press Statement)",
+      "베스 베크돌은 인디애나 출신, 현재 FAO 부사무총장 (Deputy Director-General)",
+      "FAO는 1943년 Hot Springs, Virginia에서 설립, 원래 Washington D.C.에 본부 소재 (출처: 국무부 성명)",
+      "미국인이 FAO 사무총장직을 역임한 지 70년 경과 (마지막 미국인 사무총장 1956년경 추정)",
+      "미국은 FAO의 최대 양자 기부국(largest bilateral donor) (출처: 국무부 성명)",
+      "베크돌은 인디애나 가족 곡물농장의 7대째 후손 (seventh-generation family grain farm)"
+    ],
+    "keywords": [
+      "FAO 사무총장",
+      "미국 리더십",
+      "식량안보",
+      "국제기구 인사",
+      "농업 정책",
+      "지정학적 영향력"
+    ],
+    "linked_axes": [
+      "us_investment",
+      "commodities_energy"
+    ],
+    "watchlist": [
+      "FAO 내 미국 영향력 강화에 대한 타국 반발 가능성",
+      "식량 위기 시 미국 중심 정책 추진의 글로벌 형평성 논쟁",
+      "중국·EU 등 경쟁 국가의 FAO 내 입지 약화 우려"
+    ],
+    "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-support-for-beth-bechdol-as-the-next-fao-director-general/",
+    "vault_pointer": null
+  }
+]
