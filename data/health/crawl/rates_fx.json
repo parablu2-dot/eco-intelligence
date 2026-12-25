@@ -1,6 +1,6 @@
 {
   "axis": "rates_fx",
-  "last_run_at": "2026-12-24T02:31:34.927Z",
+  "last_run_at": "2026-12-25T02:29:13.369Z",
   "sources": [
     {
       "name": "Federal Reserve - H.10 Foreign Exchange Rates",
@@ -9,7 +9,7 @@
       "fresh": 0,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2026-12-24T02:31:34.927Z",
+      "last_ok_at": "2026-12-25T02:29:13.369Z",
       "last_fresh_at": "2026-12-09T06:41:16.602Z"
     }
   ]
