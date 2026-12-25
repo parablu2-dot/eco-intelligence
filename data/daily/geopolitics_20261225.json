@@ -1,0 +1,29 @@
+[
+  {
+    "id": "20261225_geopolitics_01",
+    "date": "2026-12-24",
+    "axis": "geopolitics",
+    "headline": "미국-한국 외교장관 통화: 한반도 비핵화 목표 재확인 및 삼국 협력 강화",
+    "facts": [
+      "미 국무부 발표: 2026년 12월 24일 마르코 루비오 국무장관과 임웅순 한국 외교부장관 통화 (공식 readout)",
+      "통화 주제: 한미상호방위조약(Mutual Defense Treaty) 기반 동맹 강화, 한일 삼국협력 심화, 북한 비핵화 공동 목표"
+    ],
+    "keywords": [
+      "한미동맹",
+      "한반도 비핵화",
+      "한일삼국협력",
+      "상호방위조약",
+      "지역안보"
+    ],
+    "linked_axes": [
+      "us_investment",
+      "market_signals"
+    ],
+    "watchlist": [
+      "북한 비핵화 협상 진전도 (구체적 타임라인 부재)",
+      "한일 삼국협력 메커니즘의 실제 제도화 수준",
+      "한미 동맹의 경제·안보 통합도 심화에 따른 중국 반발 가능성"
+    ],
+    "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-rok-foreign-minister-lim/"
+  }
+]
