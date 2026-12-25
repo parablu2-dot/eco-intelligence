@@ -1,14 +1,20 @@
 {
-  "generated_at": "2026-12-24T02:55:03.587Z",
+  "generated_at": "2026-12-25T02:45:46.482Z",
   "status": "fail",
-  "fail_count": 1,
+  "fail_count": 2,
   "warn_count": 2,
   "checks": [
     {
       "level": "fail",
+      "area": "notes",
+      "target": "commodities_energy",
+      "message": "7일째 새 노트 0건 (마지막 20261218, 기준 7일)"
+    },
+    {
+      "level": "fail",
       "area": "crawl",
       "target": "commodities_energy",
-      "message": "EIA - Today in Energy 연속 6회 실패: HTTP 403"
+      "message": "EIA - Today in Energy 연속 7회 실패: HTTP 403"
     },
     {
       "level": "warn",
