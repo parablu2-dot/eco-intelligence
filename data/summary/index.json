@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:45:50.638Z",
+  "generated_at": "2026-12-26T02:07:06.221Z",
   "daily": [
     {
       "type": "daily",
@@ -15142,6 +15142,154 @@
     }
   ],
   "weekly": [
+    {
+      "type": "weekly",
+      "week_start": "2026-12-19",
+      "week_end": "2026-12-25",
+      "generated_at": "2026-12-26T02:07:04.953Z",
+      "axis_counts": {
+        "geopolitics": 21,
+        "polarization": 3,
+        "fed_policy": 1,
+        "productivity_ai": 1,
+        "us_investment": 3,
+        "rates_fx": 0,
+        "commodities_energy": 0,
+        "market_signals": 9
+      },
+      "note_count": 38,
+      "key_indicators": [
+        {
+          "axis": "market_signals",
+          "label": "잔존율 (KOSPI÷USD/KRW, 달러기준 피크 대비)",
+          "unit": "%",
+          "source": "computed",
+          "series_id": "RETENTION_RATE",
+          "source_url": null,
+          "value": 65.96441625836391,
+          "value_date": "2026-12-24",
+          "basis_date": "2026-12-24",
+          "derived_from": [
+            "kospi",
+            "usdkrw"
+          ],
+          "input_dates": {
+            "kospi": "2026-12-24",
+            "usdkrw": "2026-12-25"
+          },
+          "frequency": "D",
+          "indicator_id": "retention_rate",
+          "formula": "kospi_div_usdkrw",
+          "peak_date": "2026-06-22",
+          "fetched_at": "2026-12-25T02:40:50.827Z",
+          "week_change_pct": 3.0913818760669445,
+          "week_change_basis_date": "2026-12-17",
+          "date": "2026-12-24",
+          "lag_days": 0,
+          "lag_calendar": "FX+KRX",
+          "lag_calendar_days": 1
+        },
+        {
+          "axis": "market_signals",
+          "label": "원/달러 환율",
+          "unit": "KRW",
+          "source": "Yahoo Finance",
+          "series_id": "KRW=X",
+          "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
+          "value": 1333.02,
+          "value_date": "2026-12-25",
+          "fetched_at": "2026-12-25T02:40:50.827Z",
+          "frequency": "D",
+          "indicator_id": "usdkrw",
+          "week_change_pct": -0.4317335387897838,
+          "week_change_basis_date": "2026-12-18",
+          "date": "2026-12-25",
+          "lag_days": 0,
+          "lag_calendar": "FX",
+          "lag_calendar_days": 0
+        },
+        {
+          "axis": "market_signals",
+          "label": "코스피",
+          "unit": "index",
+          "source": "Yahoo Finance",
+          "series_id": "^KS11",
+          "source_url": "https://finance.yahoo.com/quote/%5EKS11",
+          "value": 5246.43,
+          "value_date": "2026-12-24",
+          "fetched_at": "2026-12-25T02:40:50.827Z",
+          "frequency": "D",
+          "indicator_id": "kospi",
+          "week_change_pct": 1.8000768567848908,
+          "week_change_basis_date": "2026-12-17",
+          "date": "2026-12-24",
+          "lag_days": 0,
+          "lag_calendar": "KRX",
+          "lag_calendar_days": 1
+        },
+        {
+          "axis": "market_signals",
+          "group": "bond",
+          "label": "미국 30년물 국채금리",
+          "unit": "%",
+          "source": "FRED",
+          "series_id": "DGS30",
+          "source_url": "https://fred.stlouisfed.org/series/DGS30",
+          "value": 5.41,
+          "value_date": "2026-12-22",
+          "fetched_at": "2026-12-25T02:40:50.827Z",
+          "frequency": "D",
+          "indicator_id": "us30y",
+          "week_change_pct": 3.244274809160304,
+          "week_change_basis_date": "2026-12-15",
+          "date": "2026-12-22",
+          "lag_days": 2,
+          "lag_calendar": "US_GOV",
+          "lag_calendar_days": 3
+        },
+        {
+          "axis": "market_signals",
+          "label": "엔/달러 환율",
+          "unit": "JPY",
+          "source": "Yahoo Finance",
+          "series_id": "JPY=X",
+          "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
+          "value": 161.869,
+          "value_date": "2026-12-25",
+          "fetched_at": "2026-12-25T02:40:50.827Z",
+          "frequency": "D",
+          "indicator_id": "usdjpy",
+          "week_change_pct": 0.23096410911693155,
+          "week_change_basis_date": "2026-12-18",
+          "date": "2026-12-25",
+          "lag_days": 0,
+          "lag_calendar": "FX",
+          "lag_calendar_days": 0
+        }
+      ],
+      "points": [
+        {
+          "title": "AI 반도체·빅테크 주가 동반 급등, 실적 서프라이즈와 수출완화 기대가 겹쳐 증폭",
+          "body": "Broadcom(+20%), Marvell(+17.7%), Qualcomm(+10.8%), Alphabet(+10.5%), Meta(+11.3%) 등 AI 관련주가 일제히 큰 폭으로 상승했다. 기반은 12월 9일 브로드컴의 AI 매출 245% 급증·FY27 가이던스 1250억달러 상향, 마벨의 3분기 어닝서프라이즈 등 뚜렷한 펀더멘털이었으나, 여기에 트럼프의 대중 반도체 수출 확대 시사 보도, BofA·JPMorgan 등 애널리스트 등급 상향, Burry의 포지션 전환 같은 투기적 뉴스가 겹치며 단기 변동성을 크게 키웠다. 결과적으로 이번 주 반도체·빅테크 랠리는 순수 실적 모멘텀과 외부 뉴스發 투기 심리가 복합적으로 작용한 양상으로 확인된다."
+        },
+        {
+          "title": "미중 반도체 수출을 둘러싼 엇갈린 신호가 시장 불확실성 증폭",
+          "body": "중국이 트럼프의 반도체 추가 수출 의향을 보도하며 반도체 섹터 전반에 기대성 랠리가 일었으나, 같은 주 미 하원이 AI 반도체 수출 통제를 강화하는 법안(AI OVERWATCH Act, Chip Security Act, MATCH Act)을 만장일치로 통과시키며 그 기대를 무색케 했다. 이는 지정학적 메시지와 실제 입법 조치가 정반대 방향으로 움직이며 시장이 혼재된 신호를 받는 패턴을 보여준다. 반도체주들은 이 법안 통과 직후 일시 매도세를 겪다 재반등하는 등 변동성이 지속되고 있다."
+        },
+        {
+          "title": "미국, 비자·제재 수단을 활용한 전방위 영향력 차단 외교 지속",
+          "body": "이번 주 미 국무부는 쿠바(EO 14404 근거 16개 개체 추가 제재), 이란(석유·석화 거래 11개 대상), 과테말라(나르코 연루 정치인 20명 비자 취소), 그리고 벨리즈·자메이카·파나마·트리니다드토바고 등 서반구 국가의 친중 연루 인사 6명에 대한 비자 취소를 잇달아 발표했다. 팔레스타인액션 테러조직 회원 비자 제한과 MMC 테러조직 지정도 같은 흐름에서 이뤄졌다. 이는 제재·비자 도구를 활용해 중국·이란·쿠바의 역내 영향력 확산과 정치 부패를 동시에 견제하려는 일관된 정책 기조로 해석된다."
+        },
+        {
+          "title": "미국, 아프리카·중앙아시아·중동서 상업·안보 외교 동시 확대",
+          "body": "모리셔스 미-아프리카 비즈니스 서밋에서 59억 달러 규모 투자 약정이 체결됐고 에스와티니·짐바브웨와 신규 오픈스카이즈 협정이 성사됐으며, 카자흐스탄·우즈베키스탄과는 SMR 원자력 협력 MOU가 체결됐다. 동시에 루비오 장관은 G20에서 러우 포로교환 3000명·이란 석유봉쇄 80% 달성 등 성과를 발표했고, 베스 베크돌의 FAO 사무총장 후보 지명으로 70년 만에 미국의 다자기구 리더십 복귀를 추진했다. 종합하면 미국이 안보 제재와 병행해 에너지·자원·통상 분야에서 공격적인 상업외교를 펼치는 양상이 뚜렷하다."
+        },
+        {
+          "title": "연준·SEC, 금융 규제 완화·안정 기조 유지로 시장 우호적 환경 조성",
+          "body": "연준은 대형은행 추가 자본요건을 2027년 말까지 2026년 수준으로 동결해 규제 불확실성을 낮췄고, SEC는 Regulation NMS의 트레이드스루·락드마켓 제한 규정(Rule 611·610(e))을 폐지하며 시장구조 규제를 완화했다. 동시에 SEC는 IPO·후속공모 자금조달 증가를 반영한 자본시장 통계를 갱신 발표해 투자심리 개선을 뒷받침했다. CBO는 2026 세수를 5% 과소추정했던 오차를 인정하며 2027~2029 전망을 확정, 재정정책 소통을 강화했다. 전반적으로 금융당국의 완화적·안정적 스탠스가 이번 주 증시 랠리의 배경 요인 중 하나로 작용한 것으로 평가된다."
+        }
+      ]
+    },
     {
       "type": "weekly",
       "week_start": "2026-12-12",
