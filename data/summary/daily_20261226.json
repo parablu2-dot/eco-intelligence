@@ -1,0 +1,148 @@
+{
+  "type": "daily",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T02:38:16.200Z",
+  "axis_counts": {
+    "geopolitics": 0,
+    "polarization": 0,
+    "fed_policy": 0,
+    "productivity_ai": 0,
+    "us_investment": 0,
+    "rates_fx": 0,
+    "commodities_energy": 0,
+    "market_signals": 1
+  },
+  "key_indicators": [
+    {
+      "axis": "market_signals",
+      "label": "잔존율 (KOSPI÷USD/KRW, 달러기준 피크 대비)",
+      "unit": "%",
+      "source": "computed",
+      "series_id": "RETENTION_RATE",
+      "source_url": null,
+      "value": 65.96441625836391,
+      "value_date": "2026-12-24",
+      "basis_date": "2026-12-24",
+      "derived_from": [
+        "kospi",
+        "usdkrw"
+      ],
+      "input_dates": {
+        "kospi": "2026-12-24",
+        "usdkrw": "2026-12-25"
+      },
+      "frequency": "D",
+      "indicator_id": "retention_rate",
+      "formula": "kospi_div_usdkrw",
+      "peak_date": "2026-06-22",
+      "fetched_at": "2026-12-26T02:28:40.966Z",
+      "week_change_pct": 3.0913818760669445,
+      "week_change_basis_date": "2026-12-17",
+      "date": "2026-12-24",
+      "lag_days": 0,
+      "lag_calendar": "FX+KRX",
+      "lag_calendar_days": 2
+    },
+    {
+      "axis": "market_signals",
+      "label": "원/달러 환율",
+      "unit": "KRW",
+      "source": "Yahoo Finance",
+      "series_id": "KRW=X",
+      "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
+      "value": 1332.78,
+      "value_date": "2026-12-25",
+      "fetched_at": "2026-12-26T02:28:40.966Z",
+      "frequency": "D",
+      "indicator_id": "usdkrw",
+      "week_change_pct": -0.44966003948046473,
+      "week_change_basis_date": "2026-12-18",
+      "date": "2026-12-25",
+      "lag_days": 0,
+      "lag_calendar": "FX",
+      "lag_calendar_days": 1
+    },
+    {
+      "axis": "market_signals",
+      "label": "코스피",
+      "unit": "index",
+      "source": "Yahoo Finance",
+      "series_id": "^KS11",
+      "source_url": "https://finance.yahoo.com/quote/%5EKS11",
+      "value": 5246.43,
+      "value_date": "2026-12-24",
+      "fetched_at": "2026-12-26T02:28:40.966Z",
+      "frequency": "D",
+      "indicator_id": "kospi",
+      "week_change_pct": 1.8000768567848908,
+      "week_change_basis_date": "2026-12-17",
+      "date": "2026-12-24",
+      "lag_days": 0,
+      "lag_calendar": "KRX",
+      "lag_calendar_days": 2
+    },
+    {
+      "axis": "market_signals",
+      "group": "bond",
+      "label": "미국 30년물 국채금리",
+      "unit": "%",
+      "source": "FRED",
+      "series_id": "DGS30",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "value": 5.41,
+      "value_date": "2026-12-22",
+      "fetched_at": "2026-12-26T02:28:40.966Z",
+      "frequency": "D",
+      "indicator_id": "us30y",
+      "week_change_pct": 3.244274809160304,
+      "week_change_basis_date": "2026-12-15",
+      "date": "2026-12-22",
+      "lag_days": 2,
+      "lag_calendar": "US_GOV",
+      "lag_calendar_days": 4
+    },
+    {
+      "axis": "market_signals",
+      "label": "엔/달러 환율",
+      "unit": "JPY",
+      "source": "Yahoo Finance",
+      "series_id": "JPY=X",
+      "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
+      "value": 161.8,
+      "value_date": "2026-12-25",
+      "fetched_at": "2026-12-26T02:28:40.966Z",
+      "frequency": "D",
+      "indicator_id": "usdjpy",
+      "week_change_pct": 0.18823859327678982,
+      "week_change_basis_date": "2026-12-18",
+      "date": "2026-12-25",
+      "lag_days": 0,
+      "lag_calendar": "FX",
+      "lag_calendar_days": 1
+    }
+  ],
+  "points": [
+    {
+      "title": "CXMT 급락은 실적 문제가 아닌 업종 전체 투매",
+      "body": "CXMT(688825.SS)는 2026-12-25 36.98위안으로 전주 대비 -10.6%, 연중 고점 대비 38% 하락했으나, 1~3분기 순이익은 1320억 위안으로 사상 최대를 기록했고 25억~50억 위안 규모 자사주 매입까지 공시했다. 야후 파이낸스는 이번 급락이 삼성전자의 실적 가이던스 이후 메모리 업종 전반의 투매에서 촉발됐다고 분석했으며, 로젠블랫은 3거래일 연속 하락을 'overblown'이라 평가했다.",
+      "axes": [
+        "ai_productivity"
+      ]
+    },
+    {
+      "title": "연준 25bp 인상, 기술주 조달비용 부담으로 전이",
+      "body": "2026-12-09 연준이 기준금리를 25bp 인상(4%~4.25%)하면서 기술주 전반의 밸류에이션과 조달비용 부담이 커졌다는 보도가 나왔다. 이는 CXMT를 포함한 메모리 섹터 투매 심리를 자극한 간접 요인으로 지목되며, 통화정책이 반도체 투자심리에 직접 영향을 미치는 연결고리를 보여준다.",
+      "axes": [
+        "fed_policy",
+        "rates_fx"
+      ]
+    },
+    {
+      "title": "메모리 업황, 수요 둔화 속 서버향 계약가는 버팀목",
+      "body": "모닝스타는 한국 11월 메모리 수출 약세와 데이터센터 수요 둔화를 근거로 다운턴 심화를 지적했으나, TrendForce는 연말 재고조정에도 서버향 D램 계약가는 소폭 상승세를 유지한다고 밝혔다. 이는 AI 인프라 수요가 단기 현물가 조정과 별개로 구조적으로는 견조함을 시사한다.",
+      "axes": [
+        "ai_productivity"
+      ]
+    }
+  ]
+}
