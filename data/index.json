@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:10:22.705Z",
+  "generated_at": "2026-12-28T02:20:45.635Z",
   "counts": {
     "geopolitics": 484,
     "polarization": 359,
@@ -8,9 +8,33 @@
     "us_investment": 90,
     "rates_fx": 56,
     "commodities_energy": 70,
-    "market_signals": 345
+    "market_signals": 346
   },
   "notes": [
+    {
+      "id": "20261228_market_signals_01",
+      "date": "2026-12-28",
+      "axis": "market_signals",
+      "headline": "CXMT(688825.SS) 주가가 2026년 12월 20일경 41.38위안에서 12월 28일 35.89위안으로 1주일새 약 -13.3% 급락",
+      "facts": [
+        "CXMT 모회사 장신커지(长鑫科技) 주가는 2026년 12월 21일 전일 대비 3.02% 하락해 40.13위안을 기록했고, 이후 12월 25일 종가는 36.98위안으로 추가 하락했다 (출처: Sohu/新浪财经, investing.com)",
+        "2026년 12월 22일 'Chinese Semiconductor Stocks Fall After U.S. House Passes New Chip-Export Restrictions'라는 제목의 뉴스가 보도되었다 (Morningstar)",
+        "2026년 12월 22일 'China summons CXMT, YMTC over U.S.' 관련 기사가 보도되어 중국 정부가 CXMT와 YMTC를 소환한 사실이 확인된다 (investing.com)",
+        "이번 급변은 CXMT 자체의 실적 발표나 기업 공시(펀더멘털)보다는 미국 하원의 신규 반도체 수출 규제 통과 및 이에 따른 중국 정부의 대응이라는 지정학적·정책적 외부 충격(External Shock)에 기인한 것으로 판단된다",
+        "다만 2026년 12월 7일자 Morningstar 보고서는 'Slower Memory Price Hikes and AI Investment Risks Accelerate the Memory Downturn'라는 제목으로 메모리 가격 상승 둔화와 AI 투자 리스크를 이미 경고했다 (Jing Jie Yu, Morningstar)",
+        "CXMT는 2026년 12월 9일부터 12월 25일 사이 자사주 1352.04만주(총 발행주식의 0.02%)를 약 5억 위안에 매입하는 첫 자사주 매입을 실시했다 (출처: 超能网/expreview.com)",
+        "CXMT는 2026년 7월 27일 상하이거래소 상장 첫날 주가가 거의 500% 폭등했을 만큼 변동성이 큰 종목이며, 2026년 6월 미 국방부가 CXMT를 중국 군 관련 기업 리스트에 추가한 바 있다 (Wikipedia)"
+      ],
+      "keywords": [
+        "CXMT",
+        "중국 반도체",
+        "미중 반도체 규제",
+        "DRAM 가격",
+        "수출 통제",
+        "자사주 매입"
+      ],
+      "source_url": "https://finance.yahoo.com/quote/688825.SS"
+    },
     {
       "id": "20261227_market_signals_01",
       "date": "2026-12-27",
