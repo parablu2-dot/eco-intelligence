@@ -1,0 +1,150 @@
+{
+  "type": "daily",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T02:22:43.179Z",
+  "axis_counts": {
+    "geopolitics": 0,
+    "polarization": 0,
+    "fed_policy": 0,
+    "productivity_ai": 0,
+    "us_investment": 0,
+    "rates_fx": 0,
+    "commodities_energy": 0,
+    "market_signals": 1
+  },
+  "key_indicators": [
+    {
+      "axis": "market_signals",
+      "label": "잔존율 (KOSPI÷USD/KRW, 달러기준 피크 대비)",
+      "unit": "%",
+      "source": "computed",
+      "series_id": "RETENTION_RATE",
+      "source_url": null,
+      "value": 65.18897153276838,
+      "value_date": "2026-12-28",
+      "basis_date": "2026-12-28",
+      "derived_from": [
+        "kospi",
+        "usdkrw"
+      ],
+      "input_dates": {
+        "kospi": "2026-12-28",
+        "usdkrw": "2026-12-28"
+      },
+      "frequency": "D",
+      "indicator_id": "retention_rate",
+      "formula": "kospi_div_usdkrw",
+      "peak_date": "2026-06-22",
+      "fetched_at": "2026-12-28T02:15:38.345Z",
+      "week_change_pct": -1.5447339062918986,
+      "week_change_basis_date": "2026-12-21",
+      "date": "2026-12-28",
+      "lag_days": 0,
+      "lag_calendar": "FX+KRX",
+      "lag_calendar_days": 0
+    },
+    {
+      "axis": "market_signals",
+      "label": "원/달러 환율",
+      "unit": "KRW",
+      "source": "Yahoo Finance",
+      "series_id": "KRW=X",
+      "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
+      "value": 1336.38,
+      "value_date": "2026-12-28",
+      "fetched_at": "2026-12-28T02:15:38.345Z",
+      "frequency": "D",
+      "indicator_id": "usdkrw",
+      "week_change_pct": -0.44845234688445734,
+      "week_change_basis_date": "2026-12-21",
+      "date": "2026-12-28",
+      "lag_days": 0,
+      "lag_calendar": "FX",
+      "lag_calendar_days": 0
+    },
+    {
+      "axis": "market_signals",
+      "label": "코스피",
+      "unit": "index",
+      "source": "Yahoo Finance",
+      "series_id": "^KS11",
+      "source_url": "https://finance.yahoo.com/quote/%5EKS11",
+      "value": 5185.26,
+      "value_date": "2026-12-28",
+      "fetched_at": "2026-12-28T02:15:38.345Z",
+      "frequency": "D",
+      "indicator_id": "kospi",
+      "week_change_pct": -1.9862588577204725,
+      "week_change_basis_date": "2026-12-21",
+      "date": "2026-12-28",
+      "lag_days": 0,
+      "lag_calendar": "KRX",
+      "lag_calendar_days": 0
+    },
+    {
+      "axis": "market_signals",
+      "group": "bond",
+      "label": "미국 30년물 국채금리",
+      "unit": "%",
+      "source": "FRED",
+      "series_id": "DGS30",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "value": 5.41,
+      "value_date": "2026-12-22",
+      "fetched_at": "2026-12-28T02:15:38.345Z",
+      "frequency": "D",
+      "indicator_id": "us30y",
+      "week_change_pct": 3.244274809160304,
+      "week_change_basis_date": "2026-12-15",
+      "date": "2026-12-22",
+      "lag_days": 2,
+      "lag_calendar": "US_GOV",
+      "lag_calendar_days": 6
+    },
+    {
+      "axis": "market_signals",
+      "label": "엔/달러 환율",
+      "unit": "JPY",
+      "source": "Yahoo Finance",
+      "series_id": "JPY=X",
+      "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
+      "value": 162.144,
+      "value_date": "2026-12-28",
+      "fetched_at": "2026-12-28T02:15:38.345Z",
+      "frequency": "D",
+      "indicator_id": "usdjpy",
+      "week_change_pct": 0.2801675748054996,
+      "week_change_basis_date": "2026-12-21",
+      "date": "2026-12-28",
+      "lag_days": 0,
+      "lag_calendar": "FX",
+      "lag_calendar_days": 0
+    }
+  ],
+  "points": [
+    {
+      "title": "미 하원 반도체 수출규제 통과가 CXMT 주가 급락 직접 촉발",
+      "body": "CXMT 주가는 12월 20일 41.38위안에서 28일 35.89위안으로 일주일 새 약 -13.3% 하락했다. 이는 12월 22일 보도된 미국 하원의 신규 칩 수출규제 통과와 이에 대응한 중국 정부의 CXMT·YMTC 소환 조치라는 외부 지정학적 충격이 모회사 장신커지 주가(12/21 -3.02%, 12/25 36.98위안)까지 끌어내린 결과로 해석된다.",
+      "axes": [
+        "지정학",
+        "생산성AI"
+      ]
+    },
+    {
+      "title": "메모리 다운턴 경고가 이미 선행, 정책 충격이 하락 증폭",
+      "body": "12월 7일 Morningstar는 메모리 가격 상승 둔화와 AI 투자 리스크가 메모리 다운턴을 가속화한다고 경고한 바 있다. 즉 이번 급락은 순수 지정학 이벤트라기보다, 이미 취약해진 펀더멘털 위에 수출규제라는 정책 충격이 겹쳐 하락폭을 키운 복합적 성격을 띤다.",
+      "axes": [
+        "생산성AI",
+        "원자재에너지"
+      ]
+    },
+    {
+      "title": "자사주 매입에도 정책 리스크가 투심 압도",
+      "body": "CXMT는 12월 9~25일 발행주식 0.02%(약 5억 위안)를 매입하며 주가 방어를 시도했으나, 미 국방부의 군 관련 기업 지정(2026.6) 이력과 이번 수출규제 이슈가 겹치며 펀더멘털·자사주 매입보다 지정학적 정책 리스크가 중국 반도체 종목의 주가 변동성을 지배하고 있음을 보여준다.",
+      "axes": [
+        "지정학",
+        "미국투자"
+      ]
+    }
+  ]
+}
