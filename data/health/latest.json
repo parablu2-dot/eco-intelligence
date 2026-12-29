@@ -1,32 +1,50 @@
 {
-  "generated_at": "2026-12-28T02:22:28.185Z",
+  "generated_at": "2026-12-29T04:24:46.784Z",
   "status": "fail",
   "fail_count": 3,
-  "warn_count": 3,
+  "warn_count": 6,
   "checks": [
     {
       "level": "fail",
       "area": "notes",
       "target": "polarization",
-      "message": "9일째 새 노트 0건 (마지막 20261219, 기준 7일)"
+      "message": "10일째 새 노트 0건 (마지막 20261219, 기준 7일)"
+    },
+    {
+      "level": "warn",
+      "area": "notes",
+      "target": "fed_policy",
+      "message": "7일째 새 노트 0건 (마지막 20261222, fail 기준 14일)"
     },
     {
       "level": "warn",
       "area": "notes",
       "target": "productivity_ai",
-      "message": "9일째 새 노트 0건 (마지막 20261219, fail 기준 21일)"
+      "message": "10일째 새 노트 0건 (마지막 20261219, fail 기준 21일)"
+    },
+    {
+      "level": "warn",
+      "area": "notes",
+      "target": "us_investment",
+      "message": "7일째 새 노트 0건 (마지막 20261222, fail 기준 14일)"
     },
     {
       "level": "fail",
       "area": "notes",
       "target": "commodities_energy",
-      "message": "10일째 새 노트 0건 (마지막 20261218, 기준 7일)"
+      "message": "11일째 새 노트 0건 (마지막 20261218, 기준 7일)"
+    },
+    {
+      "level": "warn",
+      "area": "crawl",
+      "target": "fed_policy",
+      "message": "Federal Reserve - Press Releases 연속 1회 실패: HTTP 404"
     },
     {
       "level": "fail",
       "area": "crawl",
       "target": "commodities_energy",
-      "message": "EIA - Today in Energy 연속 10회 실패: HTTP 403"
+      "message": "EIA - Today in Energy 연속 11회 실패: HTTP 403"
     },
     {
       "level": "warn",
