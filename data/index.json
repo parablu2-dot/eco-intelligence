@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T01:47:32.851Z",
+  "generated_at": "2026-12-30T02:06:35.295Z",
   "counts": {
     "geopolitics": 484,
     "polarization": 359,
-    "fed_policy": 92,
+    "fed_policy": 93,
     "productivity_ai": 63,
     "us_investment": 90,
     "rates_fx": 56,
@@ -11,6 +11,32 @@
     "market_signals": 346
   },
   "notes": [
+    {
+      "id": "20261230_fed_policy_01",
+      "date": "2026-12-29",
+      "axis": "fed_policy",
+      "headline": "연방 금융감독 기관들, 커뮤니티 재투자법(CRA) 규정에 따른 연간 자산규모 기준선 발표",
+      "facts": [
+        "미 연방준비제도 및 기타 금융감독 기관들이 2026년 12월 29일 커뮤니티 재투자법(Community Reinvestment Act, CRA) 규정에 따른 연간 자산규모 기준선을 발표함",
+        "CRA 규정상 자산규모 기준선은 금융기관의 규제 분류 및 의무 기준을 결정하는 주요 지표로 작용"
+      ],
+      "keywords": [
+        "커뮤니티재투자법",
+        "자산규모기준선",
+        "금융감독",
+        "은행규제",
+        "연준공시"
+      ],
+      "linked_axes": [
+        "us_investment"
+      ],
+      "watchlist": [
+        "CRA 규정 변경이 소규모·중규모 금융기관의 규제 부담에 미치는 영향",
+        "지역 커뮤니티 투자 의무의 실행 차별성 가능성"
+      ],
+      "vault_pointer": "fed_policy/2026/12/CRA_asset_threshold_20261229",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
+    },
     {
       "id": "20261228_market_signals_01",
       "date": "2026-12-28",
