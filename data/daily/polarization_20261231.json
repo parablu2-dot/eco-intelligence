@@ -1,0 +1,27 @@
+[
+  {
+    "id": "20261231_polarization_01",
+    "date": "2026-12-30",
+    "axis": "polarization",
+    "headline": "CBO, 연간 사회과학 학술대회에서 거시경제 양극화 연구 발표 예정",
+    "facts": [
+      "미 의회예산국(CBO) 분석가들이 Allied Social Science Associations 연례 회의에서 연구 발표 예정 (발표 일정 구체 명시 없음)",
+      "CBO의 진행 중인 연구에 대해 미국 전역 학자들로부터 피드백 수집 목표"
+    ],
+    "keywords": [
+      "CBO 거시경제 연구",
+      "소득·자산 양극화",
+      "학술 피드백 체계"
+    ],
+    "linked_axes": [
+      "us_investment",
+      "productivity_ai"
+    ],
+    "watchlist": [
+      "CBO 양극화 연구의 정책 반영 경로 불명확",
+      "학술 피드백이 의회 예산 정책에 미치는 실제 영향도 모니터링 필요"
+    ],
+    "vault_pointer": "cbo/publications/63033_assa_presentation_2026",
+    "source_url": "https://www.cbo.gov/publication/63033"
+  }
+]
