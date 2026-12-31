@@ -1,0 +1,11 @@
+[
+  {
+    "axis": "productivity_ai",
+    "source_name": "NIST - News",
+    "source_tier": "primary",
+    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+    "summary_raw": "As noted in our recent Joint Statement, the U.S. government has determined that mathematical discoveries by US frontier SI labs have revealed novel findings that pose a risk to some traditional public key cryptography. Our assessment has not changed",
+    "published": "Wed, 30 Dec 2026 12:00:00 +0000",
+    "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+  }
+]

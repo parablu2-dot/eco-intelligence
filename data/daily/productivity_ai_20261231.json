@@ -1,0 +1,30 @@
+[
+  {
+    "id": "20261231_productivity_ai_01",
+    "date": "2026-12-30",
+    "axis": "productivity_ai",
+    "headline": "미국 정부, 양자컴퓨팅 위협으로부터 기존 공개키 암호화 보안 재평가",
+    "facts": [
+      "미국 정부는 2026년 12월 30일 양자암호화 관련 추가 공동성명을 발표 (NIST 뉴스)",
+      "미국 프론티어 SI(과학정보) 랩의 수학적 발견이 기존 공개키 암호화에 위험을 초래할 수 있음을 확인 (source: NIST)",
+      "미국 정부의 위험평가는 최근 공동성명 이후 변경되지 않음"
+    ],
+    "keywords": [
+      "양자암호화",
+      "공개키암호화",
+      "암호화보안",
+      "미국정부",
+      "NIST"
+    ],
+    "linked_axes": [
+      "fed_policy",
+      "us_investment"
+    ],
+    "watchlist": [
+      "양자컴퓨팅 상용화 타임라인과 기존 암호화 체계의 보안 전환 시간차 리스크",
+      "민간 기술 기업의 양자내성 암호화(post-quantum cryptography) 채택 속도 지연 가능성",
+      "핵심 인프라 및 금융시스템의 암호화 대전환 비용 부담"
+    ],
+    "source_url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+  }
+]
