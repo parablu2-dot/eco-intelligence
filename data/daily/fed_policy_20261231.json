@@ -1,0 +1,32 @@
+[
+  {
+    "id": "20261231_fed_policy_01",
+    "date": "2026-12-30",
+    "axis": "fed_policy",
+    "headline": "연방공개시장위원회 12월 8-9일 회의록 발표",
+    "facts": [
+      "연방공개시장위원회(FOMC) 회의 개최: 2026년 12월 8-9일",
+      "회의록 공개일: 2026년 12월 30일",
+      "출처: 연방준비제도 공식 보도자료 (Federal Reserve Press Releases)"
+    ],
+    "watchlist": [
+      "회의 주요 결정사항 및 정책 방향 세부 내용 미확인",
+      "금리 결정 여부 및 구체적 수준 미확인",
+      "향후 통화정책 경로에 대한 위원회 평가 미확인"
+    ],
+    "keywords": [
+      "FOMC",
+      "통화정책",
+      "연준",
+      "12월 회의록",
+      "금리정책",
+      "경제전망"
+    ],
+    "linked_axes": [
+      "rates_fx",
+      "market_signals"
+    ],
+    "vault_pointer": "fed/fomc_minutes/2026-12-30_FOMC_minutes_dec8-9.txt",
+    "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+  }
+]
