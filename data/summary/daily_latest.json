@@ -1,12 +1,12 @@
 {
   "type": "daily",
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T02:59:43.669Z",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T03:03:10.056Z",
   "axis_counts": {
-    "geopolitics": 0,
-    "polarization": 0,
+    "geopolitics": 3,
+    "polarization": 1,
     "fed_policy": 1,
-    "productivity_ai": 0,
+    "productivity_ai": 1,
     "us_investment": 0,
     "rates_fx": 0,
     "commodities_energy": 0,
@@ -20,7 +20,7 @@
       "source": "computed",
       "series_id": "RETENTION_RATE",
       "source_url": null,
-      "value": 64.8842211696645,
+      "value": 65.38040628194489,
       "value_date": "2026-12-30",
       "basis_date": "2026-12-30",
       "derived_from": [
@@ -29,19 +29,19 @@
       ],
       "input_dates": {
         "kospi": "2026-12-30",
-        "usdkrw": "2026-12-30"
+        "usdkrw": "2026-12-31"
       },
       "frequency": "D",
       "indicator_id": "retention_rate",
       "formula": "kospi_div_usdkrw",
       "peak_date": "2026-06-22",
-      "fetched_at": "2026-12-30T02:52:17.659Z",
-      "week_change_pct": -1.1987053881086709,
+      "fetched_at": "2026-12-31T02:52:15.634Z",
+      "week_change_pct": -0.44314832698193524,
       "week_change_basis_date": "2026-12-23",
       "date": "2026-12-30",
       "lag_days": 0,
       "lag_calendar": "FX+KRX",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -50,14 +50,14 @@
       "source": "Yahoo Finance",
       "series_id": "KRW=X",
       "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
-      "value": 1335.58,
-      "value_date": "2026-12-30",
-      "fetched_at": "2026-12-30T02:52:17.659Z",
+      "value": 1330.96,
+      "value_date": "2026-12-31",
+      "fetched_at": "2026-12-31T02:52:15.634Z",
       "frequency": "D",
       "indicator_id": "usdkrw",
-      "week_change_pct": -0.0561205749590247,
-      "week_change_basis_date": "2026-12-23",
-      "date": "2026-12-30",
+      "week_change_pct": -0.39588400374181204,
+      "week_change_basis_date": "2026-12-24",
+      "date": "2026-12-31",
       "lag_days": 0,
       "lag_calendar": "FX",
       "lag_calendar_days": 0
@@ -69,17 +69,17 @@
       "source": "Yahoo Finance",
       "series_id": "^KS11",
       "source_url": "https://finance.yahoo.com/quote/%5EKS11",
-      "value": 5157.93,
+      "value": 5177.8,
       "value_date": "2026-12-30",
-      "fetched_at": "2026-12-30T02:52:17.659Z",
+      "fetched_at": "2026-12-31T02:52:15.634Z",
       "frequency": "D",
       "indicator_id": "kospi",
-      "week_change_pct": -1.2541532427117978,
+      "week_change_pct": -0.8737525829379531,
       "week_change_basis_date": "2026-12-23",
       "date": "2026-12-30",
       "lag_days": 0,
       "lag_calendar": "KRX",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -89,14 +89,14 @@
       "source": "FRED",
       "series_id": "DGS30",
       "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "value": 5.44,
-      "value_date": "2026-12-28",
-      "fetched_at": "2026-12-30T02:52:17.659Z",
+      "value": 5.46,
+      "value_date": "2026-12-29",
+      "fetched_at": "2026-12-31T02:52:15.634Z",
       "frequency": "D",
       "indicator_id": "us30y",
-      "week_change_pct": 0.5545286506469547,
-      "week_change_basis_date": "2026-12-21",
-      "date": "2026-12-28",
+      "week_change_pct": 0.9242144177449136,
+      "week_change_basis_date": "2026-12-22",
+      "date": "2026-12-29",
       "lag_days": 1,
       "lag_calendar": "US_GOV",
       "lag_calendar_days": 2
@@ -108,14 +108,14 @@
       "source": "Yahoo Finance",
       "series_id": "JPY=X",
       "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
-      "value": 162.771,
-      "value_date": "2026-12-30",
-      "fetched_at": "2026-12-30T02:52:17.659Z",
+      "value": 162.369,
+      "value_date": "2026-12-31",
+      "fetched_at": "2026-12-31T02:52:15.634Z",
       "frequency": "D",
       "indicator_id": "usdjpy",
-      "week_change_pct": 0.7190233936509703,
-      "week_change_basis_date": "2026-12-23",
-      "date": "2026-12-30",
+      "week_change_pct": 0.34608349525641197,
+      "week_change_basis_date": "2026-12-24",
+      "date": "2026-12-31",
       "lag_days": 0,
       "lag_calendar": "FX",
       "lag_calendar_days": 0
@@ -123,10 +123,25 @@
   ],
   "points": [
     {
-      "title": "연준 등 금융감독기관, CRA 자산규모 기준선 연례 갱신",
-      "body": "연방준비제도를 포함한 금융감독 기관들이 2026년 12월 29일 커뮤니티재투자법(CRA) 규정에 따른 연간 자산규모 기준선을 발표했다. 이 기준선은 은행의 규제 분류와 CRA 의무 수준을 가르는 핵심 지표로, 매년 인플레이션 등을 반영해 조정된다. 통화정책 방향성보다는 감독·행정 절차적 성격이 강해 시장 영향은 제한적일 것으로 보인다.",
+      "title": "미국, 쿠바 압박을 축으로 반구 외교 공조 강화",
+      "body": "국무장관 루비오가 캐나다(아난드)·콜롬비아(데 라 에스프리엘라)와 잇따라 통화하며 쿠바 정권의 개혁 필요성과 테러조직(ELN 등 FTO) 지원 차단을 공동 의제로 제기했다. 동시에 정책기획국장에 Jay Mens를 임명해 국무장관에게 정책 분석·조언 체계를 재정비하는 움직임도 포착됐다. 이는 쿠바를 매개로 한 서반구 안보·경제 협력 라인을 강화하려는 일관된 흐름으로 해석된다.",
       "axes": [
-        "fed_policy"
+        "geopolitics"
+      ]
+    },
+    {
+      "title": "FOMC 12월 회의록 공개, 통화정책 스탠스 재확인 기회",
+      "body": "12월 8-9일 FOMC 회의 결과에 대한 회의록이 12월 30일 발표되며 향후 금리 경로에 대한 위원들의 논의 뉘앙스가 공개됐다. 이는 금리·환율 축에 즉각적인 해석 재료를 제공할 수 있어 시장의 금리 기대 조정 여부가 관건이다.",
+      "axes": [
+        "fed_policy",
+        "rates_fx"
+      ]
+    },
+    {
+      "title": "양자컴퓨팅발 암호화 위협, 보안 인프라 재평가 압력",
+      "body": "NIST는 프론티어 과학정보 랩의 수학적 발견이 기존 공개키 암호화 체계에 실질적 위험을 가할 수 있음을 공동성명으로 재확인했다. 정부의 위험평가 자체는 변경되지 않았지만, AI·양자 기술 발전이 핵심 인프라 보안에 미치는 구조적 함의가 지속적으로 부각되고 있다.",
+      "axes": [
+        "productivity_ai"
       ]
     }
   ]
