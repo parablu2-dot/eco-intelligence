@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T02:57:51.274Z",
+  "generated_at": "2026-12-31T01:31:50.080Z",
   "counts": {
-    "geopolitics": 484,
+    "geopolitics": 487,
     "polarization": 359,
     "fed_policy": 93,
     "productivity_ai": 63,
@@ -11,6 +11,82 @@
     "market_signals": 346
   },
   "notes": [
+    {
+      "id": "20261231_geopolitics_03",
+      "date": "2026-12-30",
+      "axis": "geopolitics",
+      "headline": "미국-콜롬비아 외교 협력 강화: 쿠바 정권 견제 및 마약테러 조직 퇴치 협의",
+      "facts": [
+        "2026년 12월 29일 마르코 루비오 미국 국무장관이 아벨라르도 데 라 에스프리엘라 콜롬비아 대통령과 통화 (미 국무부 발표, 2026-12-30)",
+        "통화 주제: 쿠바 국민의 자유 수호, 마약테러 조직 퇴치 협력, 상호 경제·통상 기회 증진",
+        "콜롬비아는 쿠바 정권의 테러조직(FTO) 지원 범위를 직접 경험한 국가로 명시 (ELN 포함)"
+      ],
+      "keywords": [
+        "미-콜롬비아 외교",
+        "쿠바 정권",
+        "마약테러 조직",
+        "ELN",
+        "지역 안보"
+      ],
+      "linked_axes": [
+        "us_investment"
+      ],
+      "watchlist": [
+        "콜롬비아 국경 지역 카리브해 통제 경향성 (해상 마약 운송로 차단 효율성)",
+        "쿠바-베네수엘라-ELN 축의 체계적 연대 강화 가능성"
+      ],
+      "vault_pointer": "state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-colombian-president-de-la-espriella-4",
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-colombian-president-de-la-espriella-4/"
+    },
+    {
+      "id": "20261231_geopolitics_02",
+      "date": "2026-12-30",
+      "axis": "geopolitics",
+      "headline": "미국-캐나다 양국, 반구 내 안보·경제·지역 문제 협의 및 쿠바 개혁 촉구",
+      "facts": [
+        "2026년 12월 30일 미 국무부 마르코 루비오 장관이 캐나다 외교부장관 아니타 아난드와 통화 (공식 발표)",
+        "통화 주제: 반구 내 안보, 경제, 지역적 도전 과제",
+        "미국, 쿠바의 즉각적이고 의미 있는 개혁의 필요성 재강조",
+        "미국, 미국민을 직접적 국가안보 위협으로부터 보호할 의무 재확인"
+      ],
+      "keywords": [
+        "미-캐나다 외교",
+        "쿠바 정책",
+        "반구 안보"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "market_signals"
+      ],
+      "watchlist": [
+        "미국-쿠바 관계 경색에 따른 반구 내 지정학적 긴장 심화",
+        "캐나다의 쿠바 정책 입장과 미국 간 조율 가능성"
+      ],
+      "vault_pointer": "state.gov/releases/2026-12-30/rubio-anand-call",
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-canadian-minister-of-foreign-affairs-anand-3/"
+    },
+    {
+      "id": "20261231_geopolitics_01",
+      "date": "2026-12-30",
+      "axis": "geopolitics",
+      "headline": "미국무부, Jay Mens를 정책기획국장으로 임명",
+      "facts": [
+        "2026년 12월 30일 미국무부가 Jay Mens를 정책기획국(Office of Policy Planning) 국장으로 임명 발표",
+        "Mens는 정책기획국 스태프 및 국무부 고문실 스태프로 근무한 경력 보유",
+        "정책기획국은 국무장관에게 정책 분석 및 조언을 제공하는 기능 담당"
+      ],
+      "keywords": [
+        "국무부 인사",
+        "정책기획국",
+        "정책 리더십"
+      ],
+      "linked_axes": [],
+      "watchlist": [
+        "Mens의 정책기획국장 취임이 미국 외교정책 방향성에 미칠 구체적 영향",
+        "민간부문·학계 경험이 국무부 정책 결정 프로세스에 반영되는 범위"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/appointment-of-jay-mens-as-director-of-policy-planning/"
+    },
     {
       "id": "20261230_fed_policy_01",
       "date": "2026-12-29",
