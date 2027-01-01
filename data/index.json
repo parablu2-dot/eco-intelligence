@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:45:22.847Z",
+  "generated_at": "2027-01-01T03:10:14.830Z",
   "counts": {
     "geopolitics": 488,
     "polarization": 360,
@@ -8,9 +8,36 @@
     "us_investment": 90,
     "rates_fx": 56,
     "commodities_energy": 70,
-    "market_signals": 346
+    "market_signals": 347
   },
   "notes": [
+    {
+      "id": "20270101_market_signals_01",
+      "date": "2027-01-01",
+      "axis": "market_signals",
+      "headline": "Micron(MU) 주가가 2026-12-17 고점($859.81) 이후 2주 연속 급락해 12/31 $677.90까지 약 9거래일 연속 하락, 전주 대비 -10.5%를 기록",
+      "facts": [
+        "Yahoo Finance 기준 MU는 2026-12-31 680.03 수준으로, 전주 대비 -10.5% 하락했다 (source: https://finance.yahoo.com/quote/MU).",
+        "On December 31, 2026, Micron Technology MU shares were on track for a ninth consecutive daily decline, a losing streak not seen since November 2015, with the cumulative drop since December 17 roughly 22% (GuruFocus, 2026-12-31).",
+        "Micron (MU) stock fell roughly 5% to 8% in after-hours trading on December 17, 2026, pulling back from its $859.81 close after fiscal Q1 2027 results beat estimates — 즉 어닝 서프라이즈에도 불구한 '실적 호조 매도(sell the beat)' 현상으로 펀더멘털 이벤트가 하락의 시발점이었다 (Yahoo Finance, 2026-12-17).",
+        "Micron Technology (MU) stock fell 4.5% on Tuesday, Dec. 29, 2026, after a new forecast said the run-up in memory chip prices is about to lose some steam, as TrendForce projected DRAM prices to rise only 3%-8% next quarter versus a prior 10%-15% forecast (Fool.com/Yahoo Finance, 2026-12-29) — 이는 산업 수급 펀더멘털 변화에 해당.",
+        "Financial media tied part of the drop to US chip export controls after President Trump said he would sign a new bill, and per CNBC the House passed the package 331 to 0 on December 21, with Micron declining 3.3% the next day (heygotrade, 2026-12-24) — 정책/지정학적 외부 충격 요인.",
+        "US removes China's CXMT from Pentagon list of Chinese military companies, Micron slides, as the delisting gives memory chip buyers a new competitive/negotiating alternative (SeekingAlpha, 2026-12-28; Investing.com, 2026-12-30).",
+        "US stocks fell on Tuesday as investors assessed the geopolitical fallout from the US's attack on Cuba, a curveball for traders in the final week of the year, while chip stocks moved lower and Micron led losses, falling 4.8% (Yahoo Finance, 2026-12-29) — 반도체 업종 전반에 영향을 준 무관한 외부 지정학적 충격.",
+        "A Micron director, MaryAnn Wright, sold nearly $4 million of stock during the seven-day slide even as shares remained 152% higher for the year (Yahoo Finance, 2026-12-31).",
+        "Despite the selloff, fundamentals remained strong: revenue grew 332.9% over the last twelve months versus a median of 18.4% for S&P 500 Information Technology stocks, and the stock traded at 6.7 times trailing earnings against a market median of 30.1 (Trefis, 2026-12-29).",
+        "결론적으로 이번 급락은 단일 원인이 아니라 펀더멘털 요인(DRAM 가격 상승세 둔화 전망, TrendForce 보고서)과 무관해 보이는 외부 충격(반도체 수출규제 법안, 중국 CXMT의 펜타곤 리스트 제외, 쿠바 군사작전에 따른 지정학적 불안, 내부자 매도)이 복합적으로 작용한 사례다."
+      ],
+      "keywords": [
+        "마이크론",
+        "메모리반도체",
+        "DRAM가격",
+        "반도체수출규제",
+        "CXMT",
+        "지정학리스크"
+      ],
+      "source_url": "https://finance.yahoo.com/quote/MU"
+    },
     {
       "id": "20270101_geopolitics_01",
       "date": "2026-12-31",
