@@ -1,16 +1,16 @@
 {
   "type": "daily",
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T03:03:10.056Z",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T03:14:21.122Z",
   "axis_counts": {
-    "geopolitics": 3,
-    "polarization": 1,
-    "fed_policy": 1,
-    "productivity_ai": 1,
+    "geopolitics": 1,
+    "polarization": 0,
+    "fed_policy": 0,
+    "productivity_ai": 0,
     "us_investment": 0,
     "rates_fx": 0,
     "commodities_energy": 0,
-    "market_signals": 0
+    "market_signals": 1
   },
   "key_indicators": [
     {
@@ -35,13 +35,13 @@
       "indicator_id": "retention_rate",
       "formula": "kospi_div_usdkrw",
       "peak_date": "2026-06-22",
-      "fetched_at": "2026-12-31T02:52:15.634Z",
+      "fetched_at": "2027-01-01T02:58:43.785Z",
       "week_change_pct": -0.44314832698193524,
       "week_change_basis_date": "2026-12-23",
       "date": "2026-12-30",
       "lag_days": 0,
       "lag_calendar": "FX+KRX",
-      "lag_calendar_days": 1
+      "lag_calendar_days": 2
     },
     {
       "axis": "market_signals",
@@ -50,17 +50,17 @@
       "source": "Yahoo Finance",
       "series_id": "KRW=X",
       "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
-      "value": 1330.96,
+      "value": 1330.31,
       "value_date": "2026-12-31",
-      "fetched_at": "2026-12-31T02:52:15.634Z",
+      "fetched_at": "2027-01-01T02:58:43.785Z",
       "frequency": "D",
       "indicator_id": "usdkrw",
-      "week_change_pct": -0.39588400374181204,
+      "week_change_pct": -0.4445275958840078,
       "week_change_basis_date": "2026-12-24",
       "date": "2026-12-31",
       "lag_days": 0,
       "lag_calendar": "FX",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     },
     {
       "axis": "market_signals",
@@ -71,7 +71,7 @@
       "source_url": "https://finance.yahoo.com/quote/%5EKS11",
       "value": 5177.8,
       "value_date": "2026-12-30",
-      "fetched_at": "2026-12-31T02:52:15.634Z",
+      "fetched_at": "2027-01-01T02:58:43.785Z",
       "frequency": "D",
       "indicator_id": "kospi",
       "week_change_pct": -0.8737525829379531,
@@ -79,7 +79,7 @@
       "date": "2026-12-30",
       "lag_days": 0,
       "lag_calendar": "KRX",
-      "lag_calendar_days": 1
+      "lag_calendar_days": 2
     },
     {
       "axis": "market_signals",
@@ -89,14 +89,14 @@
       "source": "FRED",
       "series_id": "DGS30",
       "source_url": "https://fred.stlouisfed.org/series/DGS30",
-      "value": 5.46,
-      "value_date": "2026-12-29",
-      "fetched_at": "2026-12-31T02:52:15.634Z",
+      "value": 5.47,
+      "value_date": "2026-12-30",
+      "fetched_at": "2027-01-01T02:58:43.785Z",
       "frequency": "D",
       "indicator_id": "us30y",
-      "week_change_pct": 0.9242144177449136,
-      "week_change_basis_date": "2026-12-22",
-      "date": "2026-12-29",
+      "week_change_pct": 0.9225092250922476,
+      "week_change_basis_date": "2026-12-23",
+      "date": "2026-12-30",
       "lag_days": 1,
       "lag_calendar": "US_GOV",
       "lag_calendar_days": 2
@@ -108,40 +108,40 @@
       "source": "Yahoo Finance",
       "series_id": "JPY=X",
       "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
-      "value": 162.369,
+      "value": 162.75,
       "value_date": "2026-12-31",
-      "fetched_at": "2026-12-31T02:52:15.634Z",
+      "fetched_at": "2027-01-01T02:58:43.785Z",
       "frequency": "D",
       "indicator_id": "usdjpy",
-      "week_change_pct": 0.34608349525641197,
+      "week_change_pct": 0.5815462856393836,
       "week_change_basis_date": "2026-12-24",
       "date": "2026-12-31",
       "lag_days": 0,
       "lag_calendar": "FX",
-      "lag_calendar_days": 0
+      "lag_calendar_days": 1
     }
   ],
   "points": [
     {
-      "title": "미국, 쿠바 압박을 축으로 반구 외교 공조 강화",
-      "body": "국무장관 루비오가 캐나다(아난드)·콜롬비아(데 라 에스프리엘라)와 잇따라 통화하며 쿠바 정권의 개혁 필요성과 테러조직(ELN 등 FTO) 지원 차단을 공동 의제로 제기했다. 동시에 정책기획국장에 Jay Mens를 임명해 국무장관에게 정책 분석·조언 체계를 재정비하는 움직임도 포착됐다. 이는 쿠바를 매개로 한 서반구 안보·경제 협력 라인을 강화하려는 일관된 흐름으로 해석된다.",
+      "title": "칩 관련 지정학 충격이 반도체 주가를 직접 강타",
+      "body": "미국의 쿠바 공격 소식이 전해진 2026-12-29 반도체주가 일제히 하락했고 Micron은 4.8% 급락했다. 같은 시기 하원을 331대0으로 통과한 반도체 수출규제 법안(12/21)과 중국 CXMT의 펜타곤 리스트 제외(12/28) 조치도 잇따라 주가에 부정적으로 작용했다. 지정학적 이벤트가 실적과 무관하게 반도체 공급망 심리를 뒤흔드는 전형적 사례다.",
+      "axes": [
+        "geopolitics",
+        "market_signals"
+      ]
+    },
+    {
+      "title": "메모리 가격 피크아웃 우려가 'Sell the Beat' 촉발",
+      "body": "Micron은 2026-12-17 어닝 서프라이즈에도 $859.81에서 매도세가 시작돼 12/31 $677.90까지 9거래일 연속 하락(2015년 11월 이후 최장)했다. 결정적 계기는 TrendForce가 DRAM 가격 상승 전망을 10~15%에서 3~8%로 하향한 12/29 보고서로, 강한 펀더멘털(매출 YoY +332.9%, PER 6.7배)에도 불구하고 수급 피크아웃 우려가 밸류에이션 재조정을 이끌었다.",
+      "axes": [
+        "market_signals"
+      ]
+    },
+    {
+      "title": "콩고 휴전, 다자 중재 체제로 갱신형 합의 도출",
+      "body": "콩고민주공화국과 국가재건전선이 2026-12-31 22시(EAST) 발효되는 1개월 갱신형 인도주의 휴전에 합의했다. 토고 주도의 아프리카연합 중재에 카타르·미국·스위스가 참여하고 COVM·MONUSCO·ICGLR이 감시 체계를 맡아, Minembwe·Hauts Plateaux 등 취약 지역에 인도적 지원이 우선 투입될 예정이다.",
       "axes": [
         "geopolitics"
-      ]
-    },
-    {
-      "title": "FOMC 12월 회의록 공개, 통화정책 스탠스 재확인 기회",
-      "body": "12월 8-9일 FOMC 회의 결과에 대한 회의록이 12월 30일 발표되며 향후 금리 경로에 대한 위원들의 논의 뉘앙스가 공개됐다. 이는 금리·환율 축에 즉각적인 해석 재료를 제공할 수 있어 시장의 금리 기대 조정 여부가 관건이다.",
-      "axes": [
-        "fed_policy",
-        "rates_fx"
-      ]
-    },
-    {
-      "title": "양자컴퓨팅발 암호화 위협, 보안 인프라 재평가 압력",
-      "body": "NIST는 프론티어 과학정보 랩의 수학적 발견이 기존 공개키 암호화 체계에 실질적 위험을 가할 수 있음을 공동성명으로 재확인했다. 정부의 위험평가 자체는 변경되지 않았지만, AI·양자 기술 발전이 핵심 인프라 보안에 미치는 구조적 함의가 지속적으로 부각되고 있다.",
-      "axes": [
-        "productivity_ai"
       ]
     }
   ]
