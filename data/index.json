@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T03:00:02.596Z",
+  "generated_at": "2027-01-01T01:48:50.177Z",
   "counts": {
-    "geopolitics": 487,
+    "geopolitics": 488,
     "polarization": 360,
     "fed_policy": 94,
     "productivity_ai": 64,
@@ -11,6 +11,37 @@
     "market_signals": 346
   },
   "notes": [
+    {
+      "id": "20270101_geopolitics_01",
+      "date": "2026-12-31",
+      "axis": "geopolitics",
+      "headline": "콩고민주공화국과 국가재건전선, 인도주의 휴전 합의 (2026년 12월 31일 발효, 1개월 갱신 가능)",
+      "facts": [
+        "콩고민주공화국 정부와 국가재건전선(Front for the Refoundation of the Nation)이 인도주의 휴전안에 합의 (2026-12-31 발표)",
+        "휴전은 콩고 동부 시간(EAST) 기준 2026-12-31 22:00에 발효, 1개월 기간 및 양측 합의에 따른 갱신 가능",
+        "휴전 감시 및 검증 메커니즘(COVM) 회의는 2026-11-24에서 2026-12-24 사이 개최됨",
+        "2025-10-14 도하에서 서명된 COVM 설립 협정 기반으로 휴전 모니터링 수행",
+        "인도주의 물자 지원 우선 지역: Minembwe, Hauts Plateaux, Kabunambo, Ruzizi Plain",
+        "2026-04-18 공동성명 및 국제인도법상 의무 준수 원칙 적용",
+        "중재자: 토고 (아프리카연합 중재), 카타르, 미국, 스위스 참여; MONUSCO, 국제대호수지역회의(ICGLR) 감시"
+      ],
+      "keywords": [
+        "콩고 휴전",
+        "인도주의 일시 중지",
+        "동부아프리카 분쟁",
+        "COVM 검증 메커니즘",
+        "미국 중재 외교",
+        "아프리카연합"
+      ],
+      "linked_axes": [],
+      "watchlist": [
+        "휴전 협정 위반 및 교전 재개 가능성",
+        "인도주의 물자 지원 접근성 실제 이행 여부",
+        "1개월 갱신 협상 시 양측 입장 변화"
+      ],
+      "vault_pointer": "us-state-dept/2026-12-31/congo-humanitarian-pause",
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-by-the-representatives-of-the-government-of-the-democratic-republic-of-the-congo-and-of-the-front-for-the-refoundation-of-the-nation-on-a-humanitarian-pause/"
+    },
     {
       "id": "20261231_productivity_ai_01",
       "date": "2026-12-30",
