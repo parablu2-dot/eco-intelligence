@@ -1,6 +1,6 @@
 {
   "axis": "fed_policy",
-  "last_run_at": "2027-01-01T02:03:00.003Z",
+  "last_run_at": "2027-01-02T02:09:18.396Z",
   "sources": [
     {
       "name": "Federal Reserve - Press Releases",
@@ -9,7 +9,7 @@
       "fresh": 0,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2027-01-01T02:03:00.003Z",
+      "last_ok_at": "2027-01-02T02:09:18.396Z",
       "last_fresh_at": "2026-12-31T01:52:21.914Z"
     },
     {
@@ -19,7 +19,7 @@
       "fresh": 0,
       "error": null,
       "consecutive_failures": 0,
-      "last_ok_at": "2027-01-01T02:03:00.003Z",
+      "last_ok_at": "2027-01-02T02:09:18.396Z",
       "last_fresh_at": null
     }
   ]
