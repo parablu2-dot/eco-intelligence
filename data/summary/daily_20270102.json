@@ -1,0 +1,150 @@
+{
+  "type": "daily",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T02:55:29.311Z",
+  "axis_counts": {
+    "geopolitics": 2,
+    "polarization": 0,
+    "fed_policy": 0,
+    "productivity_ai": 0,
+    "us_investment": 0,
+    "rates_fx": 0,
+    "commodities_energy": 0,
+    "market_signals": 1
+  },
+  "key_indicators": [
+    {
+      "axis": "market_signals",
+      "label": "잔존율 (KOSPI÷USD/KRW, 달러기준 피크 대비)",
+      "unit": "%",
+      "source": "computed",
+      "series_id": "RETENTION_RATE",
+      "source_url": null,
+      "value": 65.38040628194489,
+      "value_date": "2026-12-30",
+      "basis_date": "2026-12-30",
+      "derived_from": [
+        "kospi",
+        "usdkrw"
+      ],
+      "input_dates": {
+        "kospi": "2026-12-30",
+        "usdkrw": "2027-01-01"
+      },
+      "frequency": "D",
+      "indicator_id": "retention_rate",
+      "formula": "kospi_div_usdkrw",
+      "peak_date": "2026-06-22",
+      "fetched_at": "2027-01-02T02:47:11.069Z",
+      "week_change_pct": -0.44314832698193524,
+      "week_change_basis_date": "2026-12-23",
+      "date": "2026-12-30",
+      "lag_days": 0,
+      "lag_calendar": "FX+KRX",
+      "lag_calendar_days": 3
+    },
+    {
+      "axis": "market_signals",
+      "label": "원/달러 환율",
+      "unit": "KRW",
+      "source": "Yahoo Finance",
+      "series_id": "KRW=X",
+      "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
+      "value": 1326.8,
+      "value_date": "2027-01-01",
+      "fetched_at": "2027-01-02T02:47:11.069Z",
+      "frequency": "D",
+      "indicator_id": "usdkrw",
+      "week_change_pct": -0.7072029934518276,
+      "week_change_basis_date": "2026-12-24",
+      "date": "2027-01-01",
+      "lag_days": 0,
+      "lag_calendar": "FX",
+      "lag_calendar_days": 1
+    },
+    {
+      "axis": "market_signals",
+      "label": "코스피",
+      "unit": "index",
+      "source": "Yahoo Finance",
+      "series_id": "^KS11",
+      "source_url": "https://finance.yahoo.com/quote/%5EKS11",
+      "value": 5177.8,
+      "value_date": "2026-12-30",
+      "fetched_at": "2027-01-02T02:47:11.069Z",
+      "frequency": "D",
+      "indicator_id": "kospi",
+      "week_change_pct": -0.8737525829379531,
+      "week_change_basis_date": "2026-12-23",
+      "date": "2026-12-30",
+      "lag_days": 0,
+      "lag_calendar": "KRX",
+      "lag_calendar_days": 3
+    },
+    {
+      "axis": "market_signals",
+      "group": "bond",
+      "label": "미국 30년물 국채금리",
+      "unit": "%",
+      "source": "FRED",
+      "series_id": "DGS30",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "value": 5.47,
+      "value_date": "2026-12-30",
+      "fetched_at": "2027-01-02T02:47:11.069Z",
+      "frequency": "D",
+      "indicator_id": "us30y",
+      "week_change_pct": 0.9225092250922476,
+      "week_change_basis_date": "2026-12-23",
+      "date": "2026-12-30",
+      "lag_days": 1,
+      "lag_calendar": "US_GOV",
+      "lag_calendar_days": 3
+    },
+    {
+      "axis": "market_signals",
+      "label": "엔/달러 환율",
+      "unit": "JPY",
+      "source": "Yahoo Finance",
+      "series_id": "JPY=X",
+      "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
+      "value": 162.55,
+      "value_date": "2027-01-01",
+      "fetched_at": "2027-01-02T02:47:11.069Z",
+      "frequency": "D",
+      "indicator_id": "usdjpy",
+      "week_change_pct": 0.4579437710026602,
+      "week_change_basis_date": "2026-12-24",
+      "date": "2027-01-01",
+      "lag_days": 0,
+      "lag_calendar": "FX",
+      "lag_calendar_days": 1
+    }
+  ],
+  "points": [
+    {
+      "title": "미국, 서반구·인태 전역에서 안보·외교 우위 공고화",
+      "body": "미군의 마두로 체포와 100년 기한 베네수엘라 유전 채굴권 확보, 그린란드 영구 기지권 협정, 66개 국제기구 탈퇴 등 2026년 한 해 미국은 개입과 선택적 국제주의를 병행하며 영향력을 재편했다. 아이티에서도 UN GSF 권한 연장을 주도해 갱단 진압을 지원하는 등 서반구 안보 구조 전반에서 주도권을 강화하는 흐름이 뚜렷하다.",
+      "axes": [
+        "geopolitics"
+      ]
+    },
+    {
+      "title": "반도체 수출통제 강화가 AI 공급망 지정학과 맞물려 확산",
+      "body": "트럼프 대통령이 서명 예정인 'Export Controls Modernization Act'(하원 331대 0 통과)는 대중국 반도체 수출을 전방위로 조인 조치로, Pax Silica 서명국이 7개에서 26개로 늘고 AI 공급망 동맹에 56개국이 참여한 흐름과 맞닿아 있다. 이는 지정학 축의 동맹 재편이 실제로 반도체 기업 실적·주가에 영향을 미치는 통로가 되고 있음을 보여준다.",
+      "axes": [
+        "geopolitics",
+        "productivity_ai"
+      ]
+    },
+    {
+      "title": "Micron, 어닝 서프라이즈에도 수출규제·중국 경쟁 우려로 9거래일 연속 급락",
+      "body": "Micron은 12/17 분기매출 전년比 366% 증가와 컨센서스 상회 가이던스를 냈음에도 시간외 6% 하락했고, 이후 수출통제 법안 서명 소식과 CXMT발 경쟁 심화 우려가 겹치며 12/22~31 누적 -20.9%(S&P500 +1.0%와 대비)를 기록했다. Trefis 등은 펀더멘털(매출성장·마진 양호, 밸류에이션 저평가)만으로는 설명되지 않는 정책·지정학 리스크 주도 매도세라고 평가했다.",
+      "axes": [
+        "productivity_ai",
+        "us_investment",
+        "geopolitics"
+      ]
+    }
+  ]
+}
