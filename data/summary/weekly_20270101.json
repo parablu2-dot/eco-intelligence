@@ -1,0 +1,168 @@
+{
+  "type": "weekly",
+  "week_start": "2026-12-26",
+  "week_end": "2027-01-01",
+  "generated_at": "2027-01-02T02:30:52.087Z",
+  "axis_counts": {
+    "geopolitics": 4,
+    "polarization": 1,
+    "fed_policy": 2,
+    "productivity_ai": 1,
+    "us_investment": 0,
+    "rates_fx": 0,
+    "commodities_energy": 0,
+    "market_signals": 4
+  },
+  "note_count": 12,
+  "key_indicators": [
+    {
+      "axis": "market_signals",
+      "label": "잔존율 (KOSPI÷USD/KRW, 달러기준 피크 대비)",
+      "unit": "%",
+      "source": "computed",
+      "series_id": "RETENTION_RATE",
+      "source_url": null,
+      "value": 65.38040628194489,
+      "value_date": "2026-12-30",
+      "basis_date": "2026-12-30",
+      "derived_from": [
+        "kospi",
+        "usdkrw"
+      ],
+      "input_dates": {
+        "kospi": "2026-12-30",
+        "usdkrw": "2026-12-31"
+      },
+      "frequency": "D",
+      "indicator_id": "retention_rate",
+      "formula": "kospi_div_usdkrw",
+      "peak_date": "2026-06-22",
+      "fetched_at": "2027-01-01T02:58:43.785Z",
+      "week_change_pct": -0.44314832698193524,
+      "week_change_basis_date": "2026-12-23",
+      "date": "2026-12-30",
+      "lag_days": 0,
+      "lag_calendar": "FX+KRX",
+      "lag_calendar_days": 2
+    },
+    {
+      "axis": "market_signals",
+      "label": "원/달러 환율",
+      "unit": "KRW",
+      "source": "Yahoo Finance",
+      "series_id": "KRW=X",
+      "source_url": "https://finance.yahoo.com/quote/KRW%3DX",
+      "value": 1330.31,
+      "value_date": "2026-12-31",
+      "fetched_at": "2027-01-01T02:58:43.785Z",
+      "frequency": "D",
+      "indicator_id": "usdkrw",
+      "week_change_pct": -0.4445275958840078,
+      "week_change_basis_date": "2026-12-24",
+      "date": "2026-12-31",
+      "lag_days": 0,
+      "lag_calendar": "FX",
+      "lag_calendar_days": 1
+    },
+    {
+      "axis": "market_signals",
+      "label": "코스피",
+      "unit": "index",
+      "source": "Yahoo Finance",
+      "series_id": "^KS11",
+      "source_url": "https://finance.yahoo.com/quote/%5EKS11",
+      "value": 5177.8,
+      "value_date": "2026-12-30",
+      "fetched_at": "2027-01-01T02:58:43.785Z",
+      "frequency": "D",
+      "indicator_id": "kospi",
+      "week_change_pct": -0.8737525829379531,
+      "week_change_basis_date": "2026-12-23",
+      "date": "2026-12-30",
+      "lag_days": 0,
+      "lag_calendar": "KRX",
+      "lag_calendar_days": 2
+    },
+    {
+      "axis": "market_signals",
+      "group": "bond",
+      "label": "미국 30년물 국채금리",
+      "unit": "%",
+      "source": "FRED",
+      "series_id": "DGS30",
+      "source_url": "https://fred.stlouisfed.org/series/DGS30",
+      "value": 5.47,
+      "value_date": "2026-12-30",
+      "fetched_at": "2027-01-01T02:58:43.785Z",
+      "frequency": "D",
+      "indicator_id": "us30y",
+      "week_change_pct": 0.9225092250922476,
+      "week_change_basis_date": "2026-12-23",
+      "date": "2026-12-30",
+      "lag_days": 1,
+      "lag_calendar": "US_GOV",
+      "lag_calendar_days": 2
+    },
+    {
+      "axis": "market_signals",
+      "label": "엔/달러 환율",
+      "unit": "JPY",
+      "source": "Yahoo Finance",
+      "series_id": "JPY=X",
+      "source_url": "https://finance.yahoo.com/quote/JPY%3DX",
+      "value": 162.75,
+      "value_date": "2026-12-31",
+      "fetched_at": "2027-01-01T02:58:43.785Z",
+      "frequency": "D",
+      "indicator_id": "usdjpy",
+      "week_change_pct": 0.5815462856393836,
+      "week_change_basis_date": "2026-12-24",
+      "date": "2026-12-31",
+      "lag_days": 0,
+      "lag_calendar": "FX",
+      "lag_calendar_days": 1
+    }
+  ],
+  "points": [
+    {
+      "title": "메모리 반도체주 동반 급락: 실적 호조에도 외부충격이 주가 짓눌러",
+      "body": "Micron은 12/17 어닝 서프라이즈(매출 전년대비 +332.9%)에도 불구하고 9거래일 연속 하락하며 주간 -10.5%를 기록했고, 중국 CXMT도 사상 최대 순이익과 자사주 매입 발표에도 연중 고점 대비 38~40% 조정됐다. 두 종목 모두 TrendForce의 D램 가격 상승 둔화 전망(3~8%로 하향)과 반도체 수출규제, 지정학적 불안 등 펀더멘털 외적 요인이 복합적으로 하락을 주도했다. 이는 메모리 업황 자체보다 정책·지정학 리스크가 시장심리를 지배하는 한 주였음을 보여준다.",
+      "axes": [
+        "market_signals",
+        "fed_policy",
+        "productivity_ai"
+      ]
+    },
+    {
+      "title": "미 하원 반도체 수출규제법안 통과, 미중 메모리 공급망 재편 촉발",
+      "body": "12월 21일 미 하원이 331-0으로 신규 반도체 수출규제 패키지를 통과시켰고 트럼프 대통령의 서명이 예고되면서 Micron(-3.3%)과 CXMT 등 미중 반도체주가 동반 하락했다. 중국 정부는 CXMT·YMTC를 소환해 대응에 나섰으며, 동시에 미 국방부가 CXMT를 펜타곤 군사기업 리스트에서 제외해 메모리 구매자에게 새로운 협상 대안을 제공하는 엇갈린 신호도 확인됐다. 이는 수출통제가 양국 반도체 기업 모두에 구조적 불확실성을 더하고 있음을 시사한다.",
+      "axes": [
+        "geopolitics",
+        "market_signals"
+      ]
+    },
+    {
+      "title": "쿠바 관련 지정학 긴장 고조, 미 증시 전반에 충격",
+      "body": "12월 29일 미국의 쿠바 공격 소식에 지정학적 불확실성이 고조되며 반도체주를 중심으로 미 증시가 하락(Micron -4.8%)했다. 같은 시기 국무장관 루비오는 캐나다·콜롬비아 외교수장과 잇따라 통화하며 쿠바 정권에 대한 '즉각적이고 의미 있는 개혁'을 촉구하고 마약테러조직(ELN 등) 대응 공조를 강화했다. 쿠바를 둘러싼 외교적 압박과 군사적 긴장이 동시에 진행되며 지역 리스크가 금융시장에 전이되는 양상이다.",
+      "axes": [
+        "geopolitics",
+        "market_signals"
+      ]
+    },
+    {
+      "title": "연준, 12월 FOMC 의사록 공개하며 긴축 기조 재확인",
+      "body": "12월 30일 공개된 12월 8-9일 FOMC 회의록은 직전 25bp 금리인상(4~4.25%)의 배경을 설명했으며, 고금리 환경이 기술주 조달비용 부담을 키워 메모리 반도체주 조정의 배경 중 하나로 지목됐다. 같은 날 연준 등 금융감독기관은 CRA 규정상 자산규모 기준선을 발표해 규제 프레임워크를 유지·정비했다. 금리 동결 기대와 달리 긴축적 스탠스가 이어지며 위험자산 전반에 부담으로 작용하고 있다.",
+      "axes": [
+        "fed_policy",
+        "market_signals"
+      ]
+    },
+    {
+      "title": "콩고민주공화국, 인도주의 휴전 전격 발효",
+      "body": "12월 31일 콩고민주공화국 정부와 국가재건전선이 1개월 갱신 가능한 인도주의 휴전에 합의했고, 같은 날 22시(EAST)부로 발효됐다. 2025년 도하협정에 기반한 COVM 감시 메커니즘이 11월 말~12월 말 사이 가동됐으며, 토고(아프리카연합 중재)·카타르·미국·스위스가 중재에 참여하고 MONUSCO·ICGLR이 감시를 맡는다. Minembwe, Hauts Plateaux 등 취약 지역에 인도주의 물자 지원이 우선 추진될 예정이다.",
+      "axes": [
+        "geopolitics"
+      ]
+    }
+  ]
+}
