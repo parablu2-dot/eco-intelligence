@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T03:10:14.830Z",
+  "generated_at": "2027-01-02T01:50:47.600Z",
   "counts": {
-    "geopolitics": 488,
+    "geopolitics": 490,
     "polarization": 360,
     "fed_policy": 94,
     "productivity_ai": 64,
@@ -11,6 +11,78 @@
     "market_signals": 347
   },
   "notes": [
+    {
+      "id": "20270102_geopolitics_02",
+      "date": "2027-01-01",
+      "axis": "geopolitics",
+      "headline": "미국, 아이티 독립 223주년 기념 및 GSF 권한 연장 주도 발표",
+      "facts": [
+        "아이티는 아메리카 대륙에서 두 번째로 독립한 국가 (1804년)",
+        "미국 국무부가 UN 안보리에서 갱단 억압군(GSF, Gang Suppression Force) 권한 연장 주도",
+        "아이티 보안군이 GSF 및 국제 파트너 지원 하에 국가권력 재확립 및 갱단 폭력 대항 활동 수행 중"
+      ],
+      "keywords": [
+        "아이티 보안 안정화",
+        "갱단 억압군(GSF)",
+        "UN 안보리 권한 연장",
+        "미국-아이티 협력",
+        "국가권력 재확립"
+      ],
+      "linked_axes": [
+        "us_investment"
+      ],
+      "watchlist": [
+        "GSF 권한 연장 이후 아이티 내 갱단 폭력 감소 추이 모니터링 필요",
+        "아이티 정부의 자체 보안군 역량 구축 일정 및 진척도 불명확",
+        "국제 파트너(특히 카리브해 지역국)의 지속적 참여 수준 변동성"
+      ],
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2027/01/haiti-national-day-2/"
+    },
+    {
+      "id": "20270102_geopolitics_01",
+      "date": "2027-01-01",
+      "axis": "geopolitics",
+      "headline": "미국, 2026년 서반구·중동·인태지역 외교 우위 선언 및 국제기구 탈퇴 단행",
+      "facts": [
+        "2026년 1월 3일 미군, 니콜라스 마두로 베네수엘라 지도자 체포 (U.S. State Department)",
+        "미국-베네수엘라 유전 채굴권 계약: 100년 기한, 17개 유전, 확정 매장량 약 650억 배럴 (U.S. State Department)",
+        "미국-덴마크-그린란드 협정: 미군 영구 기지권 보장, 대척국 기지 설치 금지 조항 포함 (U.S. State Department)",
+        "2026년 서반구 ICL 제재로 쿠바 체제 의료인력 약 24,000명에서 15,000명으로 감소 (U.S. State Department)",
+        "Shield of Americas 회원국 15개, 2026년 9월 22일 24개 테러 지정 기구 대응 선언 (U.S. State Department)",
+        "2026년 서반구 마약 단속: 35억 달러 적발, 6,899명 체포 (U.S. State Department)",
+        "펜타닐 감소: 2023년 정점 대비 과다복용 사망 40% 이상 감소, 펜타닐 순도 60% 저하 (U.S. State Department)",
+        "2026년 비자 철회 40만 건 (사기·불법 입국·범죄 연루) (U.S. State Department)",
+        "출생관광 방지 태스크포스: 비자 철회 1만 건 이상 (U.S. State Department)",
+        "2026년 1월 7일 국제기구 탈퇴: 66개 기구에서 철수 (U.S. State Department)",
+        "아프리카 4개국(부르키나파소, 말리, 니제르, 차드) ICC 탈퇴 (U.S. State Department)",
+        "Pax Silica 서명국 7개에서 26개로 증가, AI 공급망 56개국 참여 (U.S. State Department)",
+        "2026년 6월 24일 베네수엘라 지진(규모 7.5·7.2): 130만 명 영향, 미국 2억 9,900만 달러 긴급 지원 (U.S. State Department)",
+        "미국 글로벌 보건 양자협력: 36개국 MOU, 270억 달러 규모 (U.S. State Department)",
+        "루비오 국무장관 2026년 방문: 40개국, 30회 외교 여행, 연 280,000마일 이동 (U.S. State Department)"
+      ],
+      "watchlist": [
+        "베네수엘라 민간 정부 안정화 및 민주 선거 일정 유지 여부",
+        "그린란드 협정에 대한 덴마크·NATO 회원국 내 정치적 반발 가능성",
+        "러시아·중국 기업 베네수엘라 유전 사업 배제에 따른 대항 제재 리스크",
+        "국제기구 탈퇴(ICC 등)에 따른 동맹국 법적·외교적 연쇄 탈퇴 우려",
+        "쿠바·소말리아·남아공 정책의 인권 논쟁 국제화 가능성"
+      ],
+      "keywords": [
+        "베네수엘라 유전권",
+        "그린란드 미군 기지",
+        "국제기구 탈퇴",
+        "서반구 주도권",
+        "펜타닐 단속",
+        "인태 연합 강화"
+      ],
+      "linked_axes": [
+        "us_investment",
+        "commodities_energy",
+        "market_signals"
+      ],
+      "vault_pointer": null,
+      "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2027/01/state-department-delivers-historic-victories-for-the-american-people-in-2026/"
+    },
     {
       "id": "20270101_market_signals_01",
       "date": "2027-01-01",
